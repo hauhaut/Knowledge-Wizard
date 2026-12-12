@@ -1,0 +1,188 @@
+/* Visual cards (visuals.js). A card is a column of blocks; sizes are in em of the answer's text, so cards follow the reading size, and
+   colors are the theme's own: a tone is the accent, danger, warning or note color, or dim. Icons are masks of vendor/lucide files and
+   bar widths are classes of whole percents, both made by visualStyle(). A card is a size container: grids hold up to three columns, two
+   below 420px and one below 250px. An exported page links nothing, so it gets this file inline with the light colors (export.js). */
+.visual {
+  --vis-gap: 14px; --vis-surface: color-mix(in srgb, var(--raised) 50%, var(--panel)); --vis-tile: var(--raised);
+  --vis-track: color-mix(in srgb, var(--text) 11%, transparent); --vis-line: color-mix(in srgb, var(--dim) 60%, var(--panel));
+  container: visual / inline-size;
+  position: relative; display: flex; flex-direction: column; gap: var(--vis-gap);
+  margin: 16px 0; padding: 16px 18px; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--vis-surface);
+  color: var(--text); line-height: 1.45; overflow-wrap: anywhere;
+}
+/* a card of tiles and boxes is a drawing: open, so the tiles stand out from it */
+.visual:has(> .vis-tiles, > .vis-box) { background: transparent; }
+.visual [data-tone="good"] { --tone: var(--accent); }
+.visual [data-tone="bad"] { --tone: var(--danger); }
+.visual [data-tone="warn"] { --tone: var(--callout-warning); }
+.visual [data-tone="info"] { --tone: var(--callout-note); }
+.visual [data-tone="neutral"] { --tone: var(--dim); }
+.visual :is(p, ul, ol, dl, dd) { margin: 0; }
+.visual :is(ul, ol) { padding: 0; list-style: none; }
+.visual li { margin: 0; padding: 0; }
+.vis-i { flex: none; display: inline-block; width: 1.25em; height: 1.25em; background: currentColor; -webkit-mask: var(--vi) center / contain no-repeat; mask: var(--vi) center / contain no-repeat; }
+.vis-i[data-tone] { color: var(--tone); }
+.vis-sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.vis-words { flex: 1 1 10em; min-width: 0; }
+.vis-text, .vis-sub, .vis-aside, .vis-caption, .vis-more, .vis-detail, .vis-date { color: var(--dim); }
+.vis-text { font-size: .875em; }
+
+.vis-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
+.vis-title { font-size: 1.0625em; font-weight: 600; }
+.visual .vis-sub { margin-top: 2px; font-size: .875em; }
+.visual .vis-aside { margin-left: auto; font-size: .8125em; }
+.vis-para { font-size: .9375em; }
+.vis-caption, .vis-more { font-size: .8125em; }
+.visual .vis-more { margin-top: calc(var(--vis-gap) / -2); font-style: italic; }
+.visual .vis-divider { margin: 0; border: 0; border-top: 1px solid var(--border); }
+
+/* stats and tiles: a grid of up to three columns */
+.vis-stats, .vis-tiles { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: 16px 24px; }
+.vis-tiles { gap: 10px; }
+.vis-c1 { --cols: 1; }
+.vis-c2 { --cols: 2; }
+.vis-c3 { --cols: 3; }
+@container visual (max-width: 419px) {
+  .vis-c3 { --cols: 2; }
+  .vis-c3 > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@container visual (max-width: 249px) { .vis-c2, .vis-c3 { --cols: 1; } }
+.vis-label { color: var(--dim); font-size: .875em; }
+.visual .vis-value { margin-top: 2px; color: var(--tone, var(--text)); font-size: 1.625em; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.visual .vis-value.vis-word { font-size: 1.25em; line-height: 1.3; }
+@container visual (max-width: 299px) { .visual .vis-value { font-size: 1.375em; } .visual .vis-value.vis-word { font-size: 1.125em; } }
+.vis-from { display: flex; align-items: center; gap: .3em; color: var(--dim); font-size: .55em; font-weight: 600; }
+.vis-from .vis-i { width: 1em; height: 1em; }
+.visual .vis-detail { margin-top: 4px; font-size: .8125em; }
+
+/* bars: the label and value, then the bar on its track */
+.vis-bars { display: grid; gap: 12px; }
+/* the value takes what it needs up to 60%, wrapping past that, so a long one never squeezes its label into a column of letters */
+.vis-bar { display: grid; grid-template-columns: minmax(min(40%, 8em), 1fr) minmax(0, max-content); align-items: baseline; gap: 6px 16px; }
+.vis-bar .vis-label { color: var(--text); font-size: .9375em; }
+.vis-num { font-size: .9375em; font-weight: 700; text-align: end; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.vis-track { grid-column: 1 / -1; height: 8px; border-radius: 99px; background: var(--vis-track); overflow: hidden; }
+.vis-fill { height: 100%; min-width: 3px; border-radius: inherit; background: var(--tone, var(--accent)); }
+
+/* tiles: a title under an icon, centered, or a title over bullet points */
+.visual .vis-tile { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px 14px; border-radius: var(--radius); background: var(--vis-tile); text-align: center; }
+.vis-tile:has(.vis-points) { align-items: stretch; text-align: start; }
+.vis-tile > .vis-i { width: 1.375em; height: 1.375em; margin-bottom: 2px; color: var(--tone, var(--text)); }
+.vis-tile-title { font-size: .9375em; font-weight: 600; }
+.vis-points { display: grid; gap: 4px; font-size: .875em; }
+.visual .vis-points { padding-left: 1.25em; list-style: disc; }
+.vis-tile .vis-points { margin-top: 4px; }
+.visual .vis-points li::marker { color: var(--tone, var(--dim)); }
+.vis-box { padding: 14px 16px; border: 1px solid var(--vis-line); border-radius: var(--radius); text-align: center; }
+.vis-box-title { font-weight: 600; }
+.vis-arrow { display: flex; justify-content: center; margin: calc(var(--vis-gap) / -3) 0; color: var(--dim); }
+
+/* Tiles joined to the block above, as a tree: up to three hang from a bracket in one row once the card is 420px wide; more, or a
+   narrower card, stand in a column on a rail that ticks into each. */
+.vis-tiles.vis-branch { --cols: 1; position: relative; padding-left: 22px; }
+.vis-branch > .vis-tile { position: relative; }
+.vis-branch > .vis-tile::before, .vis-branch > .vis-tile::after { content: ""; position: absolute; border: 0 solid var(--vis-line); }
+.vis-branch > .vis-tile::before { left: -14px; top: -10px; width: 14px; height: calc(50% + 10px); border-width: 0 0 1px 1px; }
+.vis-branch > .vis-tile:first-child::before { top: calc(-1 * var(--vis-gap)); height: calc(50% + var(--vis-gap)); }
+.vis-branch > .vis-tile:not(:last-child)::after { left: -14px; top: 50%; bottom: -10px; border-left-width: 1px; }
+@container visual (min-width: 420px) {
+  .vis-tiles.vis-branch:not(:has(> :nth-child(4))) { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); padding: 18px 0 0; }
+  .vis-branch:not(:has(> :nth-child(4)))::before { content: ""; position: absolute; left: 50%; top: calc(-1 * var(--vis-gap)); height: calc(var(--vis-gap) + 9px); border-left: 1px solid var(--vis-line); }
+  .vis-branch:not(:has(> :nth-child(4))) > .vis-tile::before { left: 50%; top: -9px; width: 0; height: 9px; border-width: 0 0 0 1px; }
+  .vis-branch:not(:has(> :nth-child(4))) > .vis-tile::after { left: -6px; right: -6px; top: -9px; bottom: auto; border-width: 1px 0 0; }
+  .vis-branch:not(:has(> :nth-child(4))) > .vis-tile:first-child::after { left: 50%; }
+  .vis-branch:not(:has(> :nth-child(4))) > .vis-tile:last-child::after { right: 50%; }
+}
+
+/* a list: rows of an icon in a square, a title and a line, ruled apart */
+.visual .vis-row { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; }
+.visual .vis-row:first-child { padding-top: 0; }
+.visual .vis-row:last-child { padding-bottom: 0; }
+.vis-row + .vis-row { border-top: 1px solid var(--border); }
+.vis-badge { flex: none; display: grid; place-items: center; width: 2.25em; height: 2.25em; border-radius: var(--radius); background: var(--vis-tile); color: var(--tone, var(--text)); }
+.vis-row-title { font-size: .9375em; font-weight: 600; }
+
+/* status: a row of equal tiles, an icon and a label each, as many to a row as fit (wider ones for labels longer than a number) */
+.vis-status { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 1.875em), 1fr)); gap: 5px; }
+.vis-status-wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.5em), 1fr)); }
+.visual .vis-state { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px; border-radius: var(--radius); background: var(--vis-tile); font-size: .875em; text-align: center; }
+.vis-state > .vis-i { color: var(--tone, var(--dim)); }
+
+/* a header: icon, title and line, and a pill for its state */
+.vis-header, .vis-note { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px 10px; }
+.vis-header > .vis-i, .vis-note > .vis-i { margin-top: .1em; color: var(--tone, var(--text)); }
+.vis-header-title { font-weight: 600; }
+.vis-pill { flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; margin-left: auto; padding: 1px 10px; border-radius: 99px; background: color-mix(in srgb, var(--tone, var(--dim)) 14%, var(--vis-surface)); color: var(--tone); font-size: .8125em; font-weight: 600; }
+/* a pill with no state of its own: text on grey, as dim on its own tint is too faint to read */
+.vis-pill:is(:not([data-tone]), [data-tone="neutral"]) { color: var(--text); }
+.vis-note-title { font-size: .9375em; }
+.vis-big { color: var(--tone, var(--text)); font-size: 1.875em; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+
+/* a timeline: dated events down a rail */
+.vis-timeline { display: grid; gap: 14px; }
+.visual .vis-event { position: relative; padding-left: 22px; }
+.vis-event::before { content: ""; position: absolute; left: 3px; top: .4em; width: 9px; height: 9px; border-radius: 50%; background: var(--tone, var(--accent)); }
+/* a toned event: its state's icon on the rail in place of the dot, so the state is a shape as well as a colour */
+.vis-event:has(> .vis-event-mark)::before { content: none; }
+.visual .vis-event-mark { position: absolute; left: -1px; top: .15em; width: 17px; height: 17px; color: var(--tone); }
+.vis-event:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: calc(.4em + 13px); bottom: -10px; border-left: 1px solid var(--vis-line); }
+.vis-date { font-size: .75em; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+
+/* A matrix: states as icons, numbers shaded by size. Words break between words only and values not at all: a table too wide scrolls
+   inside its frame, and in a narrow card (under 420px for four or more columns, 300px for three) it stands as rows of labelled values. */
+.vis-matrix { overflow-x: auto; overflow-wrap: normal; }
+.visual .vis-matrix table { width: 100%; margin: 0; border-collapse: collapse; font-size: .875em; }
+.visual .vis-matrix :is(th, td) { position: static; min-width: 0; padding: 6px 8px; border: 0; border-bottom: 1px solid var(--border); background: none; box-shadow: none; text-align: center; vertical-align: middle; }
+.visual .vis-matrix td { white-space: nowrap; }
+.visual .vis-matrix thead th { color: var(--dim); font-weight: 600; }
+.visual .vis-matrix th[scope="row"] { font-weight: 600; text-align: start; }
+.visual .vis-matrix tbody tr:last-child > * { border-bottom: 0; }
+@container visual (max-width: 419px) {
+  .visual .vis-matrix-4 :is(table, tbody, tr, th, td) { display: block; }
+  .visual .vis-matrix-4 thead { display: none; }
+  .visual .vis-matrix-4 tr { padding: 8px 0; border-bottom: 1px solid var(--border); }
+  .visual .vis-matrix-4 tbody tr:last-child { border-bottom: 0; }
+  .visual .vis-matrix-4 :is(th, td) { padding: 2px 0; border: 0; }
+  .visual .vis-matrix-4 td { display: flex; justify-content: space-between; gap: 12px; white-space: normal; }
+  .visual .vis-matrix-4 td::before { content: attr(data-label); color: var(--dim); text-align: start; }
+}
+@container visual (max-width: 299px) {
+  .visual .vis-matrix-3 :is(table, tbody, tr, th, td) { display: block; }
+  .visual .vis-matrix-3 thead { display: none; }
+  .visual .vis-matrix-3 tr { padding: 8px 0; border-bottom: 1px solid var(--border); }
+  .visual .vis-matrix-3 tbody tr:last-child { border-bottom: 0; }
+  .visual .vis-matrix-3 :is(th, td) { padding: 2px 0; border: 0; }
+  .visual .vis-matrix-3 td { display: flex; justify-content: space-between; gap: 12px; white-space: normal; }
+  .visual .vis-matrix-3 td::before { content: attr(data-label); color: var(--dim); text-align: start; }
+}
+/* a matrix that sorts: its select, labelled, above the table, never wider than the card */
+/* one column no wider than the card: the select is as wide as its longest option, and is cut to the card instead */
+.vis-sortable { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.visual .vis-sort { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; color: var(--dim); font-size: .8125em; font-weight: 600; }
+.vis-sort > select { min-width: 0; max-width: 100%; color: var(--text); font-size: inherit; font-weight: 400; }
+.vis-heat { display: inline-block; min-width: 2.5em; padding: 1px 6px; border-radius: 4px; font-variant-numeric: tabular-nums; }
+.vis-heat-0 { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.vis-heat-1 { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.vis-heat-2 { background: color-mix(in srgb, var(--accent) 22%, transparent); }
+.vis-heat-3 { background: color-mix(in srgb, var(--accent) 31%, transparent); }
+.vis-heat-4 { background: color-mix(in srgb, var(--accent) 40%, transparent); }
+
+/* while the fence streams: a skeleton, and once blocks have arrived, the card of them where the whole card will stand, over a slim line */
+.visual-pending > :not(.vis-skeleton, .vis-partial) { display: none; }
+.code-block.visual-pending { background: var(--panel); }
+.code-block.visual-pending:has(> .vis-partial) { border: 0; background: none; overflow: visible; }
+.visual.vis-partial { margin: 0; }
+.vis-skeleton { display: grid; gap: 10px; padding: 16px 18px; }
+.vis-bone { height: 10px; border-radius: 99px; background: color-mix(in srgb, var(--text) 10%, transparent); }
+.vis-bone:nth-child(1) { width: 40%; }
+.vis-bone:nth-child(3) { width: 75%; }
+.vis-skeleton p { margin: 2px 0 0; color: var(--dim); font-size: 13px; }
+.vis-partial + .vis-skeleton { grid-template-columns: 3em minmax(0, 1fr); align-items: center; gap: 10px; padding: 8px 18px 0; }
+.vis-partial + .vis-skeleton > .vis-bone { width: auto; }
+.vis-partial + .vis-skeleton > .vis-bone:not(:first-child) { display: none; }
+.vis-partial + .vis-skeleton p { margin: 0; }
+
+@media print {
+  .visual { break-inside: avoid; }
+  .visual, .visual * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

@@ -1,0 +1,49 @@
+{
+ "_recorded": "Shaped like the answer of https://player.vimeo.com/video/76979871/config: only video.id/title/duration/url/owner.name and request.text_tracks. The track addresses are placeholders in the form Vimeo signs them. en.vtt next to this file is the response of the English track.",
+ "video": {
+  "id": 76979871,
+  "title": "Welcome to the New Foundry Lane Library",
+  "duration": 62,
+  "url": "https://vimeo.com/76979871",
+  "owner": {
+   "name": "Eastfield Library"
+  }
+ },
+ "request": {
+  "text_tracks": [
+   {
+    "id": 3301,
+    "lang": "de",
+    "url": "https://captions.vimeo.com/captions/3301.vtt?expires=1800000000&sig=0000000000000000000000000000000000000000",
+    "kind": "subtitles",
+    "label": "Deutsch",
+    "provenance": "user_uploaded",
+    "default": true
+   },
+   {
+    "id": 3302,
+    "lang": "es",
+    "url": "https://captions.vimeo.com/captions/3302.vtt?expires=1800000000&sig=0000000000000000000000000000000000000000",
+    "kind": "subtitles",
+    "label": "Español",
+    "provenance": "user_uploaded"
+   },
+   {
+    "id": 3303,
+    "lang": "en",
+    "url": "https://captions.vimeo.com/captions/3303.vtt?expires=1800000000&sig=0000000000000000000000000000000000000000",
+    "kind": "subtitles",
+    "label": "English",
+    "provenance": "user_uploaded"
+   },
+   {
+    "id": 3304,
+    "lang": "fr",
+    "url": "https://captions.vimeo.com/captions/3304.vtt?expires=1800000000&sig=0000000000000000000000000000000000000000",
+    "kind": "subtitles",
+    "label": "Français",
+    "provenance": "user_uploaded"
+   }
+  ]
+ }
+}

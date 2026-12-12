@@ -1,0 +1,23 @@
+{
+  "name": "knowledge-wizard",
+  "version": "1.6.2",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "engines": { "node": ">=24.5" },
+  "scripts": {
+    "test": "node --test --test-concurrency=4 \"tests/unit/*.test.cjs\" \"tests/browser/*.test.cjs\"",
+    "test:unit": "node --test \"tests/unit/*.test.cjs\"",
+    "test:browser": "node --test --test-concurrency=4 \"tests/browser/*.test.cjs\"",
+    "test:extension": "node --test --test-concurrency=2 \"tests/extension/*.test.cjs\""
+  },
+  "devDependencies": {
+    "axe-core": "4.13.0",
+    "dompurify": "3.5.1",
+    "esbuild": "0.28.2",
+    "fake-indexeddb": "6.2.8",
+    "marked": "18.0.12",
+    "micromark": "4.0.2",
+    "micromark-extension-gfm": "3.0.0",
+    "playwright": "1.63.0"
+  }
+}

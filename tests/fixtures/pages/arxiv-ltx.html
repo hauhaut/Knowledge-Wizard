@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>Sparse Mixtures Are Cheap</title>
+<!-- Structure and class names follow arXiv's LaTeXML HTML (e.g. arxiv.org/html/2401.04088, CC BY 4.0); the text is invented. -->
+<base href="https://arxiv.org/html/2401.99999v1/">
+</head>
+<body>
+<header class="ltx_page_header"><a href="/abs/2401.99999">Back to the abstract</a></header>
+<div class="ltx_page_main">
+<article class="ltx_document ltx_authors_1line">
+  <h1 class="ltx_title ltx_title_document">Sparse Mixtures Are Cheap</h1>
+  <div class="ltx_authors"><span class="ltx_creator ltx_role_author"><span class="ltx_personname">Ada Example</span></span></div>
+  <div class="ltx_abstract"><h6 class="ltx_title ltx_title_abstract">Abstract</h6>
+    <p class="ltx_p">We show that a router that selects two experts per token matches a dense model while using a fraction of its compute. The argument is short and the experiments are small, but the effect is consistent across every size we tried.</p></div>
+  <section class="ltx_section" id="S1">
+    <h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">1 </span>Introduction</h2>
+    <div class="ltx_para"><p class="ltx_p">Each layer holds <math alttext="n" class="ltx_Math" display="inline"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math> experts and the output for an input <math alttext="x" class="ltx_Math" display="inline"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math> is the gated sum <cite class="ltx_cite ltx_citemacro_cite">[<a class="ltx_ref" href="#bib.bib1">1</a>]</cite>, as <a class="ltx_ref" href="S2.html">Section 2</a> explains.</p></div>
+    <table class="ltx_equation ltx_eqn_table"><tbody><tr class="ltx_equation ltx_eqn_row ltx_align_baseline"><td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_left" rowspan="1"></td><td class="ltx_eqn_cell ltx_eqn_center_padleft"></td><td class="ltx_eqn_cell ltx_align_center"><math alttext="y=\sum_{i=0}^{n-1}G(x)_{i}E_{i}(x)" class="ltx_Math" display="block"><semantics><mrow><mi>y</mi><mo>=</mo><mi>G</mi></mrow><annotation encoding="application/x-tex">y=\sum_{i=0}^{n-1}G(x)_{i}E_{i}(x)</annotation></semantics></math></td><td class="ltx_eqn_cell ltx_eqn_eqno ltx_align_middle ltx_align_right" rowspan="1"><span class="ltx_tag ltx_tag_equation ltx_align_right">(1)</span></td></tr></tbody></table>
+    <div class="ltx_para"><p class="ltx_p">Here <math alttext="G(x)_{i}" class="ltx_Math" display="inline"><semantics><mi>G</mi><annotation encoding="application/x-tex">G(x)_{i}</annotation></semantics></math> is the gate value of expert <math alttext="i" class="ltx_Math" display="inline"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>. With two active experts the cost per token falls to a quarter of the dense layer, as the table shows.</p></div>
+    <figure class="ltx_table" id="S1.T1"><figcaption class="ltx_caption"><span class="ltx_tag ltx_tag_table">Table 1: </span>Relative compute per token.</figcaption>
+      <table class="ltx_tabular ltx_guessed_headers ltx_align_middle"><thead class="ltx_thead"><tr class="ltx_tr"><th class="ltx_td ltx_align_left ltx_th ltx_th_column">Model</th><th class="ltx_td ltx_align_right ltx_th ltx_th_column">Compute</th></tr></thead>
+      <tbody class="ltx_tbody"><tr class="ltx_tr"><td class="ltx_td ltx_align_left">Dense</td><td class="ltx_td ltx_align_right">1.00</td></tr><tr class="ltx_tr"><td class="ltx_td ltx_align_left">Sparse, two of eight</td><td class="ltx_td ltx_align_right">0.27</td></tr></tbody></table></figure>
+  </section>
+  <section class="ltx_bibliography" id="bib"><h2 class="ltx_title ltx_title_bibliography">References</h2>
+    <ul class="ltx_biblist"><li class="ltx_bibitem" id="bib.bib1"><span class="ltx_tag ltx_tag_bibitem">[1]</span><span class="ltx_bibblock">Shazeer et al. Outrageously large neural networks. 2017.</span></li></ul></section>
+</article>
+</div>
+<footer class="ltx_page_footer"><a href="https://arxiv.org/">arXiv</a> · <a href="/help/web_accessibility">Accessibility</a></footer>
+</body>
+</html>

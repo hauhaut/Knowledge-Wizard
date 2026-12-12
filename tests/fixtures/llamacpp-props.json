@@ -1,0 +1,19 @@
+{
+ "default_generation_settings": {
+  "n_ctx": 262144
+ },
+ "total_slots": 1,
+ "model_alias": "tarn2.4-30b-a3b-vision",
+ "modalities": {
+  "vision": true,
+  "video": true,
+  "audio": false
+ },
+ "chat_template_caps": {
+  "supports_reasoning_effort": false,
+  "reasoning_effort_levels": [],
+  "reasoning_effort_rejected": []
+ },
+ "build_info": "b7421-3f9a6c2d1",
+ "is_sleeping": false
+}

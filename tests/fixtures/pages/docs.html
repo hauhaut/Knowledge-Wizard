@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Retries · Quill HTTP docs</title>
+<meta property="og:site_name" content="Quill HTTP docs">
+<meta name="description" content="How Quill retries failed requests and how to tune it.">
+</head>
+<body class="docs">
+<header class="site-header">
+  <a class="logo" href="/">Quill HTTP</a>
+  <nav aria-label="Main"><a href="/docs">Docs</a> <a href="/api">API</a> <a href="/blog">Blog</a> <a href="https://github.com/quill-http/quill">GitHub</a></nav>
+  <form role="search"><input type="search" placeholder="Search docs (press /)"></form>
+</header>
+<div class="layout">
+  <nav class="sidebar" aria-label="Docs navigation">
+    <h2>Guides</h2>
+    <ul>
+      <li><a href="/docs/getting-started">Getting started</a></li>
+      <li><a href="/docs/installation">Installation</a></li>
+      <li><a href="/docs/retries" aria-current="page">Retries</a></li>
+      <li><a href="/docs/timeouts">Timeouts</a></li>
+      <li><a href="/docs/streaming">Streaming bodies</a></li>
+    </ul>
+    <h2>API reference</h2>
+    <ul>
+      <li><a href="/api/create">quill.create()</a></li>
+      <li><a href="/api/hooks">Hooks</a></li>
+      <li><a href="/api/errors">Error classes</a></li>
+    </ul>
+  </nav>
+  <main>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/docs">Docs</a> › <a href="/docs">Guides</a> › Retries</nav>
+    <article class="markdown">
+      <h1>Retries</h1>
+      <p>Quill retries failed requests automatically. This page describes when a retry happens and how to tune it.</p>
+      <h2 id="options">Options</h2>
+      <p>Pass these options in the <code>retry</code> object when you create a client:</p>
+      <table>
+        <thead><tr><th>Option</th><th>Type</th><th>Default</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>limit</code></td><td>number</td><td><code>2</code></td><td>Maximum number of retry attempts.</td></tr>
+          <tr><td><code>methods</code></td><td>string[]</td><td><code>["GET", "PUT"]</code></td><td>Methods that may be retried.</td></tr>
+          <tr><td><code>statusCodes</code></td><td>number[] | null</td><td><code>[408, 429, 503]</code></td><td>Retry only on these status codes. Use <code>null</code> to retry on any error.</td></tr>
+          <tr><td><code>backoff</code></td><td>function</td><td><em>exponential</em></td><td>Returns the delay in milliseconds. It receives the attempt count.</td></tr>
+        </tbody>
+      </table>
+      <div class="admonition note">
+        <p class="admonition-title">Note</p>
+        <p>Retries are disabled for requests with a streaming body.</p>
+      </div>
+      <h2 id="example">Example</h2>
+      <pre><code class="language-js">import quill from "quill-http";
+
+const api = quill.create({
+  retry: { limit: 4, methods: ["GET"] },
+});
+
+await api.get("/users");</code></pre>
+      <p>The delay between attempts is <code>0.3 * 2 ** (attempt - 1)</code> seconds by default.</p>
+      <h3 id="shortcuts">Keyboard shortcuts in the playground</h3>
+      <table>
+        <tr><td>Run the request</td><td>Ctrl+Enter</td></tr>
+        <tr><td>Format the body</td><td>Shift+Alt+F</td></tr>
+        <tr><td>Open the history</td><td>Ctrl+H</td></tr>
+        <tr><td>Toggle the console</td><td>Ctrl+`</td></tr>
+        <tr><td>Copy as cURL</td><td>Ctrl+Shift+C</td></tr>
+        <tr><td>Clear the response</td><td>Ctrl+L</td></tr>
+      </table>
+      <p><a class="edit-link" href="https://github.com/quill-http/docs/edit/main/retries.md">Edit this page</a></p>
+    </article>
+    <nav class="pagination" aria-label="Pagination">
+      <a rel="prev" href="/docs/installation">« Installation</a>
+      <a rel="next" href="/docs/timeouts">Timeouts »</a>
+    </nav>
+  </main>
+  <aside class="toc" aria-label="On this page">
+    <h2>On this page</h2>
+    <ul><li><a href="#options">Options</a></li><li><a href="#example">Example</a></li><li><a href="#shortcuts">Keyboard shortcuts</a></li></ul>
+  </aside>
+</div>
+<footer class="site-footer">
+  <p>Quill HTTP is released under the MIT licence. <a href="/privacy">Privacy</a> · <a href="/status">Status</a></p>
+</footer>
+</body>
+</html>

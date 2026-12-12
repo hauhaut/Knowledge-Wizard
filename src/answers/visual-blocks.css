@@ -1,0 +1,354 @@
+/* The blocks visual-blocks.js adds to a card (visuals.css holds the card and the first fifteen). Each reads at a card of 250px first and
+   spreads out where the card is wider; sizes are in em of the answer's text and colours the theme's own. Lengths, places and fills are
+   classes of whole percents made by visualStyle(): .vis-w-N a width, .vis-x-N a place from the left and .vis-p-N the number --p. Shapes
+   that only draw a number shown as text beside them are aria-hidden. */
+.visual { --vis-tint: color-mix(in srgb, var(--accent) 12%, var(--vis-surface)); }
+/* the chart colours of the theme for items without a tone, by place: a stacked bar's segments, a person's badge */
+.vis-s-1 { --seg: var(--chart-1); } .vis-s-2 { --seg: var(--chart-2); } .vis-s-3 { --seg: var(--chart-3); } .vis-s-4 { --seg: var(--chart-4); }
+.vis-s-5 { --seg: var(--chart-5); } .vis-s-6 { --seg: var(--chart-6); } .vis-s-7 { --seg: var(--chart-7); } .vis-s-8 { --seg: var(--chart-8); }
+.visual :is(dt, figure, blockquote) { margin: 0; }
+/* a funnel, a Venn and a versus stand centred in a wide card */
+.visual :is(.vis-funnel, .vis-versus) { max-width: 46em; }
+.visual :is(.vis-funnel, .vis-versus, .vis-venn-wrap) { width: 100%; margin-inline: auto; }
+
+/* columns: bars on one baseline, a row of up to eight (four under 300px, six under 420px). Each column spans two rows of the grid
+   (subgrid), so the plots of a row end on one line however their values and labels wrap. */
+.vis-columns { display: grid; grid-template-columns: repeat(var(--k), minmax(0, 6em)); justify-content: center; gap: 6px 0; }
+.vis-k-1 { --k: 1; } .vis-k-2 { --k: 2; } .vis-k-3 { --k: 3; } .vis-k-4 { --k: 4; } .vis-k-5 { --k: 5; } .vis-k-6 { --k: 6; } .vis-k-7 { --k: 7; } .vis-k-8 { --k: 8; }
+@container visual (max-width: 419px) { .vis-columns:is(.vis-k-7, .vis-k-8) { --k: 6; } }
+@container visual (max-width: 299px) { .vis-columns:is(.vis-k-5, .vis-k-6, .vis-k-7, .vis-k-8) { --k: 4; } }
+.visual .vis-column { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 6px; }
+.vis-plot { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; min-height: 7.5em; border-bottom: 1px solid var(--vis-line); }
+.vis-plot .vis-num { padding: 0 3px; font-size: .8125em; text-align: center; }
+.vis-column-bar { width: min(100%, 2.75em); height: calc(var(--p) * .06em); min-height: 2px; border-radius: 4px 4px 0 0; background: var(--tone, var(--accent)); }
+.vis-column-bar.vis-p-0 { min-height: 0; }
+.vis-column > .vis-label { padding: 0 3px; font-size: .8125em; text-align: center; }
+
+/* stacked: one bar of segments in proportion, and a legend of each label, value and share */
+.vis-stack { display: flex; height: 14px; border-radius: 99px; background: var(--vis-track); overflow: hidden; }
+.vis-seg, .vis-swatch { background: var(--tone, var(--seg)); }
+.vis-seg:not(:last-child) { box-shadow: inset -2px 0 var(--vis-surface); }
+.visual .vis-legend { display: grid; gap: 6px 20px; margin-top: 12px; }
+@container visual (min-width: 520px) { .vis-legend { grid-template-columns: repeat(auto-fill, minmax(15em, 20em)); } }
+.visual .vis-key { display: grid; grid-template-columns: auto minmax(0, 1fr) auto 3.25em; align-items: baseline; gap: 10px; font-size: .9375em; }
+.vis-swatch { width: 10px; height: 10px; border-radius: 3px; }
+.vis-share { color: var(--dim); text-align: end; font-variant-numeric: tabular-nums; }
+
+/* rings: a dial per item, filled to its share of max, the value in its hole and the label under it */
+.vis-rings { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 12px; }
+.visual .vis-ring-item { flex: 0 1 6.5em; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+.vis-dial { display: grid; place-items: center; width: 4.75em; aspect-ratio: 1; margin-bottom: 6px; }
+.vis-dial > * { grid-area: 1 / 1; }
+.vis-ring { width: 100%; height: 100%; border-radius: 50%; background: conic-gradient(var(--tone, var(--accent)) calc(var(--p) * 1%), var(--vis-track) 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 7px), #000 calc(100% - 6px)); mask: radial-gradient(farthest-side, transparent calc(100% - 7px), #000 calc(100% - 6px)); }
+.vis-dial-value { max-width: 3.4em; font-size: 1.0625em; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.vis-ring-label { font-size: .875em; font-weight: 600; }
+
+/* range: each row's band on the axis all rows share, a pin at its value */
+.vis-range-track { grid-column: 1 / -1; position: relative; height: 8px; margin: 3px 0; border-radius: 99px; background: var(--vis-track); }
+.vis-band { position: absolute; top: 0; bottom: 0; min-width: 6px; border-radius: 99px; background: color-mix(in srgb, var(--tone, var(--accent)) 55%, var(--vis-surface)); }
+.vis-pin { position: absolute; top: -4px; width: 4px; height: 16px; margin-left: -2px; border-radius: 2px; background: var(--tone, var(--accent)); box-shadow: 0 0 0 2px var(--vis-surface); }
+.vis-range-at { display: inline-flex; align-items: center; gap: 5px; margin-left: 10px; color: var(--dim); font-weight: 600; }
+.vis-pin-key { width: 3px; height: .9em; border-radius: 2px; background: var(--tone, var(--accent)); }
+
+/* scale: the poles over one axis, a dot per item on it and the labels under it, on as many rows as keep them apart */
+.visual .vis-poles { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 8px; font-size: .8125em; font-weight: 600; color: var(--dim); }
+.vis-poles > :last-child { text-align: end; }
+.vis-axis { position: relative; height: 4px; margin: 0 6px 10px; border-radius: 99px; background: linear-gradient(90deg, var(--vis-track), color-mix(in srgb, var(--text) 24%, transparent)); }
+.vis-dot { position: absolute; top: 50%; width: 12px; height: 12px; border-radius: 50%; background: var(--tone, var(--accent)); box-shadow: 0 0 0 3px var(--vis-surface); transform: translate(-50%, -50%); }
+.vis-marks { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 8px; margin: 0 6px; }
+.visual .vis-mark { grid-column: 1; position: relative; justify-self: start; width: max-content; max-width: 25%; transform: translateX(calc(var(--p) * -1%)); text-align: center; line-height: 1.25; }
+/* under 420px a label of 25% would break its words, so each takes a line of its own, in the order of the dots, and may take 60% */
+@container visual (max-width: 419px) { .vis-marks { row-gap: 2px; } .visual .vis-marks > .vis-mark { grid-row: auto; max-width: 60%; } }
+.vis-mark-label { display: block; font-size: .875em; font-weight: 600; }
+.vis-mark .vis-num { display: block; text-align: inherit; color: var(--tone, var(--dim)); font-size: .8125em; font-weight: 600; }
+
+/* change: earlier value, arrow and value now, and under them the change with the icon of its way */
+.vis-changes, .vis-ratings, .vis-ranking, .vis-checklist, .vis-people { display: grid; }
+/* rows of these lists are ruled apart, the way a list's are */
+.visual :is(.vis-change, .vis-rating, .vis-ranked, .vis-task, .vis-person) { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 4px 14px; padding: 11px 0; }
+.visual :is(.vis-ranked, .vis-person):first-child { padding-top: 0; }
+.visual :is(.vis-ranked, .vis-person):last-child { padding-bottom: 0; }
+:is(.vis-ranked, .vis-person) + * { border-top: 1px solid var(--border); }
+/* Rows that pair a label with a figure stand in as many columns as the card has room for, so a wide card is filled and a label stays
+   within reach of its figure: a column is at least --row wide and a row at most 46em, in every one of these lists, so the rows of two
+   of them in one card end at the same place. Every row is ruled above and the list is cut at its
+   top and bottom edge, a row's padding beyond it, which takes the rule and the space off the first row of each column whatever their
+   number. It is not cut at its sides, where the focus ring of a citation at a row's end reaches past it. */
+.visual :is(.vis-changes, .vis-ratings, .vis-checklist, .vis-facts) { --row: 24em; --pad: 11px; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--row)), 1fr)); column-gap: 40px; margin-block: calc(-1 * var(--pad)); overflow: visible clip; }
+.visual :is(.vis-ratings, .vis-checklist) { --row: 22em; }
+.visual :is(.vis-change, .vis-rating, .vis-task, .vis-fact) { max-width: 46em; margin-top: -1px; padding: var(--pad) 0; border-top: 1px solid var(--border); }
+.vis-figures { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; margin-left: auto; text-align: end; }
+.vis-now { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 2px 6px; }
+.vis-now .vis-num { font-size: 1.125em; }
+.vis-now .vis-num[data-tone]:not([data-tone="neutral"]) { color: var(--tone); }
+.vis-was { color: var(--dim); font-size: .875em; font-variant-numeric: tabular-nums; }
+.vis-now > .vis-i { width: .9em; height: .9em; color: var(--dim); }
+.vis-delta { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px; border-radius: 99px; background: color-mix(in srgb, var(--tone, var(--dim)) 14%, var(--vis-surface)); color: var(--tone, var(--text));
+  font-size: .8125em; font-weight: 600; font-variant-numeric: tabular-nums; }
+.vis-delta:is(:not([data-tone]), [data-tone="neutral"]) { color: var(--text); }
+.vis-delta > .vis-i { width: 1.1em; height: 1.1em; }
+
+/* ranking: the place in a round badge, the name over a thin bar of its share of the first, the value */
+.visual .vis-ranked { flex-wrap: nowrap; align-items: center; }
+.vis-rank { flex: none; display: grid; place-items: center; width: 1.75em; height: 1.75em; border-radius: 50%; background: var(--vis-tile); font-size: .875em; font-weight: 700; font-variant-numeric: tabular-nums; }
+.vis-ranked:first-child .vis-rank { background: var(--tone, var(--accent)); color: var(--vis-surface); }
+.vis-rank-track { display: block; height: 4px; margin-top: 6px; border-radius: 99px; background: var(--vis-track); }
+.vis-rank-fill { display: block; height: 100%; min-width: 3px; border-radius: inherit; background: var(--tone, var(--accent)); }
+.vis-ranked > .vis-num { flex: none; max-width: 40%; }
+
+/* rating: pips, then the figure out of the scale */
+.vis-score { display: flex; align-items: center; gap: 10px; margin-left: auto; }
+.vis-pips { display: flex; gap: 3px; }
+.vis-pip { width: .625em; height: .625em; border-radius: 50%; background: var(--vis-track); }
+.vis-pip-on { background: var(--tone, var(--accent)); }
+.vis-score .vis-num { min-width: 3.5em; white-space: nowrap; }
+
+/* pictogram: the label and "7 of 10", then the dots, ten to a row */
+.vis-pictograms { display: grid; gap: 16px 28px; }
+@container visual (min-width: 520px) { .vis-pictograms { grid-template-columns: repeat(auto-fill, minmax(13em, 16em)); } }
+.visual .vis-picto-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 8px; }
+.vis-picto-head > .vis-label { color: var(--text); font-size: .9375em; }
+.vis-dots { display: grid; grid-template-columns: repeat(10, .875em); gap: 5px; }
+.vis-pdot { aspect-ratio: 1; border-radius: 50%; background: var(--vis-track); }
+.vis-pdot-on { background: var(--tone, var(--accent)); }
+
+/* funnel: each stage's words over a centred bar as wide as its share of the first; between stages, the share that went on */
+.vis-funnel { display: grid; gap: 6px; }
+.visual .vis-stage { display: grid; justify-items: center; gap: 4px; }
+.vis-stage-bar { height: 1.125em; min-width: 6px; border-radius: 4px; background: var(--tone, var(--accent)); }
+.vis-stage:not(:first-child) .vis-stage-bar { opacity: .85; }
+.vis-stage-words { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0 8px; text-align: center; }
+.vis-stage-label { font-size: .9375em; }
+.vis-stage-words .vis-num { font-size: .9375em; }
+.visual .vis-rate { display: flex; justify-content: center; align-items: center; gap: 4px; margin: 2px 0; color: var(--dim); font-size: .8125em; text-align: center; }
+.vis-rate > .vis-i { width: 1em; height: 1em; }
+
+/* steps: numbers in circles down a rail */
+.vis-steps { display: grid; gap: 16px; }
+.visual .vis-step { position: relative; display: flex; align-items: flex-start; gap: 12px; }
+.vis-step-num { flex: none; display: grid; place-items: center; width: 1.75em; height: 1.75em; border: 1.5px solid var(--tone, var(--accent)); border-radius: 50%; background: var(--vis-surface);
+  color: var(--tone, var(--accent)); font-size: .875em; font-weight: 700; }
+.vis-step:not(:last-child)::after { content: ""; position: absolute; left: calc(.875em * .875 - .5px); top: calc(1.75em * .875 + 4px); bottom: -12px; border-left: 1px solid var(--vis-line); }
+.vis-step > .vis-words { padding-top: .1em; }
+/* In the panel the number is a button that ticks its step off: a check on the step's colour once done, its words dimmed, and a ring
+   around the first step not done. A touch up to 8px around it lands on it, and its focus ring is drawn outside that ring. */
+.visual button.vis-step-num { position: relative; min-height: 0; padding: 0; }
+.visual button.vis-step-num::before { content: ""; position: absolute; inset: -8px; border-radius: 50%; }
+.visual button.vis-step-num:focus-visible { outline-offset: 6px; }
+.vis-step-num > .vis-i { width: 1em; height: 1em; }
+.vis-step-done > .vis-step-num { background: var(--tone, var(--accent)); color: var(--vis-surface); }
+.vis-step-done > .vis-words { color: var(--dim); }
+.vis-step-next > .vis-step-num { box-shadow: 0 0 0 2px var(--vis-surface), 0 0 0 4px var(--tone, var(--accent)); }
+.vis-stepper > .vis-tally:not(:empty) { margin-top: 12px; }
+
+/* flow and cycle: boxes joined by arrows, in a row that wraps from 420px and in a column below it */
+.vis-flow { display: flex; flex-direction: column; align-items: stretch; gap: 4px; }
+.visual .vis-flow-step { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.vis-flow-box { display: flex; align-items: flex-start; gap: 10px; align-self: stretch; padding: 10px 14px; border: 1px solid var(--vis-line); border-radius: var(--radius); background: var(--vis-tile); }
+.vis-flow-box > .vis-i { margin-top: .1em; color: var(--tone, var(--text)); }
+.vis-flow-step[data-tone] > .vis-flow-box { border-color: var(--tone); }
+.vis-flow-arrow { color: var(--dim); transform: rotate(90deg); }
+@container visual (min-width: 420px) {
+  .vis-flow { flex-direction: row; flex-wrap: wrap; gap: 8px 0; }
+  .visual .vis-flow-step { flex: 1 1 9em; flex-direction: row; align-items: stretch; }
+  .vis-flow-box { flex: 1; flex-direction: column; align-items: center; text-align: center; }
+  .vis-flow-box > .vis-words { flex: none; }
+  .vis-cycle .vis-flow-step:last-child > .vis-flow-arrow { display: none; }
+  .vis-flow-arrow { align-self: center; margin: 0 4px; transform: none; }
+}
+.vis-cycle { display: grid; gap: 6px; }
+.vis-back { display: flex; justify-content: center; align-items: center; gap: 6px; padding: 6px 12px; border: 1px dashed var(--vis-line); border-radius: 99px; color: var(--dim); font-size: .875em; }
+.vis-back-arrow { transform: rotate(180deg); }
+@container visual (min-width: 420px) { .vis-back { justify-self: center; } .vis-back-arrow { transform: rotate(90deg); } }
+
+/* tree: the root, then an outline on rails, 23px a level (a group's 9px margin, its 1px rail and 13px padding), a chevron before a node
+   that opens and a dot before one that does not; the title's words wrap under themselves, not under the mark. From 640px the first-level
+   branches stand side by side, each a tile with its own outline. In the panel the tools stand above it, a row is chosen by a tint and its
+   focus ring is drawn around the row alone. */
+.vis-tree { display: grid; gap: 10px; }
+.vis-tree-root { justify-self: start; padding: 6px 14px; border-radius: var(--radius); background: var(--accent); color: var(--vis-surface); font-weight: 600; }
+.vis-tree-tools { display: flex; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.visual .vis-tool { min-height: 32px; padding: 3px 12px; border-color: var(--border); background: var(--vis-surface); color: var(--text); font-size: .8125em; }
+.visual .vis-tool:hover:enabled { background: var(--vis-tint); }
+.visual .vis-ask { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vis-outline, .vis-kids { display: grid; gap: 1px; }
+.visual .vis-kids { margin-left: 9px; padding-left: 13px; border-left: 1px solid var(--vis-line); }
+.vis-node[aria-expanded="false"] > .vis-kids { display: none; }
+.vis-limb { display: flex; align-items: flex-start; gap: 8px; padding: 3px 6px; border-radius: 5px; }
+.vis-kids .vis-limb { font-size: .9375em; }
+.vis-chev { flex: none; display: grid; place-items: center; width: 10px; height: 1.45em; }
+.vis-chev::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--vis-line); }
+.vis-node:not([data-tone]) { --tone: initial; }
+.vis-node[data-tone] > .vis-limb > .vis-chev::before { background: var(--tone); }
+.vis-node[aria-expanded] > .vis-limb > .vis-chev::before { width: 0; height: 0; border: 5px solid transparent; border-left: 6px solid var(--tone, var(--dim)); border-right: 0; border-radius: 0; background: none;
+  transition: transform .15s; }
+.vis-node[aria-expanded="true"] > .vis-limb > .vis-chev::before { transform: rotate(90deg); }
+.vis-limb > .vis-i { margin-top: .1em; }
+.vis-node[data-tone] > .vis-limb > .vis-i { color: var(--tone); }
+.vis-limb > .vis-words { flex: 1; }
+.vis-node-title { font-weight: 600; }
+.vis-node[role] > .vis-limb { cursor: pointer; }
+.vis-node[role] > .vis-limb:hover { background: color-mix(in srgb, var(--text) 5%, transparent); }
+.vis-node[aria-selected="true"] > .vis-limb { background: var(--vis-tint); box-shadow: inset 3px 0 var(--accent); }
+.vis-node[aria-selected="true"] > .vis-limb .vis-text { color: var(--text); }
+.vis-node:focus-visible { outline: none; }
+.vis-node:focus-visible > .vis-limb { outline: 2px solid var(--accent); outline-offset: -2px; }
+@container visual (min-width: 640px) {
+  .vis-outline:has(> :nth-child(2)) { grid-template-columns: repeat(auto-fit, minmax(13em, 1fr)); gap: 10px; align-items: start; }
+  .vis-outline:has(> :nth-child(2)) > .vis-node { padding: 6px 4px 8px; border-radius: var(--radius); background: var(--vis-tile); }
+}
+@media (prefers-reduced-motion: reduce) { .vis-chev::before { transition: none !important; } }
+
+/* layers: bands stacked without a gap, top first, deepening downwards; a pyramid's tiers widen downwards and lighten */
+.vis-layers { display: grid; }
+.visual .vis-layer { display: flex; align-items: flex-start; gap: 12px; padding: 11px 16px; background: color-mix(in srgb, var(--tone, var(--accent)) calc(6% + var(--p) * .14%), var(--vis-surface)); }
+.vis-layer + .vis-layer { border-top: 1px solid var(--vis-surface); }
+.vis-layer:first-child { border-radius: var(--radius) var(--radius) 0 0; }
+.vis-layer:last-child { border-radius: 0 0 var(--radius) var(--radius); }
+.vis-layer:only-child { border-radius: var(--radius); }
+.vis-layer > .vis-i { margin-top: .1em; color: var(--tone, var(--text)); }
+.vis-pyramid { display: grid; justify-items: center; gap: 3px; }
+.visual .vis-tier { min-width: min(100%, 9em); padding: 9px 14px; border-radius: 4px; background: color-mix(in srgb, var(--tone, var(--accent)) calc(8% + var(--p) * .18%), var(--vis-surface)); text-align: center; }
+.vis-tier:first-child { border-radius: 10px 10px 4px 4px; }
+
+/* board: lanes with a head and their count, cards under it; four lanes to a row, two under 420px, one under 300px */
+.vis-c4 { --cols: 4; }
+@container visual (max-width: 419px) { .vis-c4 { --cols: 2; } }
+@container visual (max-width: 299px) { .vis-board { --cols: 1; } }
+.vis-board { display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); align-items: start; gap: 10px; }
+.visual .vis-lane { display: grid; gap: 8px; padding: 10px; border-radius: var(--radius); background: color-mix(in srgb, var(--text) 4%, var(--vis-surface)); border-top: 3px solid var(--tone, var(--vis-line)); }
+.vis-lane-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.vis-lane-title { font-size: .875em; font-weight: 600; }
+.vis-count { flex: none; min-width: 1.6em; padding: 0 6px; border-radius: 99px; background: var(--vis-track); font-size: .75em; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+.vis-cards { display: grid; gap: 6px; }
+.visual .vis-card { padding: 8px 10px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); font-size: .875em; line-height: 1.35; }
+
+/* quadrant: a 2 × 2 grid, the y axis up its left side and the x axis along its bottom; a column of four under 300px */
+.vis-quadrant { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "y q" ". x"; gap: 6px; }
+.vis-quads { grid-area: q; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.visual .vis-quad { padding: 12px 14px; border-radius: var(--radius); background: var(--vis-tile); }
+.vis-quad[data-tone] { background: color-mix(in srgb, var(--tone) 14%, var(--vis-tile)); }
+.vis-quad .vis-points { margin-top: 4px; }
+.vis-axis-x, .vis-axis-y { display: flex; align-items: center; gap: 6px; color: var(--dim); font-size: .8125em; font-weight: 600; }
+.vis-axis-x { grid-area: x; justify-content: flex-end; }
+.vis-axis-y { grid-area: y; justify-content: flex-end; writing-mode: vertical-rl; transform: rotate(180deg); }
+.vis-axis-x > .vis-i, .vis-axis-y > .vis-i { width: 1em; height: 1em; }
+@container visual (max-width: 299px) {
+  .vis-quadrant { grid-template-columns: minmax(0, 1fr); grid-template-areas: "y" "x" "q"; }
+  .vis-quads { grid-template-columns: minmax(0, 1fr); }
+  .vis-axis-y, .vis-axis-x { justify-content: flex-start; writing-mode: horizontal-tb; transform: none; }
+  .vis-axis-y > .vis-up { transform: rotate(180deg); }
+}
+
+/* venn: two overlapping shapes key the columns only A, both and only B; two sets stand side by side */
+.vis-venn-wrap { display: grid; gap: 12px; max-width: 30em; }
+.vis-venn-shapes { position: relative; aspect-ratio: 4.2; }
+.vis-venn-a, .vis-venn-b { position: absolute; top: 0; bottom: 0; width: 56%; border: 2px solid var(--seg); border-radius: 50%; background: color-mix(in srgb, var(--seg) 20%, transparent); }
+.vis-venn-a { left: 4%; --seg: var(--chart-1); }
+.vis-venn-b { right: 4%; --seg: var(--chart-3); }
+.vis-venn { display: grid; grid-template-columns: repeat(var(--sets), minmax(0, 1fr)); gap: 10px 16px; }
+.vis-venn-2 { --sets: 2; }
+.vis-venn-3 { --sets: 3; }
+@container visual (max-width: 299px) { .vis-venn { --sets: 1; } }
+.visual .vis-set-title { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; font-size: .9375em; font-weight: 600; }
+.vis-venn-3 .vis-set-title::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--chart-1); }
+.vis-venn-3 .vis-set:nth-child(2) .vis-set-title::before { background: linear-gradient(90deg, var(--chart-1) 50%, var(--chart-3) 50%); }
+.vis-venn-3 .vis-set:nth-child(3) .vis-set-title::before { background: var(--chart-3); }
+@container visual (min-width: 300px) { .vis-venn-3 .vis-set:nth-child(2) { text-align: center; } .vis-venn-3 .vis-set:nth-child(2) .vis-set-title { justify-content: center; }
+  .vis-venn-3 .vis-set:nth-child(2) .vis-points { list-style: none; padding-left: 0; } .vis-venn-3 .vis-set:nth-child(3) { text-align: end; } .vis-venn-3 .vis-set:nth-child(3) .vis-set-title { justify-content: flex-end; }
+  .vis-venn-3 .vis-set:nth-child(3) .vis-points { list-style: none; padding-left: 0; } }
+
+/* versus: the two sides' values with the aspect between them */
+.visual table.vis-versus { width: 100%; margin: 0 auto; table-layout: fixed; border-collapse: collapse; font-size: .9375em; }
+.visual .vis-versus :is(th, td) { position: static; min-width: 0; padding: 8px 6px; border: 0; border-bottom: 1px solid var(--border); background: none; box-shadow: none; text-align: center; vertical-align: middle; }
+.visual .vis-versus tr > :nth-child(2) { width: 36%; color: var(--dim); font-size: .875em; font-weight: 400; }
+.visual .vis-versus thead th { padding-bottom: 10px; border-bottom: 2px solid var(--chart-1); font-weight: 700; }
+.visual .vis-versus thead th:last-child { border-bottom-color: var(--chart-3); }
+.visual .vis-versus thead td { font-style: italic; }
+.visual .vis-versus td { font-weight: 600; font-variant-numeric: tabular-nums; }
+.visual .vis-versus tbody tr:last-child > * { border-bottom: 0; }
+
+/* pros and cons: two columns of points marked plus and minus, one under 300px */
+.vis-proscons { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12em), 1fr)); gap: 14px 24px; }
+@container visual (max-width: 299px) { .vis-proscons { grid-template-columns: minmax(0, 1fr); } }
+.vis-side-pass { --tone: var(--accent); }
+.vis-side-fail { --tone: var(--danger); }
+.visual .vis-side-title { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 2px solid var(--tone); color: var(--tone); font-weight: 700; }
+.vis-pcs { display: grid; gap: 8px; }
+.visual .vis-pc { display: flex; align-items: flex-start; gap: 10px; }
+.vis-pc-title { font-size: .9375em; }
+.vis-pc-mark { position: relative; flex: none; width: 1.125em; height: 1.125em; margin-top: .15em; border-radius: 50%; background: color-mix(in srgb, var(--tone) 16%, var(--vis-surface)); }
+.vis-pc-mark::before, .vis-side-pass .vis-pc-mark::after { content: ""; position: absolute; inset: 0; margin: auto; width: 50%; height: 2px; border-radius: 1px; background: var(--tone); }
+.vis-side-pass .vis-pc-mark::after { width: 2px; height: 50%; }
+
+/* quote: a pull quote in the serif, its mark in the accent, who said it under it */
+.vis-quotes { display: grid; gap: 18px; }
+.visual .vis-quote { position: relative; margin: 0; padding: 4px 0 0 2.25em; }
+.vis-quote::before { content: "\201C" / ""; position: absolute; left: 0; top: -.1em; color: var(--accent); font: 700 3em/1 var(--serif, Georgia, serif); }
+.visual .vis-quote-text { margin: 0; padding: 0; border: 0; color: var(--text); font: 600 1.1875em/1.4 var(--serif, Georgia, serif); }
+.vis-quote-by { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin-top: 10px; font-size: .9375em; }
+.vis-quote-name { font-weight: 600; }
+.vis-quote-name::before { content: "— " / ""; color: var(--dim); }
+
+/* terms and facts: definition lists, ruled; terms stand beside their definitions from 420px, facts in columns of pairs */
+.vis-terms, .vis-facts { display: grid; }
+.vis-term { padding: 10px 0; border-top: 1px solid var(--border); }
+.vis-term:first-child { padding-top: 0; border-top: 0; }
+.vis-term > dt { font-weight: 600; }
+.vis-term > dd { margin-top: 2px; color: var(--dim); font-size: .9375em; }
+@container visual (min-width: 420px) { .vis-term { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr); gap: 20px; } .vis-term > dd { margin-top: 0; } }
+.visual .vis-facts { --row: 13.5em; --pad: 7px; }
+/* a value that does not fit beside its label goes under it, at the row's end, so neither breaks inside a word to make room */
+.vis-fact { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 16px; }
+.vis-fact > dt { color: var(--dim); font-size: .9375em; }
+.vis-fact > dd { margin-left: auto; font-weight: 600; text-align: end; font-variant-numeric: tabular-nums; }
+
+/* questions and answers: native disclosures, ruled, a chevron that turns open */
+.visual .vis-q { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; }
+.visual .vis-q:first-child { border-top: 1px solid var(--border); }
+.visual .vis-q > summary { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0; padding: 10px 0; border: 0; color: var(--text); font-size: 1em; font-weight: 600; list-style: none; }
+.vis-q > summary::-webkit-details-marker { display: none; }
+.vis-q > summary::after { content: ""; flex: none; width: .45em; height: .45em; margin-right: 4px; border: solid var(--dim); border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); transition: transform .15s; }
+.vis-q[open] > summary::after { transform: translateY(15%) rotate(225deg); }
+.vis-q > p { padding: 0 0 12px; font-size: .9375em; }
+@media (prefers-reduced-motion: reduce) { .vis-q > summary::after { transition: none; } }
+/* a quiz as an exported page shows it: each question, its options lettered, and its answer in a closed disclosure; printed, the answers
+   stand together after the questions instead (the panel draws Studio's quiz, studio.css) */
+.vis-quiz-list, .vis-quiz-titled { display: grid; gap: 16px; }
+.vis-quiz-options { display: grid; gap: 2px; margin: 6px 0 2px; font-size: .9375em; }
+.vis-quiz-key { display: none; font-size: .9375em; }
+@media print { .vis-quiz-q > .vis-q { display: none; } .vis-quiz-key { display: grid; gap: 4px; } }
+
+/* checklist: a box per task, checked when done, and the count done under it */
+.visual .vis-task { flex-wrap: nowrap; gap: 12px; }
+.vis-box-mark { flex: none; display: grid; place-items: center; width: 1.125em; height: 1.125em; margin-top: .15em; border: 1.5px solid var(--control-border, var(--dim)); border-radius: 4px; }
+.vis-checked { border-color: var(--accent); background: var(--accent); color: var(--vis-surface); }
+.vis-checked > .vis-i { width: .875em; height: .875em; }
+.vis-done .vis-row-title { color: var(--dim); }
+.vis-checks { display: grid; gap: 10px; }
+.visual .vis-tally { color: var(--dim); font-size: .8125em; font-weight: 600; }
+
+/* tags: pills that wrap */
+.vis-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.visual .vis-tags > .vis-pill { margin: 0; padding: 2px 10px; }
+
+/* people: a round badge of initials, the name, the role and a line; two to a row from 520px */
+@container visual (min-width: 520px) { .vis-people:has(> :nth-child(2)) { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
+  .vis-people:has(> :nth-child(2)) > .vis-person:nth-child(2) { padding-top: 0; border-top: 0; } }
+.visual .vis-person { flex-wrap: nowrap; gap: 12px; }
+.vis-avatar { flex: none; display: grid; place-items: center; width: 2.5em; height: 2.5em; border-radius: 50%; background: color-mix(in srgb, var(--tone, var(--seg)) 22%, var(--vis-surface)); font-size: .875em; font-weight: 700; letter-spacing: .02em; }
+.vis-role { color: var(--dim); font-size: .8125em; font-weight: 600; }
+
+/* dialogue: turns as bubbles under their speaker's name; a new speaker takes the other side from 420px */
+.vis-dialogue { display: grid; gap: 10px; }
+.visual .vis-turn { display: grid; justify-items: start; gap: 3px; max-width: 100%; }
+.vis-speaker { padding: 0 4px; color: var(--dim); font-size: .75em; font-weight: 700; }
+.vis-said { padding: 8px 12px; border-radius: 4px 12px 12px 12px; background: var(--vis-tile); font-size: .9375em; }
+.vis-turn-r > .vis-said { background: var(--vis-tint); }
+.vis-turn[data-tone] > .vis-said { box-shadow: inset 3px 0 var(--tone); }
+@container visual (min-width: 420px) {
+  .visual .vis-turn { max-width: 82%; }
+  .visual .vis-turn-r { justify-self: end; justify-items: end; }
+  .vis-turn-r > .vis-said { border-radius: 12px 4px 12px 12px; }
+}

@@ -1,0 +1,32 @@
+{
+ "_source": "An invented talk in the shape of ytInitialPlayerResponse. Only videoDetails, storyboards and the caption track list are kept.",
+ "videoDetails": {
+  "videoId": "Hv3TqK9wR_e",
+  "title": "[1hr Talk] Moving a Library Without Closing It",
+  "lengthSeconds": "3588",
+  "author": "Foundry Lane Talks",
+  "shortDescription": "A one-hour talk for anyone who has wondered how a public library moves house without ever closing: how a collection is counted, packed, labelled, carried and shelved again, where the plan went wrong, how it compares with a hospital move and a school move, and the practical trouble that waits on opening day.\nUpdated September 2026 (every library does this differently!).\n\nContext: I gave this talk at the Eastfield Library staff day and nobody filmed it. Several colleagues asked for a copy afterwards, so I reworked the slides, recorded it again in the stockroom of the old building after closing time (excuse the shelving behind me) and put it here.\n\n- Slides as PDF: https://files.foundry-lane.example/talks/moving-a-library.pdf (14MB)\n- Slides as ODP: https://files.foundry-lane.example/talks/moving-a-library.odp (38MB)\n\nA few things I should have said (more to come as people write in):\n- A bigger crew does not make a count more correct, it only counts the same shelf twice as fast. Be careful with any total that came from one person's memory. That said, if the number was scanned and printed on the crate label itself, you can trust it a good deal more when you unpack. TLDR: do not trust a box that has no list. For example, in the tools section, I would always scan the first and the last crate of every cart.\n- How does a crate find its shelf? It carries a code, e.g. |ROW-14|. The crew at the new building reads the number after the bar, walks to the matching bay and unpacks there. How does the crew know where row 14 is? A floor plan taped to every door, plus a walk-through the day before. The same codes can also be printed on the shelf ends (the “bay label”).\n- You might also enjoy my 2019 post \"A Short Defence of Colour-Coded Tape\". The way we label crates today is much the same, except the tape became stickers. http://notes.foundry-lane.example/2019/05/21/colour-coded-tape/\n- The crew sheet from moving day, a 1000-line spreadsheet, is here: https://files.foundry-lane.example/talks/crew-sheet.csv\n\nChapters:\nPart 1: Planning\n00:00:00 Intro: Moving a Library Without Closing It\n00:00:45 Why Libraries Move\n00:03:12 Counting the Collection\n00:07:51 Box Labels That Survive\n00:10:40 How do crates travel?\n00:15:05 Packing Crews and Volunteers\n00:18:50 Summary so far\n00:21:58 Appendix: Carts, Dollies, Pallets, Straps, Elevators\nPart 2: Moving Day\n00:26:20 Shelving Order Rules\n00:29:01 Tools (Tape Guns, Scanners, Trolleys, Radios)\n00:33:15 Doors and Signs (Day One)\n00:35:00 Phones, Desks 1/2\n00:38:10 Lost Books, Found Books\n00:40:33 Reader Help Desk\n00:42:32 Fines, Forgiveness\nPart 3: Opening\n00:45:11 Opening Week Intro\n00:46:20 Queues\n00:51:06 Noise Complaints\n00:56:11 Returns Backlog\n00:58:39 Opening Week conclusions\nEnd\n00:59:07 Outro\n\nReuse\nYou may show this recording and its slides in staff training, classes and community workshops. Please do not sell them, post them as part of a paid course, or edit them so that they say something else."
+ },
+ "storyboards": {
+  "playerStoryboardSpecRenderer": {
+   "spec": "https://i.ytimg.com/sb/Hv3TqK9wR_e/storyboard3_L$L/$N.jpg?sqp=-On7iRNHrmpOvReV2Yst9eK02ilqB-xwBtgD3exjB4==|48#27#100#10#10#0#default#rs$11ERs3sVneQrg8sfWIKhjBv_j_b4K8C0I0|80#45#360#10#10#10000#M$M#rs$DT5n2Lk6ptj5ZW2AshIo0VTZr9_XiZ0PPR|160#90#360#5#5#10000#M$M#rs$VpuKH7-Dea0iL2HQIR7xvDYegjGAqkdE01|320#180#360#3#3#10000#M$M#rs$DoPlJa_QNkn0Fbzj2uzz3iiioimLMaJPIK",
+   "recommendedLevel": 3,
+   "fineScrubbingRecommendedLevel": 2,
+   "highResolutionRecommendedLevel": 3
+  }
+ },
+ "captions": {
+  "playerCaptionsTracklistRenderer": {
+   "captionTracks": [
+    {
+     "baseUrl": "https://www.youtube.com/api/timedtext?v=Hv3TqK9wR_e",
+     "languageCode": "en",
+     "kind": "asr",
+     "name": {
+      "simpleText": "English (auto-generated)"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "_source": "An invented model list in the shape of the answer to GET https://chatgpt.com/backend-api/codex/models: each model with the fields Knowledge Wizard reads.",
+ "models": [
+  {
+   "slug": "gpt-9.2-quill",
+   "display_name": "GPT-9.2-Quill",
+   "description": "Quick everyday model for writing and code.",
+   "default_reasoning_level": "low",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 1,
+   "context_window": 500000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.166.0"
+  },
+  {
+   "slug": "gpt-9.2-atlas",
+   "display_name": "GPT-9.2-Atlas",
+   "description": "Deepest model, for long and difficult work.",
+   "default_reasoning_level": "low",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 2,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.166.0"
+  },
+  {
+   "slug": "gpt-9.1-lens",
+   "display_name": "GPT-9.1 Lens",
+   "description": "Model that reads screenshots, charts and page layouts well.",
+   "default_reasoning_level": "low",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 3,
+   "context_window": 500000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.153.0"
+  },
+  {
+   "slug": "gpt-spare",
+   "display_name": "GPT-Spare",
+   "description": "Small backup model for light work.",
+   "default_reasoning_level": "medium",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    }
+   ],
+   "visibility": "hide",
+   "supported_in_api": true,
+   "priority": 4,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.144.0"
+  },
+  {
+   "slug": "gpt-9.1-quill",
+   "display_name": "GPT-9.1-Quill",
+   "description": "Earlier everyday model for writing and code.",
+   "default_reasoning_level": "low",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 5,
+   "context_window": 500000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.153.0"
+  },
+  {
+   "slug": "gpt-9-atlas",
+   "display_name": "GPT-9-Atlas",
+   "description": "Earlier deep model for long and difficult work.",
+   "default_reasoning_level": "low",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 6,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.153.0"
+  },
+  {
+   "slug": "gpt-9-quill",
+   "display_name": "GPT-9-Quill",
+   "description": "Older everyday model, kept for work begun with it.",
+   "default_reasoning_level": "medium",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 7,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.155.0"
+  },
+  {
+   "slug": "gpt-9-pip",
+   "display_name": "GPT-9-Pip",
+   "description": "Small, inexpensive model for short tasks.",
+   "default_reasoning_level": "medium",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 8,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.155.0"
+  },
+  {
+   "slug": "gpt-8.3-quill",
+   "display_name": "GPT-8.3-Quill",
+   "description": "Retiring everyday model.",
+   "default_reasoning_level": "low",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "hide",
+   "supported_in_api": true,
+   "priority": 9,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": {
+    "model": "gpt-9.2-quill",
+    "migration_markdown": "GPT-8.3 Quill leaves the list on 1 January 2030.\n\nPick GPT-9.2 Quill to go on working.",
+    "retirement_at": "2030-01-01T00:00:00Z"
+   },
+   "minimal_client_version": "0.144.0"
+  },
+  {
+   "slug": "gpt-8.3-lens",
+   "display_name": "GPT-8.3-Lens",
+   "description": "Retiring model for screens and layouts.",
+   "default_reasoning_level": "medium",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    },
+    {
+     "effort": "ultra",
+     "description": "The longest thinking, shared out to helpers"
+    }
+   ],
+   "visibility": "hide",
+   "supported_in_api": true,
+   "priority": 10,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": {
+    "model": "gpt-9.1-lens",
+    "migration_markdown": "GPT-8.3 Lens leaves the list on 1 January 2030.\n\nPick GPT-9.1 Lens to go on working.",
+    "retirement_at": "2030-01-01T00:00:00Z"
+   },
+   "minimal_client_version": "0.144.0"
+  },
+  {
+   "slug": "gpt-8.6-pip",
+   "display_name": "GPT-8.6-Pip",
+   "description": "Older small model for short tasks.",
+   "default_reasoning_level": "medium",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    }
+   ],
+   "visibility": "list",
+   "supported_in_api": true,
+   "priority": 11,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.144.0"
+  },
+  {
+   "slug": "codex-checker",
+   "display_name": "Codex Checker",
+   "description": "Small model that checks an action before it runs.",
+   "default_reasoning_level": "medium",
+   "supported_reasoning_levels": [
+    {
+     "effort": "low",
+     "description": "Short thinking and quick answers"
+    },
+    {
+     "effort": "medium",
+     "description": "Some thinking for everyday questions"
+    },
+    {
+     "effort": "high",
+     "description": "Longer thinking for harder questions"
+    },
+    {
+     "effort": "xhigh",
+     "description": "Very long thinking for hard problems"
+    },
+    {
+     "effort": "max",
+     "description": "The longest single line of thinking"
+    }
+   ],
+   "visibility": "hide",
+   "supported_in_api": true,
+   "priority": 12,
+   "context_window": 272000,
+   "max_context_window": 872000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "upgrade": null,
+   "minimal_client_version": "0.98.0"
+  }
+ ]
+}

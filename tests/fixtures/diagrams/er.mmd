@@ -1,0 +1,16 @@
+erDiagram
+    BRIDGE ||--o{ INSPECTION : "is checked by"
+    INSPECTION ||--|{ FINDING : records
+    FINDING }o--|| COMPONENT : concerns
+    BRIDGE {
+        string name
+        int opened_year
+    }
+    INSPECTION {
+        date carried_out
+        string inspector_name
+    }
+    FINDING {
+        string severity
+        string description
+    }

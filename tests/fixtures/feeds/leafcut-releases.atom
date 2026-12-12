@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xml:lang="en-US">
+  <id>tag:forge.example,2008:https://forge.example/ferndale-labs/leafcut/releases</id>
+  <link type="text/html" rel="alternate" href="https://forge.example/ferndale-labs/leafcut/releases"/>
+  <link type="application/atom+xml" rel="self" href="https://forge.example/ferndale-labs/leafcut/releases.atom"/>
+  <title>Release notes from leafcut</title>
+  <updated>2026-09-02T10:12:41Z</updated>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v6.0.0</id>
+    <updated>2026-09-02T10:12:41Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v6.0.0"/>
+    <title>v6.0.0</title>
+    <content type="html">&lt;p&gt;Set the version in package.json and in the changelog (&lt;a class=&quot;issue-link js-issue-link&quot; data-error-text=&quot;Failed to load title&quot; data-id=&quot;3071126550&quot; data-permission-text=&quot;Title is private&quot; data-url=&quot;https://forge.example/ferndale-labs/leafcut/issues/241&quot; data-hovercard-type=&quot;pull_request&quot; data-hovercard-url=&quot;/ferndale-labs/leafcut/pull/241/hovercard&quot; href=&quot;https://forge.example/ferndale-labs/leafcut/pull/241&quot;&gt;#241&lt;/a&gt;)&lt;/p&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/5.3.2</id>
+    <updated>2026-08-11T14:03:27Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/5.3.2"/>
+    <title>5.3.2 release (#236)</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Drop &#39;(draft)&#39; from the changelog&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Raise the patch number&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v2.8.1</id>
+    <updated>2026-07-29T08:44:09Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v2.8.1"/>
+    <title>v2.8.1</title>
+    <content type="html">&lt;p&gt;v2.8.1&lt;/p&gt;</content>
+    <author>
+      <name>tamsin-r</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/6104388?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v4.2.5</id>
+    <updated>2026-07-27T15:21:36Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v4.2.5"/>
+    <title>v4.2.5</title>
+    <content type="html">&lt;p&gt;v4.2.5&lt;/p&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v4.2.4</id>
+    <updated>2026-07-27T14:58:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v4.2.4"/>
+    <title>v4.2.4</title>
+    <content type="html">&lt;p&gt;Bump the package version to 4.2.4&lt;/p&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v3.1.9</id>
+    <updated>2026-07-27T15:40:55Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v3.1.9"/>
+    <title>v3.1.9</title>
+    <content type="html">&lt;p&gt;v3.1.9&lt;/p&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v5.3.1</id>
+    <updated>2026-07-20T09:35:18Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v5.3.1"/>
+    <title>v5.3.1: 5.3.1 release (#219)</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Rename the changelog heading&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Commit the package.json change&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v5.3.0</id>
+    <updated>2026-02-17T16:20:44Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v5.3.0"/>
+    <title>v5.3.0</title>
+    <content type="html">&lt;p&gt;v5.3.0&lt;/p&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v5.2.0</id>
+    <updated>2026-02-09T11:08:52Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v5.2.0"/>
+    <title>v5.2.0</title>
+    <content type="html">&lt;p&gt;v5.2.0&lt;/p&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+  <entry>
+    <id>tag:forge.example,2008:Repository/870412/v5.0.0</id>
+    <updated>2026-02-03T10:47:13Z</updated>
+    <link rel="alternate" type="text/html" href="https://forge.example/ferndale-labs/leafcut/releases/tag/v5.0.0"/>
+    <title>v5.0.0 released (#188)</title>
+    <content type="html">&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Drop &#39;(pending release)&#39; from the changelog, the release is next&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;v5.0.0&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <author>
+      <name>oakley-dev</name>
+    </author>
+    <media:thumbnail height="30" width="30" url="https://avatars.forge.example/u/5530127?s=60&amp;v=4"/>
+  </entry>
+</feed>

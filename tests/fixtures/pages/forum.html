@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Best way to pass auth headers through a reverse proxy? - Self-hosting Forum</title>
+</head>
+<body id="phpbb" class="section-viewtopic ltr">
+<div id="wrap">
+  <header id="page-header">
+    <div class="headerbar"><a class="logo" href="/">Self-hosting Forum</a>
+      <ul class="user-nav"><li><a href="/login">Login</a></li><li><a href="/register">Register</a></li><li><a href="/faq">FAQ</a></li></ul>
+    </div>
+    <div class="navbar"><ul class="crumbs"><li><a href="/">Board index</a></li><li><a href="/networking">Networking</a></li><li><a href="/networking/proxies">Reverse proxies</a></li></ul></div>
+  </header>
+  <div id="page-body">
+    <h2 class="topic-title"><a href="/topic/9120">Best way to pass auth headers through a reverse proxy?</a></h2>
+    <div class="action-bar"><a class="button" href="/reply">Post reply</a> <span>Search this topic…</span> <span class="pagination">5 posts • Page 1 of 1</span></div>
+
+    <div id="p101" class="post bg2">
+      <div class="postbody">
+        <p class="author"><strong><a href="/u/nginx_newbie">nginx_newbie</a></strong> » Tue Feb 03, 2026 9:14 am</p>
+        <div class="content">
+          <p>I run a small Nextcloud instance behind nginx and I want to forward the authenticated username to a second backend, a Grafana dashboard. Grafana supports auth proxy mode, but the header never arrives.</p>
+          <p>This is the location block I am using:</p>
+          <div class="codebox"><pre><code>location /grafana/ {
+    proxy_pass http://127.0.0.1:3000/;
+    proxy_set_header X-WEBAUTH-USER $remote_user;
+}</code></pre></div>
+          <p>Grafana logs show an anonymous login every time. What am I missing?</p>
+        </div>
+      </div>
+      <dl class="postprofile"><dt><a href="/u/nginx_newbie">nginx_newbie</a></dt><dd>Posts: 12</dd><dd>Joined: Mon Jan 05, 2026 6:02 pm</dd></dl>
+    </div>
+
+    <div id="p102" class="post bg1">
+      <div class="postbody">
+        <p class="author"><strong><a href="/u/packet_pete">packet_pete</a></strong> » Tue Feb 03, 2026 10:40 am</p>
+        <div class="content">
+          <blockquote><cite>nginx_newbie wrote:</cite> proxy_set_header X-WEBAUTH-USER $remote_user;</blockquote>
+          <p>$remote_user is only set when nginx itself performs basic authentication. Your login is handled by Nextcloud, so the variable is empty and nginx drops the header instead of sending an empty one.</p>
+        </div>
+      </div>
+      <dl class="postprofile"><dt><a href="/u/packet_pete">packet_pete</a></dt><dd>Posts: 2,481</dd><dd>Joined: Sat Mar 12, 2022 3:30 pm</dd></dl>
+    </div>
+
+    <div id="p103" class="post bg2">
+      <div class="postbody">
+        <p class="author"><strong><a href="/u/nginx_newbie">nginx_newbie</a></strong> » Tue Feb 03, 2026 11:05 am</p>
+        <div class="content"><p>That explains it. Is there a supported way to ask Nextcloud who the user is before the request is proxied?</p></div>
+      </div>
+      <dl class="postprofile"><dt><a href="/u/nginx_newbie">nginx_newbie</a></dt><dd>Posts: 13</dd><dd>Joined: Mon Jan 05, 2026 6:02 pm</dd></dl>
+    </div>
+
+    <div id="p104" class="post bg1">
+      <div class="postbody">
+        <p class="author"><strong><a href="/u/gateway_gwen">gateway_gwen</a></strong> » Tue Feb 03, 2026 1:58 pm</p>
+        <div class="content">
+          <p>Use the <code>auth_request</code> module. nginx makes a subrequest to an endpoint that returns the user in a response header, and you copy that header onto the proxied request with <code>auth_request_set</code>. The endpoint only has to answer 200 for a valid session and 401 otherwise.</p>
+          <div class="codebox"><pre><code>auth_request /auth;
+auth_request_set $user $upstream_http_x_user;
+proxy_set_header X-WEBAUTH-USER $user;</code></pre></div>
+        </div>
+      </div>
+      <dl class="postprofile"><dt><a href="/u/gateway_gwen">gateway_gwen</a></dt><dd>Posts: 640</dd><dd>Joined: Thu Aug 19, 2021 8:11 am</dd></dl>
+    </div>
+
+    <div id="p105" class="post bg2">
+      <div class="postbody">
+        <p class="author"><strong><a href="/u/nginx_newbie">nginx_newbie</a></strong> » Wed Feb 04, 2026 7:47 am</p>
+        <div class="content"><p>Solved. The auth_request subrequest hit /apps/user_status and the username showed up in Grafana after I added the header mapping. Thanks both of you, marking this topic as resolved.</p></div>
+        <div class="signature">--<br>Running Debian since 2009. Ask me about ZFS.</div>
+      </div>
+      <dl class="postprofile"><dt><a href="/u/nginx_newbie">nginx_newbie</a></dt><dd>Posts: 14</dd><dd>Joined: Mon Jan 05, 2026 6:02 pm</dd></dl>
+    </div>
+
+    <form class="quick-reply" action="/reply" method="post">
+      <h3>Quick Reply</h3>
+      <textarea name="message" rows="6" cols="76" placeholder="Write your reply"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  <aside class="sidebar">
+    <h3>Similar topics</h3>
+    <ul>
+      <li><a href="/topic/8800">Traefik forward auth with Authelia</a></li>
+      <li><a href="/topic/7312">Caddy basic_auth passthrough</a></li>
+      <li><a href="/topic/6044">Cloudflare tunnel and X-Forwarded-For</a></li>
+    </ul>
+    <h3>Who is online</h3>
+    <p>In total there are 41 users online :: 3 registered, 0 hidden and 38 guests</p>
+  </aside>
+  <footer id="page-footer"><p>Powered by Boardsoft Forum Software · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/cookies">Delete cookies</a> · All times are UTC</p></footer>
+</div>
+</body>
+</html>

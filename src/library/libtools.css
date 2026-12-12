@@ -1,0 +1,9 @@
+/* Library tools: the line under an answer that says what the model searched and read, and the setting. Colors come from the custom properties in panel.css and theme.css. */
+
+/* it opens the answer's information block, so it takes the rule above that block, and the block below it continues without one */
+.library-log { margin: 14px 0 0; padding-top: 8px; border-top: 1px solid var(--border); line-height: 1.6; }
+.library-log + .answer-info { margin-top: 0; padding-top: 0; border-top: 0; }
+.library-log .citation { min-height: 24px; vertical-align: baseline; }
+.library-tools-settings { margin-bottom: 12px; }
+
+@media print { .library-log { display: none !important; } }

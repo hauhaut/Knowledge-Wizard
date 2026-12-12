@@ -1,0 +1,48 @@
+/* Conversation: the model's reasoning, the answer footer and its controls, quote checks. Colors come from the custom properties in panel.css. */
+
+/* reasoning: open while the model thinks, folded when its answer starts. It sits inside .markdown, so it overrides the plain <details> look */
+.markdown .thinking { margin: 0 0 14px; padding: 0; border: 0; border-left: 2px solid var(--quote-rule); border-radius: 0 var(--radius) var(--radius) 0; background: var(--tint); font-size: var(--fs-control); line-height: 1.55; }
+.markdown .thinking > summary { margin: 0; padding: 7px 12px; border: 0; color: var(--dim); font-size: var(--fs-small); font-weight: 600; cursor: pointer; }
+.markdown .thinking[open] > summary { margin: 0; border: 0; }
+.thinking-text { max-height: 14em; overflow: auto; padding: 0 12px 10px; color: var(--dim); white-space: pre-wrap; overflow-wrap: anywhere; scrollbar-width: thin; scrollbar-color: var(--scrollbar) transparent; }
+
+/* under an answer: where it came from and how it ended (.answer-info), then its buttons. The renderer's bar, this conversation's controls and
+   Read aloud are three elements that other features add to, so they stay three; laid out as groups of nothing, their buttons run on as one line
+   and wrap where the line ends. */
+.answer-info { margin: var(--sp-4) 0 var(--sp-1); padding-top: var(--sp-2); border-top: 1px solid var(--border); }
+.answer-meta { margin: 0 0 var(--sp-1); color: var(--dim); font-size: var(--fs-meta); line-height: 1.5; overflow-wrap: anywhere; }
+.answer-cut { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px var(--sp-2); margin: 6px 0 var(--sp-1); padding: 2px var(--sp-1) 2px 10px; border-left: 3px solid var(--callout-warning); border-radius: 0 var(--radius) var(--radius) 0; background: var(--tint); font-size: var(--fs-control); font-weight: 600; }
+.answer-cut button { color: var(--accent); }
+.answer-tools, .answer-actions, .answer-voice { display: contents; }
+.answer-tools button, .answer-actions button, .answer-voice button { margin: 0; padding: 3px var(--sp-2); font-weight: 500; vertical-align: top; }
+.answer-voice .voice-play { margin-left: 6px; }
+/* the buttons with an icon are only icons here: the label is the button's name and tooltip, and is drawn while the button says something
+   else (Copied, Pinned, Confirm delete). Read aloud keeps its words: it is the one whose words change. */
+:is(.answer-tools, .answer-actions, .answer-voice) button[class*="icon-"]::before { content: ""; flex: none; width: 16px; height: 16px; background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.icon-copy { --icon: url("../../icons/ui/copy.svg"); }
+.icon-page { --icon: url("../../icons/ui/page.svg"); }
+.icon-pin { --icon: url("../../icons/ui/pin.svg"); }
+.icon-speaker { --icon: url("../../icons/ui/speaker.svg"); }
+.icon-refresh { --icon: url("../../icons/ui/refresh.svg"); }
+.icon-edit { --icon: url("../../icons/ui/edit.svg"); }
+.icon-trash { --icon: url("../../icons/ui/trash.svg"); }
+:is(.answer-tools, .answer-actions) button:not([data-done], [data-confirm]) { min-width: 28px; padding: 3px 5px; }
+:is(.answer-tools, .answer-actions) button:not([data-done], [data-confirm]) .btn-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+:is(.answer-tools, .answer-actions) :is([data-done], [data-confirm])::before { display: none; }
+.turn { margin: 0 0 var(--sp-2); }
+
+/* citation checks (evidence.js): the mark after a checked citation, the passage shown on hover and focus, and figures in no source */
+button.citation[data-check]::after { margin-left: 4px; font-weight: 700; }
+button.citation:is([data-check="found"], [data-check="matched"])::after { content: "✓"; color: var(--accent); }
+button.citation:is([data-check="related"], [data-check="figures"])::after { content: "≈"; color: var(--callout-warning); }
+button.citation:is([data-check="missing"], [data-check="unmatched"], [data-check^="unsent"])::after { content: "✗"; color: var(--danger); }
+::highlight(unsourced) { text-decoration: underline dotted var(--callout-warning) 2px; text-underline-offset: 3px; }
+.quote-preview { inset: auto; margin: 0; width: min(380px, calc(100vw - 16px)); max-height: 40vh; overflow: auto; padding: 10px 12px; border: 1px solid var(--border); border-left-width: 3px; border-radius: 6px; background: var(--panel); color: var(--text); box-shadow: 0 6px 24px var(--shadow); font-size: 13px; line-height: 1.5; }
+.quote-preview:is([data-check="found"], [data-check="matched"]) { border-left-color: var(--accent); }
+.quote-preview:is([data-check="related"], [data-check="figures"]) { border-left-color: var(--callout-warning); }
+.quote-preview:is([data-check="missing"], [data-check="unmatched"], [data-check^="unsent"]) { border-left-color: var(--danger); }
+.quote-verdict { margin: 0 0 6px; color: var(--dim); font-size: 12px; font-weight: 600; overflow-wrap: anywhere; }
+.quote-passage { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.quote-preview mark { background: var(--highlight); color: var(--on-highlight); }
+
+@media print { .thinking, .q-prompt, .answer-info, .answer-actions, .follow-ups, .quote-preview { display: none !important; } }

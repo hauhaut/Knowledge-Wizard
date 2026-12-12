@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns="http://purl.org/rss/1.0/"
+ xmlns:admin="http://webns.net/mvcb/"
+ xmlns:content="http://purl.org/rss/1.0/modules/content/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+ xmlns:syn="http://purl.org/rss/1.0/modules/syndication/"
+ xmlns:taxo="http://purl.org/rss/1.0/modules/taxonomy/"
+>
+
+<channel rdf:about="https://feeds.example/">
+<title>Hollow Oak Dispatch</title>
+<link>https://feeds.example/</link>
+<description>Small stories for curious people</description>
+<dc:language>en-us</dc:language>
+<dc:rights>Invented sample feed for tests.</dc:rights>
+<dc:date>2026-03-18T22:40:22+00:00</dc:date>
+<dc:publisher>Hollow Oak Media</dc:publisher>
+<dc:creator>feedback@feeds.example</dc:creator>
+<dc:subject>Technology</dc:subject>
+<syn:updateBase>1970-01-01T00:00+00:00</syn:updateBase>
+<syn:updateFrequency>1</syn:updateFrequency>
+<syn:updatePeriod>hourly</syn:updatePeriod>
+<items>
+ <rdf:Seq>
+  <rdf:li rdf:resource="https://it.feeds.example/story/26/03/18/2051318/hobbyist-network-links-400-weather-stations-built-from-spare-phone-parts?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://tech.feeds.example/story/26/03/18/2037702/quillpad-42-adds-offline-sync-improves-search-speed?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://mobile.feeds.example/story/26/03/18/1949876/repair-cafe-network-now-mends-broken-tablets-instead-of-recycling-them?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://yro.feeds.example/story/26/03/18/1756231/city-trial-lets-residents-vote-on-bus-routes-by-text?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://meta.feeds.example/story/26/03/18/1748236/forum-software-adds-slow-mode-for-heated-threads?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://news.feeds.example/story/26/03/18/1651242/school-district-pilots-four-day-week-for-older-students?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://feeds.example/story/26/03/18/1617220/open-source-font-foundry-doubles-its-glyph-coverage?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://tech.feeds.example/story/26/03/18/095239/startup-unveils-low-power-e-paper-tablet-for-classrooms?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://it.feeds.example/story/26/03/18/0757227/how-a-small-team-keeps-a-million-line-codebase-readable?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://tech.feeds.example/story/26/03/18/0312228/demand-for-used-cargo-bikes-rises-as-delivery-fees-climb?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://news.feeds.example/story/26/03/18/022228/regional-rail-operator-faces-questions-over-late-timetable-change?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://tech.feeds.example/story/26/03/17/1231234/browser-vendor-retires-its-legacy-bookmark-sync-service?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://games.feeds.example/story/26/03/17/0526245/long-time-contributor-releases-level-editor-with-quick-test-mode?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://science.feeds.example/story/26/03/17/0446218/as-more-sensor-data-goes-public-researchers-debate-who-should-curate-it?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+  <rdf:li rdf:resource="https://news.feeds.example/story/26/03/17/0418237/six-kites-mapped-the-wind-over-a-coastal-farm-in-one-afternoon?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed" />
+ </rdf:Seq>
+</items>
+<image rdf:resource="https://feeds.example/img/topicfeed.gif" />
+<textinput rdf:resource="https://feeds.example/search.pl" />
+</channel>
+<image rdf:about="https://feeds.example/img/topicfeed.gif">
+<title>Hollow Oak Dispatch</title>
+<url>https://feeds.example/img/topicfeed.gif</url>
+<link>https://feeds.example/</link>
+</image>
+<item rdf:about="https://it.feeds.example/story/26/03/18/2051318/hobbyist-network-links-400-weather-stations-built-from-spare-phone-parts?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed">
+<title>Hobbyist Network Links 400 Weather Stations Built From Spare Phone Parts</title>
+<link>https://it.feeds.example/story/26/03/18/2051318/hobbyist-network-links-400-weather-stations-built-from-spare-phone-parts?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</link>
+<description>An anonymous reader quotes a report from the Marlowe Courier: Ana Okonkwo-Reyes, a retired telecom engineer, started the network with a single weather station in her back garden, built from a cracked phone and a few spare parts. The project now links more than 400 stations across three counties, and the volunteers who run it say the readings are good enough that two local farms have changed when they irrigate. Okonkwo-Reyes told the paper she never planned anything bigger than a hobby, but the requests kept arriving from neighbours who wanted a station of their own. The volunteers now meet monthly in a village hall to swap parts and check calibration against the one professional instrument in the area.
+ 
+The stations cost about as much as a takeaway meal. Each one reads temperature, pressure and rainfall, then sends a short message over a low-power radio link to the nearest hub, where a volunteer's server collects the numbers and posts them to an open page. The group publishes its wiring notes and firmware, and has tested the units through a full winter. Some stations drifted by a degree or two after the first frost; the volunteers say the fix is a better housing, not a better sensor. A county library has agreed to lend ready-made kits to anyone who wants to join.
+ 
+Meteorologists contacted by the paper said hobby networks cannot replace official stations, but that dense local readings help in places the official network does not reach. The network's own data page notes that it is a community project and carries no warranty.&lt;p&gt;&lt;div class="share_submission" style="position:relative;"&gt;
+&lt;a class="slashpop" href="http://share.example/home?status=Hobbyist+Network+Links+400+Weather+Stations+Built+From+Spare+Phone+Parts%3A+https%3A%2F%2Fit.feeds.example%2Fstory%2F26%2F03%2F18%2F2051318%2Fhobbyist-network-links-400-weather-stations-built-from-spare-phone-parts%2F%3Futm_source%3Dtwitter%26utm_medium%3Dtwitter"&gt;&lt;img src="https://feeds.example/img/twitter_icon_large.png"&gt;&lt;/a&gt;
+&lt;a class="slashpop" href="http://share.example/sharer.php?u=https%3A%2F%2Fit.feeds.example%2Fstory%2F26%2F03%2F18%2F2051318%2Fhobbyist-network-links-400-weather-stations-built-from-spare-phone-parts%3Futm_source%3Dfeeds%26utm_medium%3Dfacebook"&gt;&lt;img src="https://feeds.example/img/facebook_icon_large.png"&gt;&lt;/a&gt;
+
+
+
+&lt;/div&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://it.feeds.example/story/26/03/18/2051318/hobbyist-network-links-400-weather-stations-built-from-spare-phone-parts?utm_source=rss1.0moreanon&amp;amp;utm_medium=feed"&gt;Read more of this story&lt;/a&gt; at Hollow Oak.&lt;/p&gt;&lt;iframe src="https://feeds.example/discuss.pl?op=discuss&amp;amp;id=900101&amp;amp;smallembed=1" style="height: 300px; width: 100%; border: none;"&gt;&lt;/iframe&gt;</description>
+<dc:creator>EditorOne</dc:creator>
+<dc:date>2026-03-18T22:00:00+00:00</dc:date>
+<dc:subject>weather</dc:subject>
+<slash:department>spare-parts-forecast</slash:department>
+<slash:section>it</slash:section>
+<slash:comments>6</slash:comments>
+<slash:hit_parade>6,6,6,5,1,0,0</slash:hit_parade>
+</item>
+<item rdf:about="https://tech.feeds.example/story/26/03/18/2037702/quillpad-42-adds-offline-sync-improves-search-speed?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed">
+<title>Quillpad 4.2 Adds Offline Sync, Improves Search Speed</title>
+<link>https://tech.feeds.example/story/26/03/18/2037702/quillpad-42-adds-offline-sync-improves-search-speed?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</link>
+<description>The Quillpad development team has released Quillpad 4.2, a feature release for the open-source note-taking app. The headline changes are offline sync, which queues edits made without a connection and merges them when the device is back online, and a rewritten search index that the developers say answers most queries in under 50 milliseconds on a library of ten thousand notes. The release also moves the editor to a new text engine, which the team says removes a class of cursor-jump bugs reported on long notes.
+ 
+Other changes in this release: notebooks can now be pinned to the side panel, the export dialog remembers the last format, tables paste cleanly from spreadsheets, and dark mode no longer flashes white when switching between notes. The Windows installer is smaller by about a third, and the Linux packages now include a sandboxed profile by default. A long-standing bug where a note with more than two thousand lines scrolled to the wrong position has been fixed.
+ 
+Upgrading from 4.1 needs no manual steps. Existing notebooks are indexed in the background the first time the app starts, which can take a few minutes on a very large library. The team notes that the old sync server will keep working until the end of the year, after which it will be switched off.&lt;p&gt;&lt;div class="share_submission" style="position:relative;"&gt;
+&lt;a class="slashpop" href="http://share.example/home?status=Quillpad+4.2+Adds+Offline+Sync%2C+Improves+Search+Speed%3A+https%3A%2F%2Ftech.feeds.example%2Fstory%2F26%2F03%2F18%2F2037702%2Fquillpad-42-adds-offline-sync-improves-search-speed%2F%3Futm_source%3Dtwitter%26utm_medium%3Dtwitter"&gt;&lt;img src="https://feeds.example/img/twitter_icon_large.png"&gt;&lt;/a&gt;
+&lt;a class="slashpop" href="http://share.example/sharer.php?u=https%3A%2F%2Ftech.feeds.example%2Fstory%2F26%2F03%2F18%2F2037702%2Fquillpad-42-adds-offline-sync-improves-search-speed%3Futm_source%3Dfeeds%26utm_medium%3Dfacebook"&gt;&lt;img src="https://feeds.example/img/facebook_icon_large.png"&gt;&lt;/a&gt;
+
+
+
+&lt;/div&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://tech.feeds.example/story/26/03/18/2037702/quillpad-42-adds-offline-sync-improves-search-speed?utm_source=rss1.0moreanon&amp;amp;utm_medium=feed"&gt;Read more of this story&lt;/a&gt; at Hollow Oak.&lt;/p&gt;&lt;iframe src="https://feeds.example/discuss.pl?op=discuss&amp;amp;id=900102&amp;amp;smallembed=1" style="height: 300px; width: 100%; border: none;"&gt;&lt;/iframe&gt;</description>
+<dc:creator>EditorOne</dc:creator>
+<dc:date>2026-03-18T21:00:00+00:00</dc:date>
+<dc:subject>quillpad</dc:subject>
+<slash:department>new-and-improved</slash:department>
+<slash:section>technology</slash:section>
+<slash:comments>10</slash:comments>
+<slash:hit_parade>10,10,8,7,0,0,0</slash:hit_parade>
+</item>
+<item rdf:about="https://mobile.feeds.example/story/26/03/18/1949876/repair-cafe-network-now-mends-broken-tablets-instead-of-recycling-them?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed">
+<title>Repair Cafe Network Now Mends Broken Tablets Instead Of Recycling Them</title>
+<link>https://mobile.feeds.example/story/26/03/18/1949876/repair-cafe-network-now-mends-broken-tablets-instead-of-recycling-them?utm_source=rss1.0mainlinkanon&amp;utm_medium=feed</link>
+<description>A network of volunteer repair cafes has started mending broken tablets rather than sending them for recycling, according to its organisers. The cafes, which meet in church halls and libraries, say cracked screens and worn charging ports account for most of the devices handed in, and that nearly seven in ten can be fixed on the spot for the price of a spare part and a cup of tea. "People assume a cracked tablet is finished," one organiser said. "Most of the time it is a ten-minute job."
+ 
+The organisers credit a shared parts library, run from a spare room, that lets volunteers borrow screens and batteries salvaged from units too damaged to repair. They also publish short repair guides written by members, each one reviewed by a second volunteer before it goes online. One guide, on replacing a charging port, has been downloaded more than ten thousand times. Visitors are asked to back up their data first, and the cafe does not keep any copies.
+ 
+Manufacturers have long argued that repairs by non-professionals risk damaging batteries. The volunteers answer that they refuse any job involving a swollen battery and send those devices to a certified recycler. The network plans to open six more cafes this year and is looking for people willing to host a weekly session.&lt;p&gt;&lt;div class="share_submission" style="position:relative;"&gt;
+&lt;a class="slashpop" href="http://share.example/home?status=Repair+Cafe+Network+Now+Mends+Broken+Tablets+Instead+Of+Recycling+Them%3A+https%3A%2F%2Fmobile.feeds.example%2Fstory%2F26%2F03%2F18%2F1949876%2Frepair-cafe-network-now-mends-broken-tablets-instead-of-recycling-them%2F%3Futm_source%3Dtwitter%26utm_medium%3Dtwitter"&gt;&lt;img src="https://feeds.example/img/twitter_icon_large.png"&gt;&lt;/a&gt;
+&lt;a class="slashpop" href="http://share.example/sharer.php?u=https%3A%2F%2Fmobile.feeds.example%2Fstory%2F26%2F03%2F18%2F1949876%2Frepair-cafe-network-now-mends-broken-tablets-instead-of-recycling-them%3Futm_source%3Dfeeds%26utm_medium%3Dfacebook"&gt;&lt;img src="https://feeds.example/img/facebook_icon_large.png"&gt;&lt;/a&gt;
+
+
+
+&lt;/div&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://mobile.feeds.example/story/26/03/18/1949876/repair-cafe-network-now-mends-broken-tablets-instead-of-recycling-them?utm_source=rss1.0moreanon&amp;amp;utm_medium=feed"&gt;Read more of this story&lt;/a&gt; at Hollow Oak.&lt;/p&gt;&lt;iframe src="https://feeds.example/discuss.pl?op=discuss&amp;amp;id=900103&amp;amp;smallembed=1" style="height: 300px; width: 100%; border: none;"&gt;&lt;/iframe&gt;</description>
+<dc:creator>EditorOne</dc:creator>
+<dc:date>2026-03-18T20:01:00+00:00</dc:date>
+<dc:subject>repair</dc:subject>
+<slash:department>fixing-the-fixable</slash:department>
+<slash:section>mobile</slash:section>
+<slash:comments>9</slash:comments>
+<slash:hit_parade>9,9,9,8,2,0,0</slash:hit_parade>
+</item>
+<textinput rdf:about="https://feeds.example/search.pl">
+<title>Search Hollow Oak</title>
+<description>Search Hollow Oak stories</description>
+<name>query</name>
+<link>https://feeds.example/search.pl</link>
+</textinput>
+</rdf:RDF>

@@ -1,0 +1,25 @@
+/* Dark theme: warm dark paper with a muted forest green. It redefines every color custom property that panel.css and
+   render.css define for the light theme; theme.js sets data-theme on the root element and every page, dialog, the PDF
+   reader, KaTeX, highlight.js and Mermaid read these properties. Contrast is checked in tests/unit/theme.test.cjs. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1b1c18; --panel: #22241f; --raised: #2d2f29; --border: #3b3e36; --control-border: #757a6e;
+  --text: #e9e7dd; --dim: #aeb2a5; --accent: #8cc5a4; --primary: #2f6b53; --danger: #eb9a88;
+  --tint: #25302a;
+  --on-primary: #fff; --primary-hover: #3a7d62; --danger-bg: #3a2420; --danger-border: #6b3a30;
+  --code-bg: #1a1c18; --quote-rule: #5f7a64; --scrollbar: #50544a;
+  --highlight: #6b5a14; --on-highlight: #fff6d6; --selection: #5b9df566; --pdf-page: white;
+  --shadow-soft: #00000040; --shadow: #00000059; --shadow-deep: #00000073; --scrim: #000000b3;
+  --tok-keyword: #d7a1e0; --tok-string: #8ccaa4; --tok-number: #e0b070; --tok-comment: #9aa394; --tok-title: #85b8ec; --tok-meta: #b7a3e6;
+  --diff-add: #bfe8c9; --diff-add-bg: #1f3a2a; --diff-del: #f3c0b6; --diff-del-bg: #41241f;
+  --chart-1: #7fbf9f; --chart-2: #e0a35a; --chart-3: #7ab0e8; --chart-4: #d08fd4; --chart-5: #cdbc6a; --chart-6: #e08a7a; --chart-7: #6fc3cb; --chart-8: #a3a8e6; --chart-on: #14160f;
+  --callout-note: #7ab0e8; --callout-tip: #8cc5a4; --callout-important: #d08fd4; --callout-warning: #e0a35a; --callout-caution: #e8917f;
+}
+/* the page itself stays white; a little less glare against the dark surround */
+:root[data-theme="dark"] #pdfSheet canvas { filter: brightness(.92); }
+
+/* theme switch: settings and the workspace menu (the menu's own layout is in panel.css) */
+.theme-switch { display: inline-flex; margin-top: 6px; border: 1px solid var(--control-border); border-radius: 6px; overflow: hidden; }
+.theme-switch button { min-height: var(--h-compact); padding: 4px 14px; border: 0; border-radius: 0; background: var(--panel); font-size: var(--fs-control); }
+.theme-switch button + button { border-left: 1px solid var(--control-border); }
+.theme-switch button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); }

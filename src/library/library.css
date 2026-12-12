@@ -1,0 +1,44 @@
+/* The library view, the notice that points to it, the composer's Ask | Library switch and the marked passages in History search.
+   Colors come from the custom properties in panel.css. */
+.library-filters { flex-wrap: wrap; gap: 6px; margin: -6px 0 6px; }
+.library-filters select { flex: 1 1 100px; min-height: var(--h-control); padding: 4px 8px; }
+.library-list { margin: 8px 0; padding: 0; list-style: none; }
+.library-item { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.library-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.library-list .library-title { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.library-head .badge { flex-shrink: 0; margin: 0; }
+.library-meta { margin: 4px 0 0; }
+.library-snippet { margin: 8px 0; font-size: 13px; line-height: 1.55; overflow-wrap: anywhere; }
+.library-snippet mark, .history-snippet mark { background: var(--highlight); color: var(--on-highlight); }
+.library-actions { flex-wrap: wrap; gap: 2px 4px; margin-left: -8px; }
+.library-link { padding: 3px 8px; color: var(--accent); font-size: var(--fs-small); font-weight: 600; text-underline-offset: 3px; }
+.library-footer { justify-content: flex-end; margin-top: 16px; }
+.history-snippet { overflow-wrap: anywhere; }
+.mode-switch { display: inline-flex; flex-shrink: 0; border: 1px solid var(--control-border); border-radius: 6px; overflow: hidden; }
+.mode-switch button { min-height: var(--h-compact); padding: 3px 10px; border: 0; border-radius: 0; background: var(--panel); font-size: var(--fs-small); }
+.mode-switch button + button { border-left: 1px solid var(--control-border); }
+.mode-switch button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary); }
+
+/* Notes */
+.notes-options { flex-wrap: wrap; justify-content: space-between; gap: 8px; margin: 4px 0 12px; }
+.notes-options .checkbox-field { margin: 0; }
+.notes-options select { min-height: var(--h-compact); padding: 3px 8px; font-size: var(--fs-small); }
+.notes-form { margin: 0 0 16px; }
+.notes-form textarea, .note-body textarea { display: block; width: 100%; min-height: 84px; margin: 6px 0 8px; font: 13px/1.5 ui-monospace, Consolas, monospace; resize: vertical; }
+.note-list { margin: 0; padding: 0; list-style: none; }
+.note { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.note-head { flex-wrap: wrap; gap: 4px 8px; }
+.note-head .badge { margin: 0; }
+.note-body { font-size: 14px; line-height: 1.6; }
+.note-body .answer-tools { display: none; }
+.note-actions { flex-wrap: wrap; gap: 2px 4px; margin-left: -8px; }
+.evidence-actions { flex-wrap: wrap; gap: 0 8px; }
+@media print { #viewLibrary, #notesView { display: none !important; } }
+
+/* Storage */
+.usage-list { margin: 8px 0; padding: 0; list-style: none; }
+.usage-list li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+.usage-list li span:last-child { color: var(--dim); font-variant-numeric: tabular-nums; }
+
+#libraryRelated { justify-content: space-between; gap: 4px; }
+#libraryRelated button { padding: 4px 6px; color: var(--accent); }

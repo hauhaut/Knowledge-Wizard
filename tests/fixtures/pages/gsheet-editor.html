@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Budget 2026 - Google Sheets</title>
+</head>
+<body>
+<!-- A Google Sheets editor as a page read finds it, made by hand: the grid is drawn in a canvas ("The grid in Sheets and the page in
+     Docs are drawn on a canvas" and "Menus, the toolbar, side panels and dialogs are ordinary page elements", Waymark #114,
+     2026-11-09; "#docs-editor canvas" in Dark Reader's fixes for docs.google.com), so the text the page holds is the editor's own: its
+     menus and toolbar, the formula bar with the open cell's content (#t-formula-bar-input .cell-input, also in Dark Reader's fixes) and
+     the sheet tabs. Served by the tests at the sheet's own address. -->
+<div id="docs-chrome" role="banner">
+  <div class="docs-title-outer"><span class="docs-title-input-label-inner">Budget 2026</span></div>
+  <div id="docs-menubar" role="menubar">
+    <div role="menuitem">File</div> <div role="menuitem">Edit</div> <div role="menuitem">View</div> <div role="menuitem">Insert</div>
+    <div role="menuitem">Format</div> <div role="menuitem">Data</div> <div role="menuitem">Tools</div> <div role="menuitem">Extensions</div>
+    <div role="menuitem">Help</div>
+  </div>
+  <div id="docs-toolbar" role="toolbar">
+    <div role="button">Search the menus</div> <div role="button">Undo</div> <div role="button">Redo</div> <div role="button">Print</div>
+    <div role="button">Paint format</div> <div role="listbox">100%</div> <div role="button">Format as currency</div>
+    <div role="button">Format as percent</div> <div role="button">Decrease decimal places</div> <div role="button">Increase decimal places</div>
+    <div role="button">More formats</div> <div role="listbox">Default (Arial)</div> <div role="button">10</div> <div role="button">Bold</div>
+    <div role="button">Italic</div> <div role="button">Strikethrough</div> <div role="button">Text color</div> <div role="button">Fill color</div>
+    <div role="button">Borders</div> <div role="button">Merge cells</div> <div role="button">Horizontal align</div>
+    <div role="button">Vertical align</div> <div role="button">Text wrapping</div> <div role="button">Insert link</div>
+    <div role="button">Insert comment</div> <div role="button">Insert chart</div> <div role="button">Create a filter</div>
+    <div role="button">Functions</div>
+  </div>
+  <div class="formula-bar"><input aria-label="Name Box" value="A1"> <div id="t-formula-bar-input"><div class="cell-input">Department</div></div></div>
+</div>
+<div id="docs-editor"><div class="grid-container"><canvas width="1200" height="600"></canvas></div></div>
+<div class="docs-sheet-tab-bar" role="tablist"><div role="tab">Summary</div> <div role="tab">Bridges</div></div>
+</body>
+</html>

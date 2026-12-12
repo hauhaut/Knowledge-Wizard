@@ -1,0 +1,9 @@
+stateDiagram-v2
+    [*] --> Reported
+    Reported --> UnderReview : engineer assigned
+    UnderReview --> Approved : budget confirmed
+    UnderReview --> Rejected : not a structural issue
+    Approved --> InProgress : contractor on site
+    InProgress --> Verified : independent check passes
+    Verified --> [*]
+    Rejected --> [*]

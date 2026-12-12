@@ -1,0 +1,36 @@
+{
+ "_recorded": "whisper.cpp (CPU), ggml-small.en, whisper-server --inference-path /v1/audio/transcriptions, POST /v1/audio/transcriptions response_format=verbose_json of samples/jfk.wav (11 s, 16 kHz mono; public domain). words, tokens and language_probabilities are dropped.",
+ "task": "transcribe",
+ "language": "english",
+ "duration": 11,
+ "text": " And so, my fellow Americans, ask not what your country can\n do for you.\n Ask what you can do for your country.\n",
+ "segments": [
+  {
+   "id": 0,
+   "text": " And so, my fellow Americans, ask not what your country can",
+   "start": 0,
+   "end": 6.67,
+   "temperature": 0,
+   "avg_logprob": -0.1560455560684204,
+   "no_speech_prob": 0.006533579435199499
+  },
+  {
+   "id": 1,
+   "text": " do for you.",
+   "start": 6.67,
+   "end": 8,
+   "temperature": 0,
+   "avg_logprob": -0.1452205628156662,
+   "no_speech_prob": 0
+  },
+  {
+   "id": 2,
+   "text": " Ask what you can do for your country.",
+   "start": 8,
+   "end": 11,
+   "temperature": 0,
+   "avg_logprob": -0.007311439607292414,
+   "no_speech_prob": 0.006533579435199499
+  }
+ ]
+}

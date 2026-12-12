@@ -1,0 +1,41 @@
+/* Voice: reading an answer aloud, dictation and the audio overview. Colors come from the custom properties in panel.css. */
+
+/* under an answer: the Read aloud row is laid out with the renderer's bar and the conversation's controls (chat.css) */
+
+/* the sentence being read: marked without touching the answer's DOM, or the whole block where the browser cannot do that */
+::highlight(kw-reading) { background-color: var(--highlight); color: var(--on-highlight); }
+.markdown .reading { background: var(--tint); box-shadow: -3px 0 0 var(--accent); }
+
+/* dictation: the microphone sits beside the attach button and turns red while it records */
+#btnMic { width: var(--h-compact); padding: 5px; }
+#btnMic[aria-pressed="true"] { background: var(--danger-bg); color: var(--danger); }
+#dictationStatus { margin: 0 0 6px; }
+@keyframes mic-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: no-preference) { #btnMic[aria-pressed="true"] .icon { animation: mic-pulse 1.2s ease-in-out infinite; } }
+
+/* audio overview: one dialog with the player, the chapters and the transcript */
+#overviewDialog { max-width: 640px; }
+#overviewDialog .row { justify-content: space-between; flex-wrap: wrap; }
+#overviewDialog .view-title { margin: 0; }
+#overviewStatus[data-bad="true"] { color: var(--danger); }
+#overviewDialog .overview-controls { justify-content: flex-start; margin: 4px 0 14px; }
+.overview-chapters { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; padding: 0; list-style: none; }
+.overview-chapters button { min-height: var(--h-compact); padding: 3px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--tint); color: var(--accent); font-size: var(--fs-small); }
+.overview-chapters button[aria-current="true"] { border-color: var(--primary); background: var(--primary); color: var(--on-primary); }
+.overview-transcript { max-height: min(42vh, 28rem); margin: 0 0 12px; padding: 0; overflow: auto; border-top: 1px solid var(--border); list-style: none; scrollbar-width: thin; scrollbar-color: var(--scrollbar) transparent; }
+.overview-turn { padding: 10px 6px 10px 12px; border-bottom: 1px solid var(--border); border-left: 3px solid transparent; cursor: pointer; font-size: 15px; line-height: 1.6; }
+.overview-turn[aria-current="true"] { border-left-color: var(--accent); background: var(--tint); }
+.turn-chapter { display: block; margin: 0 0 2px; color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.overview-turn button.turn-who { min-height: 24px; padding: 0; border: 0; color: var(--dim); font-size: 12px; }
+.turn-text { margin: 0; overflow-wrap: anywhere; }
+#overviewDialog .overview-actions { justify-content: flex-start; gap: 4px 6px; }
+#btnOverviewSave[aria-pressed="true"] { color: var(--accent); }
+#btnOverviewSave[aria-pressed="true"]::before { content: "✓"; }
+
+/* the tab that asks for the microphone once */
+.grant { max-width: 30rem; margin: auto; padding: 32px 24px; text-align: center; font-size: 16px; }
+.grant h1 { margin: 8px 0 12px; font: 600 28px/1.2 var(--serif); letter-spacing: -.6px; }
+.grant .brand-mark { display: inline-grid; }
+.grant button { margin: 16px 0 0; padding: 8px 18px; }
+
+@media print { .answer-voice { display: none !important; } }

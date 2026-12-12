@@ -1,0 +1,4 @@
+# Fixtures are read byte for byte (paragraph breaks, offsets), so they stay LF on every checkout, also where core.autocrlf is on.
+tests/fixtures/** text=auto eol=lf
+# Vendored files are the published packages' bytes, which vendor/README.md and the SHA256SUMS files pin: no line-ending conversion
+vendor/** -text

@@ -1,0 +1,63 @@
+{
+  "models": [
+    {
+      "type": "llm",
+      "publisher": "tarnlabs",
+      "key": "tarn2.4-30b-a3b-vision",
+      "display_name": "Tarn 2.4 30B A3B",
+      "architecture": "tarnmoe",
+      "quantization": { "name": "Q5_K_M", "bits_per_weight": 5.7 },
+      "size_bytes": 21375000000,
+      "params_string": "30B",
+      "loaded_instances": [
+        { "id": "tarn2.4-30b-a3b-vision", "config": { "context_length": 262144, "eval_batch_size": 512, "parallel": 4, "flash_attention": true, "offload_kv_cache_to_gpu": true } }
+      ],
+      "max_context_length": 262144,
+      "format": "gguf",
+      "capabilities": { "vision": true, "trained_for_tool_use": true, "reasoning": { "allowed_options": ["off", "on"], "default": "on" } },
+      "description": null
+    },
+    {
+      "type": "llm",
+      "publisher": "kestrel",
+      "key": "kestrel/kestrel-20b",
+      "display_name": "Kestrel 20B",
+      "architecture": "kestrel-moe",
+      "quantization": { "name": "IQ4_XS", "bits_per_weight": 4.25 },
+      "size_bytes": 10625000000,
+      "params_string": "20B",
+      "loaded_instances": [],
+      "max_context_length": 131072,
+      "format": "gguf",
+      "capabilities": { "vision": false, "trained_for_tool_use": true, "reasoning": { "allowed_options": ["low", "medium", "high"], "default": "medium" } },
+      "description": null
+    },
+    {
+      "type": "llm",
+      "publisher": "quantcraft",
+      "key": "lark-3-12b-it-qat@q4_1",
+      "display_name": "Lark 3 12B",
+      "architecture": "lark",
+      "quantization": { "name": "Q4_1", "bits_per_weight": 5.0 },
+      "size_bytes": 7500000000,
+      "params_string": "12B",
+      "loaded_instances": [],
+      "max_context_length": 262144,
+      "format": "gguf",
+      "capabilities": { "vision": false, "trained_for_tool_use": false },
+      "description": null
+    },
+    {
+      "type": "embedding",
+      "publisher": "vellum-ai",
+      "key": "text-embedding-vellum-embed-v2",
+      "display_name": "Vellum Embed v2",
+      "quantization": { "name": "Q5_K_M", "bits_per_weight": 5.7 },
+      "size_bytes": 96468992,
+      "params_string": null,
+      "loaded_instances": [],
+      "max_context_length": 2048,
+      "format": "gguf"
+    }
+  ]
+}

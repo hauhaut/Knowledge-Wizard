@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant U as Reader
+    participant P as Side panel
+    participant M as Language model
+    U->>P: Ask for a visual explanation
+    P->>M: Send the page text and the question
+    Note over P,M: The request carries the cited source excerpts
+    alt Model answers in time
+        M-->>P: Stream the answer with a Mermaid fence
+        P->>P: Draw the diagram once the fence closes
+    else Request times out
+        P-->>U: Show the error with a retry button
+    end
+    P-->>U: Show the finished answer

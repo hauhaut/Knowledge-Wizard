@@ -1,0 +1,1240 @@
+{
+ "_source": "An invented model list in the shape of the answer to GET https://api.anthropic.com/v1/models?limit=1000.",
+ "data": [
+  {
+   "type": "model",
+   "id": "claude-wren-7-2",
+   "display_name": "Claude Wren 7.2",
+   "created_at": "2026-11-18T17:00:00Z",
+   "line": "wren",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": false
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-moth-7-5",
+   "display_name": "Claude Moth 7.5",
+   "created_at": "2026-10-20T16:00:00Z",
+   "line": "moth",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-lark-7-5",
+   "display_name": "Claude Lark 7.5",
+   "created_at": "2026-10-06T00:00:00Z",
+   "line": "lark",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": false
+      },
+      "between_tools": {
+       "supported": true
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-heron-7-5",
+   "display_name": "Claude Heron 7.5",
+   "created_at": "2026-09-29T15:40:00Z",
+   "line": "heron",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": false
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-wren-7-1",
+   "display_name": "Claude Wren 7.1",
+   "created_at": "2026-09-02T00:00:00Z",
+   "line": "wren",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": false
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-heron-7",
+   "display_name": "Claude Heron 7",
+   "created_at": "2026-08-04T00:00:00Z",
+   "line": "heron",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-lark-7",
+   "display_name": "Claude Lark 7",
+   "created_at": "2026-07-14T00:00:00Z",
+   "line": "lark",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-wren-7",
+   "display_name": "Claude Wren 7",
+   "created_at": "2026-06-23T00:00:00Z",
+   "line": "wren",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": false
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-heron-6-8",
+   "display_name": "Claude Heron 6.8",
+   "created_at": "2026-05-12T00:00:00Z",
+   "line": "heron",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-heron-6-7",
+   "display_name": "Claude Heron 6.7",
+   "created_at": "2026-04-21T00:00:00Z",
+   "line": "heron",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": true
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": false
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-lark-6-6",
+   "display_name": "Claude Lark 6.6",
+   "created_at": "2026-03-24T00:00:00Z",
+   "line": "lark",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": false
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": true
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-heron-6-6",
+   "display_name": "Claude Heron 6.6",
+   "created_at": "2026-03-10T00:00:00Z",
+   "line": "heron",
+   "max_input_tokens": 1000000,
+   "max_tokens": 128000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": true
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": false
+     },
+     "max": {
+      "supported": true
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": true
+      },
+      "adaptive": {
+       "supported": true
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  },
+  {
+   "type": "model",
+   "id": "claude-heron-6-5-20260203",
+   "display_name": "Claude Heron 6.5",
+   "created_at": "2026-02-03T00:00:00Z",
+   "line": "heron",
+   "max_input_tokens": 200000,
+   "max_tokens": 64000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": true
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": false
+     }
+    },
+    "effort": {
+     "supported": true,
+     "low": {
+      "supported": true
+     },
+     "medium": {
+      "supported": true
+     },
+     "high": {
+      "supported": true
+     },
+     "xhigh": {
+      "supported": false
+     },
+     "max": {
+      "supported": false
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": true
+      },
+      "adaptive": {
+       "supported": false
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "deprecated",
+   "deprecated_at": "2026-11-23T18:30:00Z",
+   "retires_at": "2027-03-15T20:00:00Z"
+  },
+  {
+   "type": "model",
+   "id": "claude-moth-6-5-20260115",
+   "display_name": "Claude Moth 6.5",
+   "created_at": "2026-01-15T00:00:00Z",
+   "line": "moth",
+   "max_input_tokens": 200000,
+   "max_tokens": 64000,
+   "capabilities": {
+    "batch": {
+     "supported": true
+    },
+    "citations": {
+     "supported": true
+    },
+    "code_execution": {
+     "supported": false
+    },
+    "context_management": {
+     "supported": true,
+     "clear_tool_uses_20250919": {
+      "supported": true
+     },
+     "clear_thinking_20251015": {
+      "supported": true
+     },
+     "compact_20260112": {
+      "supported": false
+     }
+    },
+    "effort": {
+     "supported": false,
+     "low": {
+      "supported": false
+     },
+     "medium": {
+      "supported": false
+     },
+     "high": {
+      "supported": false
+     },
+     "xhigh": {
+      "supported": false
+     },
+     "max": {
+      "supported": false
+     }
+    },
+    "image_input": {
+     "supported": true
+    },
+    "pdf_input": {
+     "supported": true
+    },
+    "server_tools": {
+     "supported": true,
+     "code_execution": {
+      "supported": true
+     },
+     "web_search": {
+      "supported": true
+     }
+    },
+    "structured_outputs": {
+     "supported": true
+    },
+    "thinking": {
+     "supported": true,
+     "types": {
+      "enabled": {
+       "supported": true
+      },
+      "adaptive": {
+       "supported": false
+      },
+      "disabled": {
+       "supported": true
+      },
+      "between_tools": {
+       "supported": false
+      }
+     }
+    }
+   },
+   "lifecycle": "active",
+   "deprecated_at": null,
+   "retires_at": null
+  }
+ ],
+ "has_more": false,
+ "first_id": "claude-wren-7-2",
+ "last_id": "claude-moth-6-5-20260115"
+}

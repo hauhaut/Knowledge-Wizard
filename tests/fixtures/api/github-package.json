@@ -1,0 +1,42 @@
+{
+  "name": "quillcut",
+  "description": "Quillpad plugin to cut long notes into sentence-sized chunks.",
+  "version": "2.3.0",
+  "author": "Ferndale Labs",
+  "main": "lib/quillcut.cjs.js",
+  "module": "lib/quillcut.es.js",
+  "jsnext:main": "lib/quillcut.es.js",
+  "devDependencies": {
+    "kilnpack": "^3.2.0",
+    "quillpad": "4.2.0",
+    "quillpad-testkit": "0.4.2",
+    "reedtest": "^1.8.0",
+    "tapelint": "^10.1.0"
+  },
+  "files": [
+    "lib",
+    "dist"
+  ],
+  "keywords": [
+    "quillpad",
+    "quillpad-plugin",
+    "text-chunks",
+    "sentences",
+    "paragraphs",
+    "note-splitting"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://forge.example/ferndale-labs/quillcut.git"
+  },
+  "scripts": {
+    "build": "npm run build-cjs && npm run build-es && npm run build-iife && npm run build-test",
+    "build-cjs": "kilnpack -c config/bundle.cjs.js && kilnpack -c config/bundle.browser.cjs.js",
+    "build-es": "kilnpack -c config/bundle.es.js && kilnpack -c config/bundle.browser.es.js",
+    "build-iife": "kilnpack -c config/bundle.iife.js",
+    "build-test": "reedtest test/quillcut-test.js --outfile test/quillcut-test.browser.js",
+    "prepublish": "npm run build",
+    "test": "npm run build && tapelint ./src/**/*.js && node test/quillcut-test.js"
+  }
+}

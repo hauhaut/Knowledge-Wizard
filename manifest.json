@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Knowledge Wizard",
+  "version": "1.6.2",
+  "minimum_chrome_version": "120",
+  "description": "Summarize pages, videos, PDFs and visual dashboards with your own LLM. Capture pages, attach images and ask across sources. No tracking.",
+  "permissions": ["storage", "unlimitedStorage", "scripting", "activeTab", "sidePanel", "contextMenus", "tabs", "offscreen", "tabCapture", "alarms", "notifications", "webRequest"],
+  "host_permissions": ["<all_urls>"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; font-src 'self' data:; form-action 'none'"
+  },
+  "background": { "service_worker": "src/background/background.js" },
+  "side_panel": { "default_path": "src/panel/panel.html" },
+  "action": { "default_title": "Knowledge Wizard — summarize this page" },
+  "commands": {
+    "summarize": {
+      "suggested_key": { "default": "Alt+S" },
+      "description": "Summarize the current page"
+    }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

@@ -1,0 +1,18 @@
+{
+ "_recorded": "whisper.cpp (CPU), ggml-small.en, whisper-server --inference-path /v1/audio/transcriptions, POST /v1/audio/transcriptions response_format=verbose_json of 3 s of digital silence (16 kHz mono PCM16, all samples 0). words, tokens and language_probabilities are dropped.",
+ "task": "transcribe",
+ "language": "english",
+ "duration": 3,
+ "text": " [BLANK_AUDIO]\n",
+ "segments": [
+  {
+   "id": 0,
+   "text": " [BLANK_AUDIO]",
+   "start": 0,
+   "end": 3,
+   "temperature": 0,
+   "avg_logprob": -0.16779640316963196,
+   "no_speech_prob": 0.9491681456565857
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+/* Sources: Add URL and Links on page */
+.intake-form { min-width: 0; margin: 12px 0; padding: 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); }
+.intake-form legend { padding: 0 6px; font-weight: 600; }
+.intake-form > label.field { margin: 0 0 6px; }
+.intake-form textarea, .intake-form input[type="search"] { display: block; width: 100%; }
+.intake-form textarea { min-height: 84px; resize: vertical; font: 13px/1.5 ui-monospace, Consolas, monospace; }
+.intake-form .row { flex-wrap: wrap; margin-top: 8px; }
+#linkChoices { max-height: 260px; margin: 8px 0 12px; overflow: auto; scrollbar-width: thin; scrollbar-color: var(--scrollbar) transparent; }
+#linkChoices label { display: grid; grid-template-columns: 16px minmax(0, 1fr); column-gap: 10px; padding: 8px 4px; border-bottom: 1px solid var(--border); font-size: 13px; overflow-wrap: anywhere; }
+#linkChoices label > span { grid-column: 2; }
+#linkChoices .hint { margin: 0; }
+#linkStatus { min-width: 0; }
+.full-page { display: flex; align-items: center; gap: 6px; font-size: var(--fs-small); color: var(--dim); white-space: nowrap; }
+.full-page input { margin: 0; }

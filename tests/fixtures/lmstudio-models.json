@@ -1,0 +1,66 @@
+{
+ "object": "list",
+ "data": [
+  {
+   "id": "tarn2.4-30b-a3b-vision",
+   "object": "model",
+   "type": "vlm",
+   "publisher": "example",
+   "arch": "tarnmoe",
+   "compatibility_type": "gguf",
+   "state": "loaded",
+   "max_context_length": 262144,
+   "loaded_context_length": 262144,
+   "capabilities": [
+    "tool_use"
+   ]
+  },
+  {
+   "id": "lark-3-12b-it-qat@q4_1",
+   "object": "model",
+   "type": "llm",
+   "publisher": "quantcraft",
+   "arch": "lark-assistant",
+   "compatibility_type": "gguf",
+   "quantization": "Q4_1",
+   "state": "not-loaded",
+   "max_context_length": 262144
+  },
+  {
+   "id": "lark-3-12b-it-qat@q5_k_m",
+   "object": "model",
+   "type": "vlm",
+   "publisher": "quantcraft",
+   "arch": "lark",
+   "compatibility_type": "gguf",
+   "quantization": "Q5_K_M",
+   "state": "not-loaded",
+   "max_context_length": 262144,
+   "capabilities": [
+    "tool_use"
+   ]
+  },
+  {
+   "id": "text-embedding-vellum-embed-v2",
+   "object": "model",
+   "type": "embeddings",
+   "publisher": "vellum-ai",
+   "arch": "vellum-bert",
+   "compatibility_type": "gguf",
+   "quantization": "Q5_K_M",
+   "state": "not-loaded",
+   "max_context_length": 2048
+  },
+  {
+   "id": "ranger-2-llama-3.1-8b",
+   "object": "model",
+   "type": "llm",
+   "publisher": "RangerLabs",
+   "arch": "llama",
+   "compatibility_type": "gguf",
+   "quantization": "Q6_K",
+   "state": "not-loaded",
+   "max_context_length": 131072
+  }
+ ]
+}

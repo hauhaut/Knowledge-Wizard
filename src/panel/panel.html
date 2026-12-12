@@ -1,0 +1,632 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowledge Wizard</title>
+  <link rel="stylesheet" href="panel.css">
+  <link rel="stylesheet" href="../models/providers.css">
+  <link rel="stylesheet" href="intake.css">
+  <link rel="stylesheet" href="../library/library.css">
+  <link rel="stylesheet" href="../sources/media.css">
+  <link rel="stylesheet" href="../../vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="../answers/render.css">
+  <link rel="stylesheet" href="../answers/visuals.css">
+  <link rel="stylesheet" href="../answers/visual-blocks.css">
+  <link rel="stylesheet" href="../answers/visual-charts.css">
+  <link rel="stylesheet" href="chat.css">
+  <link rel="stylesheet" href="../studio/voice.css">
+  <link rel="stylesheet" href="../studio/studio.css">
+  <link rel="stylesheet" href="../research/research.css">
+  <link rel="stylesheet" href="../library/libtools.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7M3 4v7h7M12 7v5l3 2"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-8 8M10 4H4v16h16v-6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v15c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v15"/></symbol>
+    <symbol id="i-page" viewBox="0 0 24 24"><path d="M14 3H5v18h14V8Zm0 0v5h5M8 12h8M8 16h6"/></symbol>
+    <symbol id="i-tabs" viewBox="0 0 24 24"><rect x="3" y="8" width="14" height="13" rx="2"/><path d="M7 8V3h14v14h-4"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-attach" viewBox="0 0 24 24"><path d="m8 13 7-7a3 3 0 0 1 4 4L9 20a5 5 0 0 1-7-7L13 2M5 15l9-9"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 3 18 9-18 9 3-9Zm3 9h15"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-tip" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></symbol>
+    <symbol id="i-important" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4Z"/><path d="M12 8v3M12 13.5h.01"/></symbol>
+    <symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 3 2 20h20Z"/><path d="M12 10v5M12 17.5h.01"/></symbol>
+    <symbol id="i-caution" viewBox="0 0 24 24"><path d="M8 3h8l5 5v8l-5 5H8l-5-5V8Z"/><path d="M12 8v5M12 16h.01"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 14v7h16v-7"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.2 1.2M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.2-1.2"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h2M4 12h2M4 18h2M10 6h10M10 12h10M10 18h10"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 4h4v16H4ZM10 4h4v16h-4ZM15.5 5.5l3.9-1 3 15-3.9 1Z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="14" width="4" height="7" rx="1.5"/><rect x="17" y="14" width="4" height="7" rx="1.5"/></symbol>
+  </defs></svg>
+  <header class="app-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">W</span><span class="brand-name">Knowledge Wizard</span></div>
+    <button id="chip" class="chip" aria-label="Choose model and connection" popovertarget="modelMenu"><span class="model-caption">Model</span><span id="modelName">Choose a model</span><span id="chipBadge" class="badge" hidden></span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+    <nav class="header-actions" aria-label="Workspace navigation">
+      <button id="btnHistory" class="ghost" aria-label="History" title="Saved conversations"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg><span class="nav-label">History</span></button>
+      <button id="btnLibrary" class="ghost" aria-label="Library" title="Search everything you have saved"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg><span class="nav-label">Library</span></button>
+      <button id="gear" class="ghost" aria-label="Settings" title="Settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span class="nav-label">Settings</span></button>
+      <button id="btnWorkspaceMenu" class="ghost" aria-label="Open workspace" title="Open, share and save this workspace" popovertarget="workspaceMenu"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg><span class="nav-label">Workspace</span></button>
+    </nav>
+  </header>
+  <div id="workspaceMenu" class="workspace-menu" popover role="region" aria-label="Open workspace">
+    <div class="menu-group">
+      <button id="btnOpenTab" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide">Open in tab</button>
+      <button id="btnExpand" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide">Open in window</button>
+    </div>
+    <div class="menu-group">
+      <button id="btnCopyRich" class="ghost menu-item">Copy as rich text</button>
+      <button id="btnCopy" class="ghost menu-item">Copy as Markdown</button>
+      <button id="btnExportHtml" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide">Export as HTML</button>
+      <button id="btnExport" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide">Export as Markdown</button>
+      <button id="btnPrint" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide">Print or save as PDF</button>
+    </div>
+    <div class="menu-group">
+      <button id="btnNewWorkspace" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide">New workspace</button>
+      <button id="btnExportWorkspace" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide" title="Everything in this workspace as one file you can import again">Export workspace</button>
+      <button id="btnImportWorkspace" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide">Import workspace</button>
+      <input id="workspaceImport" type="file" accept=".json,application/json" hidden>
+      <button id="btnSaveVault" class="ghost menu-item" popovertarget="workspaceMenu" popovertargetaction="hide" title="Save this workspace as a Markdown note with its images and files">Save to vault</button>
+    </div>
+    <div class="menu-group"><label class="checkbox-field"><input id="localOnly" type="checkbox"> Local only</label><span class="hint">Questions in this workspace go only to models on this machine or network.</span></div>
+    <div class="menu-group"><span id="menuThemeLabel">Theme</span><div class="theme-switch" role="group" aria-labelledby="menuThemeLabel"><button type="button" data-theme-choice="system" aria-pressed="true">System</button><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></div>
+  </div>
+  <div id="modelMenu" class="model-menu" popover role="region" aria-label="Choose a model">
+    <label class="sr-only" for="menuFilter">Find a model</label>
+    <input id="menuFilter" type="search" placeholder="Find a model" autocomplete="off" autofocus>
+    <div id="menuList"></div>
+    <button id="btnMenuSettings" class="ghost">Connections and settings</button>
+  </div>
+  <div id="err" class="error" role="alert" hidden></div>
+  <div id="modelNotice" class="notice row" role="status" hidden><span id="modelNoticeText"></span><button id="btnReplaceModel" class="ghost"></button></div>
+  <main id="viewMain" class="main-view">
+    <div class="source-bar">
+      <div class="source-heading"><svg class="icon source-icon" aria-hidden="true"><use href="#i-page"/></svg><div class="source-text"><span class="eyebrow">Current source</span><div id="target" class="target">Reading active tab…</div></div></div>
+      <label class="input-mode"><span class="input-mode-label">Read</span><select id="inputMode"><option value="auto">Page text</option><option value="visual">Visible page + text</option></select></label>
+      <div id="newPage" class="notice row" hidden><span>A different page is active</span><button id="btnNewPage" class="ghost">Summarize it</button></div>
+      <div id="libraryRelated" class="notice row" hidden><span id="libraryRelatedText" role="status"></span><button id="btnRelated" class="ghost">Show</button></div>
+      <div id="pageChanged" class="notice row" hidden><span id="pageChangedText" role="status"></span><button id="btnPageChanged" class="ghost">Compare</button></div>
+      <p id="contentNotice" class="notice" role="status" hidden></p>
+      <div id="mediaOffers" aria-live="polite"></div>
+      <p id="visionHint" class="hint" hidden>Captures the visible page. Requires a model that accepts images.</p>
+      <div class="row toolbar">
+        <button id="btnGo" class="primary">Summarize</button>
+        <button id="btnStop" class="danger" hidden>Stop</button>
+        <label class="sr-only" for="length">Summary length</label>
+        <select id="length"><option value="short">Short</option><option value="medium" selected>Medium</option><option value="detailed">Detailed</option></select>
+        <button id="btnAddSources" class="ghost"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg> Sources</button>
+      </div>
+    </div>
+    <div id="readerTabs" class="reader-tabs row" role="tablist" aria-label="Reader view">
+      <button id="tabSummary" role="tab" aria-selected="true" aria-controls="out">Conversation</button>
+      <button id="tabSources" role="tab" aria-selected="false" aria-controls="sourceView" tabindex="-1">Sources</button>
+      <button id="tabNotes" role="tab" aria-selected="false" aria-controls="notesView" tabindex="-1">Notes</button>
+      <button id="tabStudio" role="tab" aria-selected="false" aria-controls="studioView" tabindex="-1">Studio</button>
+    </div>
+    <div class="reader-wrap">
+      <section id="out" class="output" role="tabpanel" aria-labelledby="tabSummary" tabindex="0">
+        <h1 class="sr-only">Conversation</h1>
+        <div id="emptyState" class="empty-state"><span class="empty-mark"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><span class="eyebrow">Your reading workspace</span><h1>A clearer view of<br>what matters.</h1><p>Summarize the page or ask a question below.<br>Add sources to explore them together.</p><p class="hint">Pages · PDFs · Images · Video captions</p><p id="firstFound" class="first-found" role="status" hidden></p></div>
+        <div id="sumBody" class="markdown"></div>
+        <button id="copySummary" class="ghost answer-copy" hidden>Copy summary</button>
+        <div id="thread"></div>
+      </section>
+      <section id="sourceView" class="output" role="tabpanel" aria-labelledby="tabSources" hidden>
+        <div class="sources-heading"><span class="eyebrow">Evidence</span><h1 class="view-title">Sources</h1><p class="hint">Choose what informs your next answer.</p></div>
+        <label class="field workspace-name">Workspace name<input id="workspaceName" placeholder="Name this workspace"></label>
+        <label class="field workspace-name">Instructions for this workspace<textarea id="workspaceInstructions" rows="2" placeholder="Answer as a reviewer; keep units metric…" aria-describedby="workspaceInstructionsHint"></textarea></label>
+        <p id="workspaceInstructionsHint" class="hint">Given to the model with every question here, after the extra instructions in Settings.</p>
+        <div class="source-actions add-sources" role="group" aria-label="Add sources">
+          <button id="btnCurrentTab" class="ghost"><svg class="icon" aria-hidden="true"><use href="#i-page"/></svg>Add page text</button>
+          <button id="btnTabs" class="ghost"><svg class="icon" aria-hidden="true"><use href="#i-tabs"/></svg>Open tabs</button>
+          <div class="capture-group"><button id="btnCapture" class="ghost" title="Capture the visible page for an image-capable model"><svg class="icon" aria-hidden="true"><use href="#i-image"/></svg>Capture page</button><label class="full-page"><input id="fullPage" type="checkbox"> Full page</label></div>
+          <button id="btnSourceFiles" class="ghost"><svg class="icon" aria-hidden="true"><use href="#i-attach"/></svg>Files</button>
+          <button id="btnAddUrls" class="ghost" title="Add web addresses to read"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Add URL</button>
+          <button id="btnPageLinks" class="ghost" title="Pick links from the page you are reading"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg>Links on page</button>
+          <button id="btnRedline" class="ghost" title="See what changed between two versions of a text"><svg class="icon" aria-hidden="true"><use href="#i-page"/></svg>Compare versions</button>
+        </div>
+        <input id="workspaceFiles" type="file" multiple hidden accept=".pdf,.docx,.docm,.xlsx,.xlsm,.pptx,.odt,.ods,.odp,.csv,.tsv,.ipynb,.epub,.txt,.md,.markdown,.json,.log,.xml,.yaml,.yml,.html,.htm,.png,.jpg,.jpeg,.webp,.gif,.mp3,.m4a,.aac,.wav,.ogg,.oga,.opus,.flac,.mp4,.m4v,.mov,.webm,.mkv,text/*,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.openxmlformats-officedocument.presentationml.presentation,image/png,image/jpeg,image/webp,image/gif,audio/*,video/*">
+        <fieldset id="tabPicker" hidden><legend>Select source tabs</legend><div id="tabChoices"></div><button id="btnAddTabs" class="primary">Add selected</button></fieldset>
+        <form id="urlForm" class="intake-form" hidden>
+          <label class="field" for="urlList">Web addresses, one per line</label>
+          <textarea id="urlList" rows="4" spellcheck="false" autocomplete="off" placeholder="https://example.com/article&#10;https://example.com/report.pdf"></textarea>
+          <p class="hint">Knowledge Wizard downloads these addresses from your browser. Nothing goes to the model until you summarize or ask.</p>
+          <p id="urlStatus" class="hint" role="status"></p>
+          <div class="row"><button class="primary" type="submit">Add</button><button id="btnCancelUrls" type="button" class="ghost">Cancel</button></div>
+        </form>
+        <fieldset id="linkPicker" class="intake-form" hidden>
+          <legend>Links on this page</legend>
+          <input id="linkFilter" type="search" aria-label="Filter links" placeholder="Filter by words or address">
+          <div class="row"><button id="btnSelectShown" type="button" class="ghost">Select shown</button><span id="linkStatus" class="stats" role="status"></span></div>
+          <div id="linkChoices"></div>
+          <div class="row"><button id="btnAddLinks" type="button" class="primary">Add selected</button><button id="btnCancelLinks" type="button" class="ghost">Cancel</button></div>
+        </fieldset>
+        <form id="redlineForm" class="intake-form" aria-label="Compare two versions" hidden>
+          <label class="field">Newer version<select id="redlineNewer"></select></label>
+          <label class="field">Older version<select id="redlineOlder"></select></label>
+          <p id="redlineStatus" class="hint" role="status"></p>
+          <div class="row"><button class="primary" type="submit">Compare</button><button id="btnRedlineCancel" type="button" class="ghost">Cancel</button></div>
+        </form>
+        <section id="redlineView" class="redline" aria-labelledby="redlineTitle" hidden>
+          <span class="eyebrow">Redline</span>
+          <h2 id="redlineTitle" class="section-title" tabindex="-1"></h2>
+          <p id="redlineStats" class="hint" role="status"></p>
+          <ol id="redlineChanges" class="redline-changes"></ol>
+          <div class="row"><button id="btnExplainChanges" class="primary">Explain changes</button><button id="btnRedlineClose" class="ghost">Close</button></div>
+          <p class="hint">Explain changes sends the model only the changed words, each with a few words around it.</p>
+          <div id="redlineText" class="redline-text" tabindex="0" role="region" aria-label="The newer version with removed words struck through and added words underlined"></div>
+        </section>
+        <div id="sourceList"></div>
+        <details class="context-details"><summary>Context &amp; usage</summary><p id="workspaceBudget" class="hint" role="status"></p><p id="contextEstimate" class="hint"></p><p id="usageInfo" class="hint"></p><p id="timingInfo" class="hint" hidden></p></details>
+        <div class="source-inspector">
+        <h2 class="section-title">Inspect evidence</h2>
+        <label id="sourceSelectLabel" class="field" hidden>Inspect source<select id="sourceSelect"></select></label>
+        <p id="sourceMeta" class="hint"></p>
+        <label id="pdfPageLabel" class="field" hidden>PDF page<select id="pdfPageSelect"></select></label>
+        <label id="snapshotLabel" class="field" hidden>Preview capture<select id="snapshotSelect"><option value="current">Current</option><option value="previous">Previous</option></select></label>
+        <div id="imagePreview" hidden><img id="sourceImage" alt="Source image"><button id="btnFocusArea" class="ghost">Focus area</button><p class="hint">Full-resolution image sent to the model. Focus on an area to read small labels.</p></div>
+        <label class="field" for="sourceSearch">Find a passage</label>
+        <div class="source-search row"><input id="sourceSearch" type="search" placeholder="Quote, phrase or keywords"><button id="btnFindEvidence">Find</button></div>
+        <section id="evidencePreview" class="evidence-preview" tabindex="-1" aria-label="Passage in context" hidden>
+          <span id="passageKind" class="eyebrow"></span>
+          <h3 id="evidenceTitle" class="section-title"></h3>
+          <details id="claimDetails" hidden><summary>Cited statement</summary><p id="citedClaim"></p></details>
+          <div id="evidencePassage" class="evidence-passage"></div>
+          <p id="evidenceMatchNote" class="hint"></p>
+          <div class="row evidence-actions"><button id="btnOpenEvidence" class="primary">Open source page</button><button id="btnPinPassage" class="ghost">Pin passage</button><button id="btnKeepHighlight" class="ghost" hidden title="Mark this passage on the page every time you open it">Keep highlight</button></div>
+          <p id="evidenceStatus" class="hint" role="status"></p>
+        </section>
+        <details id="sourceDetails"><summary>Full extracted text</summary><pre id="sourceText"></pre></details>
+        <p class="hint">Source switches control current evidence. Earlier answers remain in the conversation.</p>
+        </div>
+      </section>
+      <section id="notesView" class="output" role="tabpanel" aria-labelledby="tabNotes" hidden>
+        <div class="sources-heading"><span class="eyebrow">Your notes</span><h1 class="view-title">Notes</h1><p class="hint">Pin answers, selections and passages, or write your own in Markdown.</p></div>
+        <div class="row notes-options">
+          <label class="checkbox-field"><input id="notesInclude" type="checkbox"> Include notes in context</label>
+          <label class="sr-only" for="notesScope">Notes shown</label><select id="notesScope"><option value="workspace">This workspace</option><option value="all">All notes</option></select>
+        </div>
+        <form id="noteForm" class="notes-form">
+          <label class="field" for="noteInput">New note</label>
+          <textarea id="noteInput" rows="3" placeholder="Write Markdown, such as **bold** or - a list"></textarea>
+          <div class="row"><button class="primary" type="submit">Add note</button><button id="btnPinSelection" type="button" class="ghost" disabled>Pin selection</button></div>
+          <p id="noteSelectionHint" class="hint" role="status">Select text in the conversation or the evidence pane, then pin it here.</p>
+        </form>
+        <p id="noteEmpty" class="hint" hidden></p>
+        <ul id="noteList" class="note-list"></ul>
+      </section>
+      <section id="studioView" class="output" role="tabpanel" aria-labelledby="tabStudio" hidden>
+        <div class="sources-heading"><span class="eyebrow">From your sources</span><h1 class="view-title">Studio</h1><p class="hint">Make something to study, see or keep from the sources of this workspace. A result stays here until you save it to Notes.</p></div>
+        <div id="studioKinds" class="studio-kinds" role="group" aria-label="What to make"><button id="btnOverview" class="studio-kind" aria-haspopup="dialog" title="Two hosts talk through the sources of this workspace"><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg>Audio overview</button></div>
+        <form id="studioForm" class="studio-form">
+          <label id="studioColumnsLabel" class="field" hidden>Columns<textarea id="studioColumns" rows="4" spellcheck="false" placeholder="Name&#10;Price: in dollars&#10;Rating: out of 5"></textarea><span class="hint">One per line. After a colon, say what to put in it.</span></label>
+          <label id="studioCountLabel" class="field" hidden>How many<input id="studioCount" type="number" min="1" max="40" inputmode="numeric"></label>
+          <label class="field"><span id="studioFocusText">Focus</span><input id="studioFocus" autocomplete="off"></label>
+          <div class="row"><button id="btnStudioMake" class="primary" type="submit">Make</button></div>
+        </form>
+        <p id="studioStatus" class="hint" role="status"></p>
+        <div id="studioOut"></div>
+      </section>
+      <button id="jumpLatest" class="jump-latest" hidden>↓ Jump to latest</button>
+    </div>
+    <div class="composer-area">
+      <div id="promptChips" class="prompt-chips" role="group" aria-label="Prompts" hidden></div>
+      <div id="momentRow" class="moment-row row" hidden>
+        <button id="btnMoment" class="ghost moment" aria-pressed="false" title="Send the transcript around the moment you are watching with your next question"><span id="momentThumb" class="moment-thumb" hidden></span><span id="momentLabel">At this moment</span></button>
+        <label id="momentFrameLabel" class="moment-frame" hidden><input id="momentFrame" type="checkbox"> With the frame</label>
+        <button id="btnMomentClear" class="ghost" aria-label="Clear the moment" title="Clear the moment" hidden>×</button>
+      </div>
+      <label id="refreshCaptureLabel" class="checkbox-field" hidden><input id="refreshCapture" type="checkbox">Refresh page image with each question</label>
+      <label id="compareCaptureLabel" class="checkbox-field" hidden><input id="compareCapture" type="checkbox">Compare previous and current captures for this question</label>
+      <div id="attachList" class="attach-list" hidden></div>
+      <p id="dictationStatus" class="hint" role="status"></p>
+      <div class="row" id="chatRow">
+        <button id="btnAttach" class="ghost" aria-label="Attach context files" title="Attach images, PDFs, text files, audio or video"><svg class="icon" aria-hidden="true"><use href="#i-attach"/></svg></button>
+        <button id="btnMic" class="ghost" aria-label="Dictate" aria-pressed="false" title="Dictate with your microphone"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></button>
+        <label class="sr-only" for="chatInput">Ask a follow-up question</label>
+        <div id="chatCombo" class="chat-combo" role="combobox" aria-label="Question, with / for prompts and @ for sources" aria-expanded="false" aria-controls="commandList">
+          <textarea id="chatInput" rows="1" placeholder="Ask about this source…" aria-describedby="chatHint" aria-autocomplete="list" aria-controls="commandList"></textarea>
+        </div>
+        <button id="btnSend" class="primary"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>Send</button>
+        <div id="commandList" class="command-list" role="listbox" aria-label="Prompts and sources" hidden></div>
+      </div>
+      <p id="commandStatus" class="sr-only" role="status"></p>
+      <input id="filePick" type="file" multiple hidden accept=".pdf,.docx,.docm,.xlsx,.xlsm,.pptx,.odt,.ods,.odp,.csv,.tsv,.ipynb,.epub,.txt,.md,.markdown,.json,.log,.xml,.yaml,.yml,.html,.htm,.png,.jpg,.jpeg,.webp,.gif,.mp3,.m4a,.aac,.wav,.ogg,.oga,.opus,.flac,.mp4,.m4v,.mov,.webm,.mkv,text/*,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.openxmlformats-officedocument.presentationml.presentation,image/png,image/jpeg,image/webp,image/gif,audio/*,video/*">
+      <span id="chatHint" class="sr-only">Enter sends. Shift and Enter adds a new line. Attach files for extra context. Type a slash for a saved prompt, or an at sign to add a tab, a source or a library document to this question.</span>
+      <div class="composer-meta row">
+        <div id="askMode" class="mode-switch" role="group" aria-label="Where answers come from" data-mode="ask"><button type="button" data-mode="ask" aria-pressed="true">Ask</button><button type="button" data-mode="library" aria-pressed="false">Library</button><button type="button" data-mode="research" aria-pressed="false">Research</button></div>
+        <label id="thinkWrap" class="think" hidden>Think<select id="thinkLevel" aria-label="Reasoning level"></select></label>
+      </div>
+      <p id="libraryModeHint" class="hint" hidden>Answers come from passages you saved, cited as [S1], [S2].</p>
+      <p id="researchModeHint" class="hint" hidden></p>
+      <div class="composer-status row">
+        <button id="contextInfo" class="ghost context-info">Using the current page</button>
+        <div id="footerStats" class="footer-stats"><span id="stats" class="stats" role="status"></span><span id="tokenStats" class="stats" hidden></span></div>
+      </div>
+      <div class="progress-row"><span id="phase" role="status"></span><span id="elapsed" aria-hidden="true"></span></div>
+      <p id="serverActivity" class="hint" role="status" hidden></p>
+    </div>
+  </main>
+  <section id="viewSettings" class="secondary-view" role="main" aria-label="Settings" hidden>
+    <div class="view-heading row"><button id="btnBack" class="ghost">← Back</button><h1>Settings</h1><span id="saveStatus" class="stats" role="status"></span></div>
+    <div class="settings-layout">
+      <nav id="settingsNav" class="settings-nav" aria-label="Settings sections">
+        <a href="#set-connections">Connections</a>
+        <a href="#set-models">Models</a>
+        <a href="#set-output">Output</a>
+        <a href="#set-prompts">Prompts</a>
+        <a href="#set-search">Search</a>
+        <a href="#set-audio">Audio</a>
+        <a href="#set-storage">Storage</a>
+        <a href="#set-vault">Vault</a>
+        <a href="#set-digests">Digests</a>
+        <a href="#set-appearance">Appearance</a>
+        <a href="#advancedSettings">Advanced</a>
+      </nav>
+      <div id="settingsBody" class="settings-body">
+        <section id="set-connections" aria-labelledby="connectionHeading">
+          <h2 id="connectionHeading" tabindex="-1">Connections</h2>
+          <p id="connectionStatus" class="hint" role="status">Choose a server and model.</p>
+          <button id="btnCheck" class="ghost">Check connection</button>
+          <h3 class="section-title">Local servers</h3>
+          <label class="field">Host or IP address<input id="hosts" placeholder="localhost, 192.168.1.50:8000"></label>
+          <label class="field">API key <span class="hint">(if required)</span><input id="apiKey" type="password" autocomplete="off" placeholder="Leave empty for an open local server"></label>
+          <div class="row"><button id="btnScan" class="primary">Find models</button><span id="scanStatus" class="stats" role="status"></span></div>
+          <details><summary>Which ports are checked?</summary><p class="hint">Without a port, checks 8000, 30000, 1234, 11434, 8080 and 5000. Add a port to check only that endpoint. Separate hosts with commas.</p></details>
+          <details id="addHosted">
+            <summary>Add a hosted connection</summary>
+            <label class="field">Provider<select id="hostedKind"></select></label>
+            <label class="field">Base URL<input id="hostedBase" placeholder="https://api.example.com/v1"></label>
+            <label class="field">API key<input id="hostedKey" type="password" autocomplete="off" placeholder="Stored in this browser only"></label>
+            <div class="row"><button id="btnAddHosted" class="primary">Add connection</button><span id="hostedStatus" class="stats" role="status"></span></div>
+            <p class="hint">Requests to a hosted provider send your page content to that provider. Each answer says which connection produced it.</p>
+          </details>
+          <h3 class="section-title">Your connections</h3>
+          <label class="field">Filter models<input id="modelFilter" type="search" placeholder="Model name or server"></label>
+          <div id="servers"></div>
+        </section>
+        <section id="set-models" aria-labelledby="modelsHeading">
+          <h2 id="modelsHeading" tabindex="-1">Models &amp; profiles</h2>
+          <h3 class="section-title">Fallback models</h3>
+          <p class="hint">When the selected model's server is unreachable, overloaded or rate limited, the next model here answers, and the answer says so.</p>
+          <ol id="fallbackList" class="fallback-list"></ol>
+          <div class="row"><label class="sr-only" for="fallbackAdd">Add a fallback model</label><select id="fallbackAdd"></select><button id="btnAddFallback" class="ghost">Add</button></div>
+          <label class="checkbox-field"><input id="allowCloudFallback" type="checkbox"> Allow fallback to a different hosted connection</label>
+          <p class="hint">Off by default. Hosted models receive your page content, and local-only workspaces never use them.</p>
+          <h3 class="section-title">The selected model</h3>
+          <p id="profileInfo" class="hint"></p>
+          <label class="field">Model context capacity (tokens)<input id="contextTokens" type="number" min="1024" step="1000"></label>
+          <p id="contextOrigin" class="hint" role="status"></p>
+          <button id="btnContextReset" class="ghost" hidden>Use server value</button>
+          <p class="hint">Follows the context window the server reports. Type a number to use your own for this model; clear it to follow the server again. This does not change the server's context or KV cache allocation.</p>
+          <h3 class="section-title">Reasoning</h3>
+          <p id="levelInfo" class="hint"></p>
+          <label class="field">Levels for servers that cannot report them<select id="levelPreset"><option value="">None</option><option value="glm">GLM: Off, Low, High, Max</option><option value="qwen">Qwen: Off, On</option><option value="gptoss">gpt-oss: Low, Medium, High</option></select></label>
+          <button id="btnRecheckLevels" class="ghost">Check levels again</button>
+          <div id="headroomFields"></div>
+          <p class="hint">Reasoning headroom: extra tokens added to the answer limit while the model thinks. A request that runs out inside its reasoning reports it.</p>
+          <label class="field">Stop waiting when no data arrives for (seconds)<input id="stallSeconds" type="number" min="5" step="5" placeholder="120"></label>
+          <p class="hint">A reply that goes quiet for this long is cut off and the answer so far is kept, with a button to continue it. The wait for the first word does not count: a long prompt is read in silence.</p>
+          <h3 class="section-title">Image reading</h3>
+          <button id="btnVisionCheck" class="ghost">Check image reading</button><p id="visionStatus" class="hint" role="status"></p>
+          <p class="hint">Sends one small generated image and asks the model to read its random code. A pass confirms that test, not accuracy on every chart or support for multiple images.</p>
+        </section>
+        <section id="set-output" aria-labelledby="outputHeading">
+          <h2 id="outputHeading" tabindex="-1">Output</h2>
+          <label class="field">Summary language<input id="outLang" placeholder="English"></label>
+          <label class="field">YouTube caption language code<input id="capLang" placeholder="en"></label>
+          <label class="field">Extra instructions<textarea id="custom" rows="3" placeholder="Focus on technical details; use metric units…"></textarea></label>
+          <label class="field">Suggest follow-up questions<select id="followUps" aria-describedby="followUpsHint"><option value="local">With models on this machine or network</option><option value="always">With every model</option><option value="off">Off</option></select></label>
+          <p id="followUpsHint" class="hint">After an answer the model is asked once more, for three questions the sources can answer next. On a hosted model that is a second paid request, so it is off there unless you choose every model.</p>
+          <label class="checkbox-field"><input id="showReasoning" type="checkbox" aria-describedby="showReasoningHint"> Show the model's reasoning while it thinks</label>
+          <p id="showReasoningHint" class="hint">Off by default: while a model thinks, one line says so, and a click on it opens the reasoning. With this on the reasoning is shown as it is written. Either way it folds away when the answer starts.</p>
+          <label class="checkbox-field"><input id="keepReasoning" type="checkbox"> Keep the model's reasoning in history</label>
+          <p class="hint">Off by default: the reasoning is not saved. With this on it is saved with the conversation, so it can be read after a reload, and goes into exported workspace files.</p>
+        </section>
+        <section id="set-prompts" aria-labelledby="promptsHeading">
+          <h2 id="promptsHeading" tabindex="-1">Prompts</h2>
+          <p class="hint">Saved questions. Run them from the chips above the question box, from the / menu, or from the right-click menu. A template can use {{selection}}, {{page}}, {{sources}}, {{input}}, {{language}} and {{date}}.</p>
+          <div id="promptList"></div>
+          <div class="source-actions row"><button id="btnAddPrompt" class="ghost">Add a prompt</button><button id="btnImportPrompts" class="ghost">Import</button><button id="btnExportPrompts" class="ghost">Export</button></div>
+          <input id="promptImport" type="file" accept=".json,application/json" hidden>
+          <p id="promptStatus" class="hint" role="status"></p>
+        </section>
+        <section id="set-search" aria-labelledby="searchHeading">
+          <h2 id="searchHeading" tabindex="-1">Search</h2>
+          <p class="hint">Research and digests send their searches to the backend chosen here, and to no other. A local-only workspace or digest searches only through a SearXNG on this machine or network.</p>
+          <fieldset class="search-backends">
+            <legend class="sr-only">Search backend</legend>
+            <div class="search-backend">
+              <label class="checkbox-field"><input type="radio" name="searchBackend" value="duckduckgo"> DuckDuckGo</label>
+              <p class="hint">No key. Searches go to duckduckgo.com.</p>
+              <button type="button" class="ghost" data-search-test="duckduckgo">Test DuckDuckGo</button>
+            </div>
+            <div class="search-backend">
+              <label class="checkbox-field"><input type="radio" name="searchBackend" value="brave"> Brave Search API</label>
+              <p class="hint">Needs your API key. Searches go to api.search.brave.com.</p>
+              <div class="row"><label class="sr-only" for="braveKey">Brave Search API key</label><input id="braveKey" type="password" autocomplete="off" placeholder="API key"><button id="btnBraveKey" type="button" class="ghost">Save key</button><button id="btnBraveKeyClear" type="button" class="ghost" hidden>Remove key</button></div>
+              <button type="button" class="ghost" data-search-test="brave">Test Brave Search</button>
+            </div>
+            <div class="search-backend">
+              <label class="checkbox-field"><input type="radio" name="searchBackend" value="searxng"> SearXNG</label>
+              <p class="hint">Your own instance, with json among the search formats in its settings.yml. On this machine or network, searches stay there.</p>
+              <label class="sr-only" for="searxngBase">SearXNG address</label><input id="searxngBase" placeholder="http://localhost:8888" spellcheck="false" autocomplete="off">
+              <button type="button" class="ghost" data-search-test="searxng">Test SearXNG</button>
+            </div>
+          </fieldset>
+          <p id="searchStatus" class="hint" role="status"></p>
+          <p id="searchDnsRisk" class="hint">Pages that research and digests find are read without your cookies, never in a tab, and never through a redirect to this machine or your network. Knowledge Wizard checks addresses, not where a name leads: a browser extension has no way to look up names, so a site on the internet whose name points into your network can still be read. Keep the services on your network behind a sign-in.</p>
+        </section>
+        <section id="set-audio" aria-labelledby="audioHeading">
+          <h2 id="audioHeading" tabindex="-1">Audio</h2>
+          <h3 class="section-title">Transcription</h3>
+          <p class="hint">Turns audio and video without captions into text: files you attach, direct links to audio or video, the sound of a tab, and what you dictate with the microphone in the composer. Any server with an OpenAI-style <code>/v1/audio/transcriptions</code> route works. whisper.cpp serves it when started with <code>--inference-path /v1/audio/transcriptions</code>.</p>
+          <label class="field">Preset<select id="audioPreset"></select></label>
+          <label class="field">Endpoint<input id="audioBase" placeholder="http://localhost:8000/v1" spellcheck="false" autocomplete="off"></label>
+          <label class="field">Model<input id="audioModel" placeholder="whisper-1" spellcheck="false" autocomplete="off"></label>
+          <label class="field">Spoken language <span class="hint">(optional, such as en)</span><input id="audioLang" placeholder="Detect automatically" spellcheck="false" autocomplete="off"></label>
+          <div class="field"><label for="audioKey">API key <span class="hint">(if required)</span></label>
+            <div class="row audio-key"><input id="audioKey" type="password" autocomplete="off" placeholder="API key"><button id="btnAudioKey" class="ghost">Save key</button><button id="btnAudioKeyClear" class="ghost" hidden>Remove key</button></div></div>
+          <div class="row"><button id="btnAudioCheck" class="ghost">Test transcription</button><span id="audioStatus" class="stats" role="status"></span></div>
+          <p id="audioPrivacy" class="hint"></p>
+          <p id="audioTabNote" class="hint" hidden></p>
+          <h3 class="section-title">Speech</h3>
+          <p class="hint">Reads answers aloud and speaks audio overviews. This browser's voices need no setup. A speech server is any server with an OpenAI-style <code>/v1/audio/speech</code> route, such as Kokoro-FastAPI or speaches.</p>
+          <label class="field">Voices from<select id="speechEngine"><option value="browser">This browser</option><option value="server">A speech server</option></select></label>
+          <div id="speechBrowser">
+            <label class="field">Voice<select id="speechVoice0"></select></label>
+            <label class="field">Second voice <span class="hint">(the other host of an audio overview)</span><select id="speechVoice1"></select></label>
+          </div>
+          <div id="speechServer" hidden>
+            <label class="field">Preset<select id="speechPreset"></select></label>
+            <label class="field">Endpoint<input id="speechBase" placeholder="http://localhost:8880/v1" spellcheck="false" autocomplete="off"></label>
+            <label class="field">Model<input id="speechModel" placeholder="kokoro" spellcheck="false" autocomplete="off"></label>
+            <label class="field">Voice<input id="speechName0" placeholder="af_bella" spellcheck="false" autocomplete="off"></label>
+            <label class="field">Second voice <span class="hint">(optional)</span><input id="speechName1" placeholder="am_michael" spellcheck="false" autocomplete="off"></label>
+            <div class="field"><label for="speechKey">API key <span class="hint">(if required)</span></label>
+              <div class="row audio-key"><input id="speechKey" type="password" autocomplete="off" placeholder="API key"><button id="btnSpeechKey" class="ghost">Save key</button><button id="btnSpeechKeyClear" class="ghost" hidden>Remove key</button></div></div>
+          </div>
+          <label class="field">Speed<select id="speechRate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+          <div class="row"><button id="btnSpeechTest" class="ghost">Test the voices</button><span id="speechStatus" class="stats" role="status"></span></div>
+          <p id="speechPrivacy" class="hint"></p>
+        </section>
+        <section id="set-storage" aria-labelledby="storageHeading">
+          <h2 id="storageHeading" tabindex="-1">Library &amp; storage</h2>
+          <label class="checkbox-field"><input id="rememberHistory" type="checkbox"> Save conversations locally</label>
+          <p class="hint">History includes extracted sources and answers. Delete saved conversations from History. Turning this off stops future saves.</p>
+          <h3 class="section-title">Library search</h3>
+          <div class="library-tools-settings">
+            <label class="field">Models can search my library<select id="libraryTools"><option value="all">All models</option><option value="local">Local models only</option><option value="off">Off</option></select></label>
+            <label class="field">Library text per question (characters)<input id="libraryToolChars" type="number" min="2500" step="500"></label>
+            <p class="hint">A model searches your library only when a question needs what you saved, and reads only the passages it needs. Under each answer, a line says what it searched and read. Nothing saved in a Local-only workspace reaches a model outside this machine or network. Library mode still sends the best passages to a model that cannot search.</p>
+          </div>
+          <h3 class="section-title">Space used</h3>
+          <p id="storageSummary" class="hint" role="status"></p>
+          <div class="row"><button id="btnStorageUsage" class="ghost">Show usage by type</button></div>
+          <ul id="storageTypes" class="usage-list"></ul>
+          <h3 class="section-title">Ranking</h3>
+          <label class="checkbox-field"><input id="embedOn" type="checkbox"> Rank library results with embeddings</label>
+          <label class="field">Embeddings server<select id="embedConnection"></select></label>
+          <label class="field">Embedding model<input id="embedModel" placeholder="For example nomic-embed-text" autocomplete="off" spellcheck="false"></label>
+          <div class="row"><button id="btnEmbedAll" class="ghost">Embed the library now</button><span id="embedStatus" class="stats" role="status"></span></div>
+          <p class="hint">Off by default. Searching by words needs nothing. With embeddings on, the text of what you saved is sent to the server you choose, which must be on this machine or network, to be turned into vectors that are kept in this browser, and each question is sent there too. If the server does not answer, words alone rank the results.</p>
+          <h3 class="section-title">Clean up</h3>
+          <label class="field">Older than<select id="cleanupAge"><option value="30">30 days</option><option value="90" selected>90 days</option><option value="180">180 days</option><option value="365">1 year</option></select></label>
+          <div class="source-actions row"><button id="btnCleanImages" class="ghost">Remove images and files</button><button id="btnCleanReasoning" class="ghost">Remove saved reasoning</button><button id="btnCleanWorkspaces" class="ghost">Delete workspaces</button></div>
+          <p id="cleanupStatus" class="hint" role="status"></p>
+          <div id="cleanupConfirm" class="row" hidden><button id="btnCleanupConfirm" class="danger">Confirm</button><button id="btnCleanupCancel" class="ghost">Cancel</button></div>
+          <p class="hint">Images and files take most of the space. Removing them keeps a workspace's text, summaries and answers, so the library still finds it. The age applies to images, files and workspaces; saved reasoning is removed from all of them.</p>
+        </section>
+        <section id="set-vault" aria-labelledby="vaultHeading">
+          <h2 id="vaultHeading" tabindex="-1">Vault</h2>
+          <p id="vaultInfo" class="hint" role="status"></p>
+          <div class="row"><button id="btnVaultChoose" class="ghost">Choose folder</button><button id="btnVaultForget" class="ghost">Forget folder</button></div>
+          <p class="hint">A workspace is written as one Markdown note with frontmatter, plus an attachments folder for its images and files. It leaves this browser only into the folder you choose.</p>
+        </section>
+        <section id="set-digests" aria-labelledby="digestsHeading">
+          <h2 id="digestsHeading" tabindex="-1">Digests</h2>
+          <p class="hint">A digest reads feeds, pages and searches on a schedule while the browser is open, and saves a summary of what is new to History, with a notification. What it reads goes to the model chosen for it, without you there: a local-only digest uses only models and search on this machine or network.</p>
+          <ul id="digestList" class="digest-list"></ul>
+          <p id="digestEmpty" class="hint">No digests yet.</p>
+          <details id="digestNew">
+            <summary id="digestFormTitle">New digest</summary>
+            <form id="digestForm" class="intake-form">
+              <label class="field">Name<input id="digestName" autocomplete="off"></label>
+              <label class="field">Feeds and pages, one address per line<textarea id="digestUrls" rows="3" spellcheck="false" autocomplete="off" placeholder="https://example.com/feed.xml"></textarea></label>
+              <label class="field">Searches, one per line<textarea id="digestSearches" rows="2" placeholder="tide gauge records"></textarea></label>
+              <p class="hint">Searches go to the backend chosen in Search above. A feed's items are read from the feed itself: links inside feeds and pages are never followed.</p>
+              <div class="row digest-when"><label class="field">Schedule<select id="digestEvery"><option value="60">Every hour</option><option value="180">Every 3 hours</option><option value="360">Every 6 hours</option><option value="720">Every 12 hours</option><option value="1440" selected>Every day</option><option value="10080">Every week</option></select></label><label id="digestAtLabel" class="field">At<input id="digestAt" type="time" value="07:00"></label></div>
+              <label class="field">Model<select id="digestModel"></select></label>
+              <p id="digestModelNote" class="hint"></p>
+              <label class="checkbox-field"><input id="digestLocal" type="checkbox"> Local only</label>
+              <label class="field">Instructions<textarea id="digestPrompt" rows="3"></textarea></label>
+              <label class="field">Digests kept in History<input id="digestKeep" type="number" min="1" max="100" value="10"></label>
+              <p id="digestStatus" class="hint" role="status"></p>
+              <div class="row"><button class="primary" type="submit">Save digest</button><button id="btnDigestCancel" type="button" class="ghost">Cancel</button></div>
+            </form>
+          </details>
+        </section>
+        <section id="set-appearance" aria-labelledby="appearanceHeading">
+          <h2 id="appearanceHeading" tabindex="-1">Appearance</h2>
+          <div class="field"><span id="themeLabel">Theme</span><div class="theme-switch" role="group" aria-labelledby="themeLabel"><button type="button" data-theme-choice="system" aria-pressed="true">System</button><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></div>
+          <label class="field">Text size<select id="textSize"><option value="90">Small</option><option value="100">Default</option><option value="115">Large</option><option value="130">Extra large</option></select></label>
+          <label class="field">Line width<select id="lineWidth"><option value="narrow">Narrow</option><option value="standard">Standard</option><option value="wide">Wide</option><option value="full">Full width</option></select></label>
+          <p class="hint">Applies to the panel, the workspace and the PDF reader. System follows your browser or operating system.</p>
+        </section>
+        <details id="advancedSettings">
+          <summary>Advanced</summary>
+          <label class="field">Content character limit<input id="maxChars" type="number" min="2000" step="1000"></label>
+          <label class="field">PDF page limit<input id="pdfMaxPages" type="number" min="0" step="1"></label>
+          <p class="hint">0 reads all PDF pages within the character limit. Default: 1,000,000 characters. Attachments share one budget per question; omitted text is reported.</p>
+          <label class="field">Shared character limit for cross-source questions<input id="workspaceChars" type="number" min="2000" step="1000"></label>
+          <p class="hint">Each document summary uses the content limit above. Cross-source questions share this separate budget. Leave space for the conversation and the model's answer.</p>
+          <label class="checkbox-field"><input id="sourceReads" type="checkbox"> Let the model read more of a source that was cut to fit</label>
+          <p class="hint">When a source is too long for a question, a model that takes tools can then read parts of the rest: a chapter, some pages, or the passages on a topic. Room is kept free for those reads, and a model may read even when the answer was already sent to it. Under each answer, a line says what it read.</p>
+          <label class="field">Concurrent document summaries<select id="concurrency"><option value="1">1 at a time</option><option value="2">2 at a time</option><option value="3">3 at a time</option><option value="4">4 at a time</option></select></label>
+          <label class="field">Temperature<input id="temp" type="number" min="0" max="2" step="0.1" placeholder="Model default"></label>
+          <label class="field">Context to assume when a server reports none (tokens)<input id="contextFallback" type="number" min="1024" step="1000"></label>
+        </details>
+        <p class="hint privacy-note">Settings and API keys stay in this browser; keys are never exported or shown again. Content goes only to the connection you chose, and to a fallback you allowed. Hosted providers receive it over the internet, and each answer says where it came from. PDFs and YouTube captions are retrieved from their source.</p>
+      </div>
+    </div>
+  </section>
+  <section id="viewHistory" class="secondary-view" role="main" aria-label="Conversation history" hidden>
+    <div class="view-heading row"><button id="btnHistoryBack" class="ghost">← Back</button><h1>History</h1></div>
+    <div class="settings-body">
+      <label class="field">Find a conversation<input id="historySearch" type="search" placeholder="Title, model or words from its sources and answers"></label>
+      <p id="historyEmpty" class="hint">No saved conversations.</p><div id="historyList"></div>
+    </div>
+  </section>
+  <section id="viewLibrary" class="secondary-view" role="main" aria-label="Library" hidden>
+    <div class="view-heading row"><button id="btnLibraryBack" class="ghost">← Back</button><h1>Library</h1></div>
+    <div class="settings-body">
+      <label class="field">Search what you have saved<input id="librarySearch" type="search" placeholder="Words from a page, an answer or a note" autocomplete="off"></label>
+      <div class="library-filters row">
+        <label class="sr-only" for="libraryKind">Kind</label><select id="libraryKind"><option value="">All kinds</option></select>
+        <label class="sr-only" for="librarySite">Site</label><select id="librarySite"><option value="">All sites</option></select>
+        <label class="sr-only" for="libraryDate">Saved</label><select id="libraryDate"><option value="0">Any time</option><option value="7">Past week</option><option value="30">Past month</option><option value="365">Past year</option></select>
+      </div>
+      <p id="libraryStatus" class="hint" role="status"></p>
+      <ul id="libraryList" class="library-list"></ul>
+      <p id="libraryEmpty" class="hint" hidden></p>
+      <div class="row library-footer"><button id="btnRebuildLibrary" class="ghost" title="Read every saved conversation, note and highlight again and rebuild the search index">Rebuild index</button></div>
+    </div>
+  </section>
+  <dialog id="focusDialog" aria-labelledby="focusTitle">
+    <form id="focusForm">
+      <h1 id="focusTitle" class="view-title">Focus on an area</h1>
+      <p class="hint" id="focusHelp">Drag over the image, or enter pixel coordinates below. The selected area keeps its original resolution.</p>
+      <label class="field">Area name<input id="focusName" placeholder="e.g. Orders dashboard"></label>
+      <label id="rememberRegionLabel" class="checkbox-field" hidden><input id="rememberRegion" type="checkbox">Remember this area for recapture</label>
+      <label class="input-mode">Zoom <select id="focusZoom"><option value="fit">Fit image</option><option value="actual">100%</option></select></label>
+      <div class="focus-stage" tabindex="0" role="group" aria-label="Capture, scrolls when taller than this box"><canvas id="focusCanvas" role="img" aria-label="Image with selected focus area" aria-describedby="focusHelp"></canvas></div>
+      <div class="crop-fields">
+        <label>X<input id="cropX" type="number" min="0" step="1" required></label><label>Y<input id="cropY" type="number" min="0" step="1" required></label>
+        <label>Width<input id="cropWidth" type="number" min="1" step="1" required></label><label>Height<input id="cropHeight" type="number" min="1" step="1" required></label>
+      </div>
+      <p id="cropError" class="hint" role="alert"></p>
+      <div class="row"><button id="btnCancelCrop" type="button" class="ghost">Cancel</button><button id="btnUseCrop" type="submit" class="primary">Use focused image</button></div>
+    </form>
+  </dialog>
+  <dialog id="pdfDialog" aria-labelledby="pdfTitle">
+    <h1 id="pdfTitle" class="view-title">Include PDF page images</h1>
+    <p id="pdfPageStatus" class="hint"></p>
+    <div class="row"><button id="pdfPrev" class="ghost">Previous pages</button><button id="pdfNext" class="ghost">Next pages</button></div>
+    <div id="pdfThumbnails" class="pdf-thumbnails"></div>
+    <label class="field">Included pages<input id="pdfPageRange" placeholder="1, 3-5"></label>
+    <label class="field">Image quality<select id="pdfQuality"><option value="2">Standard · 144 DPI</option><option value="3">High · 216 DPI</option></select></label>
+    <p class="hint">Selected pages are sent as images alongside extracted text. Your model must accept this number of images.</p>
+    <p id="pdfError" class="hint" role="status"></p>
+    <div class="row"><button id="btnCancelPdf" class="ghost">Cancel</button><button id="btnUsePdfPages" class="primary">Use selected pages</button></div>
+  </dialog>
+  <dialog id="diagramDialog" aria-labelledby="diagramTitle">
+    <div class="row"><h1 id="diagramTitle" class="view-title">Diagram</h1>
+      <div class="diagram-zoom" role="group" aria-label="Zoom"><button id="btnZoomOut" class="ghost" aria-label="Zoom out" title="Zoom out (−)">−</button><span id="diagramZoom" role="status"><span class="sr-only">Zoom </span>100%</span><button id="btnZoomIn" class="ghost" aria-label="Zoom in" title="Zoom in (+)">+</button><button id="btnZoomFit" class="ghost" title="Fit the whole drawing (0)">Fit</button></div>
+      <form method="dialog"><button class="ghost">Close</button></form></div>
+    <div id="diagramStage" class="diagram-stage" tabindex="0" role="group" aria-label="Drawing. Plus and minus zoom, 0 fits, the arrow keys move."></div>
+  </dialog>
+  <dialog id="overviewDialog" aria-labelledby="overviewTitle">
+    <div class="row"><h1 id="overviewTitle" class="view-title">Audio overview</h1><form method="dialog"><button class="ghost">Close</button></form></div>
+    <p id="overviewStatus" class="hint" role="status"></p>
+    <div id="overviewMake">
+      <p id="overviewIntro" class="hint"></p>
+      <div class="row"><button id="btnOverviewMake" class="primary">Create the overview</button><button id="btnOverviewStop" class="danger" hidden>Stop</button></div>
+    </div>
+    <div id="overviewPlayer" hidden>
+      <p id="overviewMeta" class="hint"></p>
+      <div class="row overview-controls"><button id="btnOverviewPrev" class="ghost">Previous</button><button id="btnOverviewPlay" class="primary">Play</button><button id="btnOverviewNext" class="ghost">Next</button></div>
+      <nav aria-label="Chapters"><ol id="overviewChapters" class="overview-chapters"></ol></nav>
+      <ol id="overviewTranscript" class="overview-transcript" aria-label="Transcript" tabindex="0"></ol>
+      <div class="row overview-actions"><button id="btnOverviewSave" class="ghost" aria-pressed="false">Keep with this workspace</button><button id="btnOverviewText" class="ghost">Download transcript</button><button id="btnOverviewAudio" class="ghost">Download audio</button><button id="btnOverviewAgain" class="ghost" title="Replaces this overview; a copy kept with the workspace stays">Write a new one</button></div>
+    </div>
+  </dialog>
+  <script src="../../vendor/marked.umd.js"></script>
+  <script src="../../vendor/purify.min.js"></script>
+  <script src="../../vendor/micromark.min.js"></script>
+  <script src="../../vendor/Readability.js"></script>
+  <script src="../../vendor/turndown.js"></script>
+  <script src="../../vendor/turndown-plugin-gfm.js"></script>
+  <script src="settings.js"></script>
+  <script src="prompts.js"></script>
+  <script src="../models/connections.js"></script>
+  <script src="../models/reasoning.js"></script>
+  <script src="../models/connections-ui.js"></script>
+  <script src="../answers/render.js"></script>
+  <script src="../answers/math.js"></script>
+  <script src="../answers/tables.js"></script>
+  <script src="../answers/blocks.js"></script>
+  <script src="../answers/code.js"></script>
+  <script src="../answers/diagrams.js"></script>
+  <script src="../answers/visuals.js"></script>
+  <script src="../answers/visual-blocks.js"></script>
+  <script src="../answers/visual-numbers.js"></script>
+  <script src="../answers/visual-tree.js"></script>
+  <script src="../answers/visual-charts.js"></script>
+  <script src="../answers/visual-markdown.js"></script>
+  <script src="../answers/export.js"></script>
+  <script src="../models/llm.js"></script>
+  <script src="../models/llm-responses.js"></script>
+  <script src="../models/llm-anthropic.js"></script>
+  <script src="../models/oauth.js"></script>
+  <script src="../models/codex-sub.js"></script>
+  <script src="../sources/sites.js"></script>
+  <script src="../sources/sites-google.js"></script>
+  <script src="../files/office.js"></script>
+  <script src="../files/docx.js"></script>
+  <script src="../files/sheet-digest.js"></script>
+  <script src="../files/sheets.js"></script>
+  <script src="../files/office-charts.js"></script>
+  <script src="../files/pptx.js"></script>
+  <script src="../files/epub.js"></script>
+  <script src="../files/odf.js"></script>
+  <script src="../files/ods.js"></script>
+  <script src="../sources/extract.js"></script>
+  <script src="../sources/youtube.js"></script>
+  <script src="../sources/player.js"></script>
+  <script src="../sources/video-tools.js"></script>
+  <script src="../sources/media.js"></script>
+  <script src="../sources/vision.js"></script>
+  <script src="portable.js"></script>
+  <script src="../sources/pdf-vision.js"></script>
+  <script src="../evidence/passages.js"></script>
+  <script src="../evidence/evidence.js"></script>
+  <script src="../evidence/checks.js"></script>
+  <script src="../models/profiles.js"></script>
+  <script src="history.js"></script>
+  <script src="workspace.js"></script>
+  <script src="intake.js"></script>
+  <script src="budget.js"></script>
+  <script src="stream.js"></script>
+  <script src="turns.js"></script>
+  <script src="chat.js"></script>
+  <script src="../evidence/parts.js"></script>
+  <script src="../library/library.js"></script>
+  <script src="../library/library-embed.js"></script>
+  <script src="../library/library-view.js"></script>
+  <script src="../research/search.js"></script>
+  <script src="../research/research.js"></script>
+  <script src="../evidence/redline.js"></script>
+  <script src="../research/digests.js"></script>
+  <script src="../library/libtools.js"></script>
+  <script src="../evidence/source-tools.js"></script>
+  <script src="notes.js"></script>
+  <script src="../studio/voice.js"></script>
+  <script src="../studio/dictation.js"></script>
+  <script src="../studio/overview.js"></script>
+  <script src="commands.js"></script>
+  <script src="../studio/extract-table.js"></script>
+  <script src="../studio/studio.js"></script>
+  <script src="vault.js"></script>
+  <script src="storage.js"></script>
+  <script src="settings-nav.js"></script>
+  <script src="panel.js"></script>
+</body>
+</html>

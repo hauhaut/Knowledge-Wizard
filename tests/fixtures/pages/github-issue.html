@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-color-mode="auto">
+<head>
+<meta charset="utf-8">
+<title>node: terminating due to uncaught exception of type RangeError: Invalid array length Abort trap: 6 · Issue #318 · ferndale-labs/leafcut · GitHub</title>
+<meta property="og:title" content="node: terminating due to uncaught exception of type RangeError: Invalid array length Abort trap: 6 · Issue #318 · ferndale-labs/leafcut">
+<meta property="og:site_name" content="GitHub">
+</head>
+<body class="logged-out env-production page-responsive">
+<!-- Structure follows the server-rendered React issue page (data-testid hooks and hashed class names); the repository, the people and the text are invented. -->
+<header class="AppHeader"><nav aria-label="Global"><a href="/">Homepage</a> <a href="/features">Features</a> <a href="/pricing">Pricing</a> <a href="/login">Sign in</a></nav></header>
+<main id="js-repo-pjax-container">
+  <div class="repository-header"><a href="/ferndale-labs/leafcut">ferndale-labs / leafcut</a> <span>Public</span></div>
+  <div class="contentArea__-5lt60 contentArea_viewport">
+    <div class="HeaderViewer"><h1 class="prc-Heading-Heading-MtWFE" data-component="PH_Title"><bdi class="markdown-title issueTitle__zprx8E" data-testid="issue-title">node: terminating due to uncaught exception of type RangeError: Invalid array length Abort trap: 6</bdi><span class="issueNumberText"> #318</span></h1>
+      <span data-testid="header-state">Closed</span></div>
+    <div class="timeline">
+      <div class="IssueBodyHeader"><a data-testid="avatar-link" href="/tamsin-r"><img data-testid="github-avatar" alt="tamsin-r" src="https://avatars.githubusercontent.com/u/1"></a><a data-testid="actor-link" href="/tamsin-r">tamsin-r</a> <span>opened this issue</span></div>
+      <div class="IssueBody__1iGjHw" id="issue-body-viewer" data-testid="issue-body-viewer"><div data-testid="markdown-body" class="markdown-body"><div class="markdown-body safe-html-box__Uwc6Al Container__ZAxOBo"><p dir="auto">Crash while trimming some pages. It's easy to reproduce:</p>
+<div class="highlight highlight-source-js"><pre><code>fetch('https://example.test/page').then(r =&gt; r.text()).then(html =&gt; new Leafcut(new JSDOM(html).window.document).run())</code></pre></div>
+<p dir="auto">Node v20 aborts with <code>RangeError</code> and no JavaScript stack.</p></div></div></div>
+      <div data-testid="comment-viewer-outer-box-IC_kwDOBx9aQM5cnQ7z" class="IssueCommentContent__ViXx9n">
+        <div data-testid="comment-header"><a data-testid="actor-link" href="/oakley-dev">oakley-dev</a> <span>commented</span> <span data-testid="comment-author-association">Member</span></div>
+        <div class="Body__scgEjp IssueCommentBody__DGWd7U"><div data-testid="markdown-body" class="markdown-body"><div class="markdown-body safe-html-box"><p dir="auto">I mean, it's hard to see how a pure JS library could be responsible for a native crash.</p></div></div></div>
+      </div>
+      <div data-testid="timeline-divider-connector"></div>
+      <div class="TimelineEvent"><a data-testid="actor-link" href="/triage-bot">triage-bot</a> added the <a href="/ferndale-labs/leafcut/labels/question">question</a> label</div>
+      <div data-testid="comment-viewer-outer-box-IC_kwDOBx9aQM5cnYa2" class="IssueCommentContent__ViXx9n">
+        <div data-testid="comment-header"><a data-testid="actor-link" href="/tamsin-r">tamsin-r</a> <span>commented</span></div>
+        <div class="Body__scgEjp IssueCommentBody__DGWd7U"><div data-testid="markdown-body" class="markdown-body"><div class="markdown-body safe-html-box"><p dir="auto">Yes, you are right. I dug further this afternoon and found that the crash comes from Node itself.</p>
+<blockquote><p dir="auto">Still, I would like to know why it runs on Node.js v19 but crashes on v20.</p></blockquote></div></div></div>
+      </div>
+    </div>
+    <aside class="sidebar" aria-label="Issue metadata"><h2>Assignees</h2><p>No one assigned</p><h2>Labels</h2><p>question</p></aside>
+  </div>
+</main>
+<footer><ul><li><a href="/terms">Terms</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/security">Security</a></li></ul><p>© 2026 GitHub, Inc.</p></footer>
+</body>
+</html>

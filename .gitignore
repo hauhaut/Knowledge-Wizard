@@ -1,0 +1,10 @@
+firefox-build/
+node_modules/
+.env
+.env.*
+*.kw.json
+*.log
+test-results/
+playwright-report/
+/docs/
+__pycache__/

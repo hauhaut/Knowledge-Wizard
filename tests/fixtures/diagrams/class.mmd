@@ -1,0 +1,18 @@
+classDiagram
+    class Inspection {
+        +Date carriedOut
+        +String inspector
+        +List~Finding~ findings
+        +report() Summary
+    }
+    class Finding {
+        +String component
+        +Severity severity
+        +addPhoto(path)
+    }
+    class RepairOrder {
+        +Money budget
+        +schedule(start, days)
+    }
+    Inspection "1" --> "*" Finding : records
+    Finding --> RepairOrder : may raise

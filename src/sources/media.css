@@ -1,0 +1,35 @@
+/* Video and audio: timestamp chips, the video block of a source, the "At" chip, Audio settings. Colors come from the custom properties in panel.css. */
+button.timestamp { display: inline; min-height: 0; padding: 0 7px; border: 1px solid var(--border); border-radius: 999px; background: var(--tint); color: var(--accent); font-size: .85em; font-weight: 600; font-variant-numeric: tabular-nums; }
+button.timestamp::before { content: ""; display: inline-block; margin-right: 5px; border: 4px solid transparent; border-left: 6px solid currentColor; border-right: 0; }
+button.timestamp:hover { background: var(--raised); }
+
+/* the video block in a source card: a strip of frames, one per chapter */
+.video-tools { margin: 8px 0 0 19px; min-width: 0; }
+.source-card .video-tools .row { margin: 0; }
+.timeline { display: flex; gap: 8px; margin: 0; padding: 0 0 8px; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--scrollbar) transparent; }
+.timeline li { flex: 0 0 auto; scroll-snap-align: start; }
+.source-card .frame { flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 3px; width: 112px; height: 100%; min-height: 0; padding: 5px; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); font-weight: 400; text-align: left; }
+.source-card .frame:hover { background: var(--raised); }
+.frame .thumb { display: block; border-radius: 3px; background-color: var(--raised); background-repeat: no-repeat; }
+.frame .when { color: var(--accent); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.frame .what { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--text); font-size: 12px; line-height: 1.3; }
+
+/* the "At" chip above the composer */
+.moment-row { flex-wrap: wrap; gap: 4px 10px; }
+.moment-row .moment { min-height: var(--h-compact); padding: 3px 10px 3px 8px; gap: 8px; border-color: var(--border); background: var(--tint); color: var(--accent); font-size: var(--fs-small); }
+.moment-row .moment[aria-pressed="true"] { border-color: var(--accent); }
+.moment-thumb { display: flex; flex: 0 0 auto; }
+.moment-thumb .thumb { border-radius: 2px; }
+.moment-frame { display: flex; align-items: center; gap: 6px; color: var(--dim); font-size: 12px; }
+.moment-frame input { margin: 0; }
+#btnMomentClear { min-height: 30px; padding: 0 9px; font-size: 16px; line-height: 1; }
+
+/* Settings: Audio */
+.audio-key { gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+.field .audio-key input { flex: 1 1 160px; width: auto; margin: 0; }
+
+/* the offer to transcribe a video that has no captions: no room while there is none, and in the pop-out's grid as wide as the bar */
+#mediaOffers:empty { display: none; }
+.expanded #mediaOffers { grid-column: 1 / -1; }
+.offer p { margin: 0 0 8px; }
+.offer .row { flex-wrap: wrap; gap: 6px; }

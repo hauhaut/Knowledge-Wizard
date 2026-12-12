@@ -1,0 +1,79 @@
+/* Charts KW draws in a card (visual-charts.js). A line or a scatter stands as its title, the legend, the at-line, the y title, the plot,
+   the x title and the Values table; the plot is SVG as wide as the card, its colours the theme's own, so dark and light need no redraw.
+   Grouped bars are rows of a name, a fill on a track and the value, in columns once the card is 640px wide. Nothing moves on its own. */
+.vis-chart, .vis-grouped { display: grid; gap: 8px; }
+.vis-chart-title { font-size: .9375em; font-weight: 600; }
+.vis-chart-y, .vis-chart-x { color: var(--dim); font-size: .8125em; }
+.vis-chart-x { text-align: center; }
+/* the at-line holds a line of height while empty, so the chart never jumps */
+.vis-chart-at { min-height: 1.45em; color: var(--dim); font-size: .8125em; font-variant-numeric: tabular-nums; }
+
+/* the legend: a key per series, its line and marker as on the plot; in the panel a key is a button that shows or hides its series */
+.vis-chart-keys { display: flex; flex-wrap: wrap; gap: 6px; }
+.visual .vis-chart-key { display: inline-flex; align-items: center; gap: 6px; min-width: 0; min-height: 28px; margin: 0; padding: 2px 10px 2px 8px; border: 1px solid var(--border); border-radius: 99px;
+  background: var(--vis-surface); color: var(--text); font-size: .8125em; font-weight: 600; line-height: 1.3; text-align: start; }
+.visual button.vis-chart-key:hover { border-color: var(--dim); background: var(--vis-surface); }
+.visual .vis-chart-key[aria-pressed="false"] { color: var(--dim); text-decoration: line-through; }
+.vis-chart-key[aria-pressed="false"] .vis-key-mark { opacity: .4; }
+.vis-chart-key .vis-num { min-width: 1.5em; font-size: 1em; text-align: start; }
+.vis-key-mark { flex: none; width: 24px; height: 12px; overflow: visible; }
+.vis-chart-key .vis-swatch { flex: none; }
+
+/* the plot: a vertical swipe scrolls the page, a tap or a sideways one picks */
+.vis-chart-plot { touch-action: pan-y; border-radius: 4px; }
+.vis-chart-plot svg { display: block; width: 100%; height: auto; overflow: visible; }
+.vis-grid { stroke: var(--border); stroke-width: 1; }
+.vis-grid.vis-zero { stroke: var(--dim); }
+.vis-tick { fill: var(--dim); font-size: .75em; font-variant-numeric: tabular-nums; }
+.vis-cross { stroke: var(--dim); stroke-width: 1; stroke-dasharray: 3 3; }
+.vis-line { fill: none; stroke: var(--seg); stroke-width: 2.25; stroke-linejoin: round; stroke-linecap: round; }
+.vis-mark { fill: var(--seg); stroke: var(--seg); stroke-width: 1.5; }
+.vis-mark.vis-hollow { fill: var(--vis-surface); }
+.vis-mark.vis-on { fill: var(--seg); stroke: var(--vis-surface); }
+/* past 24 positions a line has no markers: its dashes tell the series apart */
+.vis-dense .vis-line.vis-s-2 { stroke-dasharray: 8 4; }
+.vis-dense .vis-line.vis-s-3 { stroke-dasharray: 2 3; }
+.vis-dense .vis-line.vis-s-4 { stroke-dasharray: 10 3 2 3; }
+.vis-dense .vis-line.vis-s-5 { stroke-dasharray: 4 4; }
+.vis-dense .vis-line.vis-s-6 { stroke-dasharray: 14 4; }
+.vis-dense .vis-line.vis-s-7 { stroke-dasharray: 2 3 2 8; }
+.vis-dense .vis-line.vis-s-8 { stroke-dasharray: 6 3 2 3 2 3; }
+.vis-pt { fill: var(--tone, var(--chart-1)); stroke: var(--vis-surface); stroke-width: 1.5; }
+.vis-pt.vis-pt-dim { fill: var(--dim); }
+.vis-pt.vis-on { stroke: var(--text); stroke-width: 2; }
+.vis-pt-label { fill: var(--text); font-size: .75em; }
+
+/* every value in a table under the chart, closed in the panel and open on a page; a card still streaming leaves it for the closed fence */
+.visual .vis-values { margin: 0; padding: 0; border: 0; }
+.visual .vis-values[open] > summary { margin: 0; border: 0; }
+.visual .vis-values > summary { width: fit-content; padding: 4px 0; color: var(--dim); font-size: .8125em; font-weight: 600; }
+.visual .vis-values > summary:hover { color: var(--text); }
+.vis-values > .vis-matrix { margin-top: 6px; }
+.vis-partial .vis-values { display: none; }
+
+/* grouped bars: per label, a row per series of its name, its fill and its value; a value below 0 runs left from the zero mark */
+.vis-groups { display: grid; gap: 14px; }
+@container visual (min-width: 640px) { .vis-groups { grid-template-columns: repeat(auto-fill, minmax(22em, 1fr)); gap: 18px 32px; } }
+.vis-group-label { font-size: .9375em; font-weight: 600; }
+.vis-gbars { display: grid; gap: 5px; margin-top: 6px; }
+.visual .vis-gbar { display: grid; grid-template-columns: minmax(0, 8em) minmax(3em, 1fr) minmax(2.5em, max-content); align-items: center; gap: 10px; }
+.vis-gname { color: var(--dim); font-size: .8125em; line-height: 1.3; }
+.vis-gbar > .vis-track { position: relative; grid-column: auto; }
+.vis-gbar .vis-fill { position: absolute; top: 0; bottom: 0; background: var(--seg); }
+.vis-gbar .vis-zero { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--dim); }
+.vis-gbar > .vis-num { font-size: .875em; }
+/* columns standing upright: a bar per series on one baseline, its value over it and the group's label under it, keyed by the legend's
+   hatching and colour */
+.vis-upright .vis-groups { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0 16px; }
+.vis-upright .vis-group { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.vis-upright .vis-group-label { margin-top: 6px; font-size: .8125em; text-align: center; }
+.vis-upright .vis-gbars { display: flex; justify-content: center; gap: 3px; height: 11em; margin: 0; border-bottom: 1px solid var(--dim); }
+/* a bar is its value's share (--p) of the room under the top 1.5em, which its value stands in when it is the tallest */
+.visual .vis-upright .vis-gbar { display: flex; flex: 1 1 0; flex-direction: column-reverse; align-items: stretch; gap: 3px; max-width: 3em; padding-top: 1.5em; }
+.vis-upright .vis-gbar > .vis-track { flex: none; height: calc(var(--p) * 1%); border-radius: 3px 3px 0 0; background: none; }
+.vis-upright .vis-gbar .vis-fill { inset: 0; width: auto; min-width: 0; border-radius: 0; }
+.vis-upright .vis-gbar > .vis-num { flex: none; font-size: .8125em; text-align: center; white-space: nowrap; }
+.vis-upright .vis-s-2 { --vis-hatch: 45deg; } .vis-upright .vis-s-3 { --vis-hatch: -45deg; } .vis-upright .vis-s-4 { --vis-hatch: 0deg; } .vis-upright .vis-s-5 { --vis-hatch: 90deg; }
+.vis-upright .vis-s-6 { --vis-hatch: 45deg; --vis-hatch-gap: 3px; } .vis-upright .vis-s-7 { --vis-hatch: -45deg; --vis-hatch-gap: 3px; } .vis-upright .vis-s-8 { --vis-hatch: 0deg; --vis-hatch-gap: 3px; }
+.vis-upright :is(.vis-fill, .vis-swatch) { background-image: repeating-linear-gradient(var(--vis-hatch), transparent 0 calc(3px + var(--vis-hatch-gap, 0px)), var(--vis-surface) 0 calc(4.5px + var(--vis-hatch-gap, 0px))); }
+.vis-upright .vis-swatch { width: 14px; height: 14px; }

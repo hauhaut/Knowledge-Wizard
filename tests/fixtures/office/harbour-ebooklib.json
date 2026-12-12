@@ -1,0 +1,33 @@
+{
+ "title": "Harbour Records of Quarry Bay",
+ "author": "Selby Marrin",
+ "date": "2026-10-15",
+ "chapters": [
+  {
+   "title": "The old quay",
+   "file": "quay.xhtml",
+   "heading": "Chapter one",
+   "paragraphs": [
+    "The old quay was built of granite from the Fell quarry.",
+    "Ships of up to 300 tonnes could berth at high water."
+   ]
+  },
+  {
+   "title": "Tides and moorings",
+   "file": "tides.xhtml",
+   "heading": "Chapter two",
+   "paragraphs": [
+    "Spring tides rise 5.2 metres at the quay head.",
+    "Moorings were let by the year, at 12 shillings each."
+   ]
+  },
+  {
+   "title": "The harbour master",
+   "file": "master.xhtml",
+   "heading": "Chapter three",
+   "paragraphs": [
+    "Edwin Garr kept the harbour from 1888 to 1921."
+   ]
+  }
+ ]
+}

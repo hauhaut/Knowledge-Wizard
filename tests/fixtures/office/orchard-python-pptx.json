@@ -1,0 +1,107 @@
+{
+ "title": "Brannock Valley Orchards: 2026 harvest review",
+ "author": "Esme Varrick",
+ "modified": "2026-12-02",
+ "slides": [
+  {
+   "title": "Brannock Valley Orchards: 2026 harvest review",
+   "subtitle": "Prepared for the growers' meeting, 4 December 2026",
+   "notes": "Thank the picking crews first."
+  },
+  {
+   "title": "Harvest by variety",
+   "bullets": [
+    [
+     "Apples: 1,840 tonnes",
+     0
+    ],
+    [
+     "Cox: 620 tonnes",
+     1
+    ],
+    [
+     "Hail damage on the east slope",
+     2
+    ],
+    [
+     "Bramley: 1,220 tonnes",
+     1
+    ],
+    [
+     "Pears: 410 tonnes",
+     0
+    ]
+   ],
+   "notes": "The Bramley figure includes the late pick."
+  },
+  {
+   "title": "Prices by grade",
+   "table": [
+    [
+     "Grade",
+     "2025",
+     "2026"
+    ],
+    [
+     "Extra class",
+     "1.10",
+     "1.25"
+    ],
+    [
+     "Class I",
+     "0.85",
+     "0.92"
+    ]
+   ],
+   "merged": "Juice apples, all varieties"
+  },
+  {
+   "title": "Tonnes per month",
+   "chart": {
+    "title": "Tonnes per month",
+    "categories": [
+     "Aug",
+     "Sep",
+     "Oct",
+     "Nov"
+    ],
+    "series": [
+     [
+      "2025",
+      [
+       310,
+       520,
+       940,
+       210
+      ]
+     ],
+     [
+      "2026",
+      [
+       280,
+       575,
+       1062,
+       333
+      ]
+     ]
+    ]
+   },
+   "notes": "October was the peak month."
+  },
+  {
+   "title": "Backup: cold store costs",
+   "bullets": [
+    [
+     "Cold store power: 48,000 a year",
+     0
+    ],
+    [
+     "A second store would add 31,000",
+     0
+    ]
+   ],
+   "hidden": true,
+   "notes": "Only if asked about storage."
+  }
+ ]
+}

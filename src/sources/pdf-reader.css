@@ -1,0 +1,14 @@
+#pdfTitle { flex: 1 0 100%; min-width: 0; margin: 0; font: 600 17px/1.4 var(--serif); overflow-wrap: anywhere; }
+#pdfOriginal { color: var(--accent); font-size: 13px; }
+#pdfNavigation { flex-wrap: wrap; gap: 8px 12px; }
+#pdfNavigation label { display: flex; align-items: center; gap: 8px; }
+#pdfPage { width: 72px; }
+#pdfStatus { margin: 0; padding: 8px 16px; color: var(--dim); flex-shrink: 0; font-size: 13px; }
+#pdfViewport { overflow: auto; flex: 1; min-height: 0; padding: 20px; border-top: 1px solid var(--border); }
+#pdfSheet { position: relative; margin: 0 auto; background: var(--pdf-page); box-shadow: 0 2px 12px var(--shadow); }
+#pdfSheet canvas { display: block; }
+#pdfText { position: absolute; inset: 0; overflow: clip; line-height: 1; text-align: initial; text-size-adjust: none; forced-color-adjust: none; }
+#pdfText :is(span, br) { position: absolute; white-space: pre; color: transparent; transform-origin: 0 0; cursor: text; }
+#pdfText span.markedContent { top: 0; height: 0; }
+#pdfText ::selection { background: var(--selection); }
+.hiddenCanvasElement { display: none; }

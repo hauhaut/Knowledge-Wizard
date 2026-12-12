@@ -1,0 +1,60 @@
+{
+  "host": "localhost:8000, localhost:1234",
+  "profiles": {
+    "[\"http://localhost:8000\",\"moa-5.3-flash\"]": {
+      "contextTokens": 131072,
+      "concurrency": 2,
+      "maxChars": 400000,
+      "workspaceChars": 1000000,
+      "pdfMaxPages": 0,
+      "temperature": "0.6"
+    },
+    "[\"http://localhost:1234\",\"olwen-4-12b-it\"]": {
+      "contextTokens": 200000,
+      "concurrency": 3,
+      "maxChars": 800000,
+      "workspaceChars": 1000000,
+      "pdfMaxPages": 40,
+      "temperature": ""
+    }
+  },
+  "servers": [
+    {
+      "base": "http://localhost:8000",
+      "models": [
+        {
+          "id": "moa-5.3-flash",
+          "owner": "vllm",
+          "ctx": 131072
+        },
+        {
+          "id": "qwen3-32b",
+          "owner": "vllm",
+          "ctx": 40960
+        }
+      ]
+    },
+    {
+      "base": "http://localhost:1234",
+      "models": [
+        {
+          "id": "olwen-4-12b-it",
+          "owner": "organization_owner",
+          "ctx": 262144
+        }
+      ]
+    }
+  ],
+  "apiKey": "fixture-key-not-a-secret",
+  "language": "German",
+  "custom": "Prefer metric units.",
+  "length": "detailed",
+  "contextTokens": 131072,
+  "concurrency": 2,
+  "maxChars": 400000,
+  "workspaceChars": 1000000,
+  "pdfMaxPages": 0,
+  "temperature": "0.6",
+  "endpoint": "http://localhost:8000",
+  "model": "moa-5.3-flash"
+}

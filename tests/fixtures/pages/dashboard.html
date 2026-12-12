@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Operations dashboard</title>
+<style>
+  body { font: 16px/1.4 sans-serif; margin: 0 }
+  .topbar, .tile { display: flex; gap: 12px }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding: 12px }
+  .tile { flex-direction: column; border: 1px solid #ccc; padding: 8px }
+  .tile span { display: block }
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="topbar"><span>Operations</span><span>Last updated 14:02</span></div>
+  <div class="grid">
+    <div class="tile"><span>Orders today</span><span>1,284</span><span>+4.2% vs yesterday</span></div>
+    <div class="tile"><span>Open tickets</span><span>37</span><span>6 fewer since morning</span></div>
+    <div class="tile"><span>Average first reply</span><span>12 min</span><span>target 15 min</span></div>
+    <div class="tile"><span>Refund rate</span><span>1.8%</span><span>up 0.2 points</span></div>
+    <div class="tile"><span>Warehouse backlog</span><span>412 parcels</span><span>oldest 19 hours</span></div>
+    <div class="tile"><span>Failed payments</span><span>23</span><span>9 retried successfully</span></div>
+    <div class="tile"><span>API p95 latency</span><span>310 ms</span><span>budget 400 ms</span></div>
+    <div class="tile"><span>Active couriers</span><span>58</span><span>4 offline</span></div>
+  </div>
+</div>
+</body>
+</html>

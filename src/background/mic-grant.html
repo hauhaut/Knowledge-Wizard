@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allow the microphone · Knowledge Wizard</title>
+  <link rel="stylesheet" href="../panel/panel.css">
+  <link rel="stylesheet" href="../studio/voice.css">
+  <link rel="stylesheet" href="../panel/theme.css">
+  <script src="../panel/theme.js"></script>
+</head>
+<body>
+  <main class="grant">
+    <span class="brand-mark" aria-hidden="true">W</span>
+    <h1>Allow the microphone</h1>
+    <p>Knowledge Wizard dictates your questions with the microphone. The side panel cannot show the browser's permission prompt, so this tab asks once. Choose Allow, and the panel can record from then on.</p>
+    <p class="hint">The recording goes only to the transcription server you chose in Settings → Audio.</p>
+    <button id="btnGrant" class="primary">Allow the microphone</button>
+    <p id="grantStatus" class="hint" role="status"></p>
+  </main>
+  <script src="mic-grant.js"></script>
+</body>
+</html>

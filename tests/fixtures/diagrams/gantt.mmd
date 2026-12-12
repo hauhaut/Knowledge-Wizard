@@ -1,0 +1,11 @@
+gantt
+    title Repair schedule
+    dateFormat YYYY-MM-DD
+    section Survey
+    Drone inspection :done, s1, 2026-03-02, 5d
+    Load test :active, s2, after s1, 4d
+    section Repairs
+    Replace expansion joints :r1, after s2, 10d
+    Cable wrap :crit, r2, after s2, 7d
+    section Handover
+    Independent review :h1, after r1, 3d

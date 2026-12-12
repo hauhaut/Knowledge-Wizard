@@ -1,0 +1,2647 @@
+{
+ "data": [
+  {
+   "id": "keld/thistle-5-flash-preview:free",
+   "canonical_slug": "keld/thistle-5-flash-preview-20260913",
+   "hugging_face_id": "keld/Thistle-5-Flash-Preview",
+   "name": "Keld: Thistle-5-Flash-Preview (free)",
+   "created": 1789333533,
+   "context_length": 1024000,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1024000,
+    "max_completion_tokens": 921600,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/keld/thistle-5-flash-preview-20260913/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "high",
+     "medium",
+     "low",
+     "none"
+    ],
+    "default_effort": "high"
+   }
+  },
+  {
+   "id": "marlowe/wren-3-1.7b:free",
+   "canonical_slug": "marlowe/wren-3-1.7b-20260910",
+   "hugging_face_id": "MarloweLabs/Wren-3-1.7B",
+   "name": "Marlowe: Wren-3-1.7B (free)",
+   "created": 1789009477,
+   "context_length": 262144,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 262144,
+    "max_completion_tokens": 8192,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_completion_tokens",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/marlowe/wren-3-1.7b-20260910/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+     "intelligence_index": 6.8,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 19.4,
+     "strategy_and_ops_index": 7.1,
+     "legal_index": 14.9,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 16.5,
+     "economics_index": 13.6,
+     "cyber_index": null,
+     "openness_index": 41.4,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": true
+   }
+  },
+  {
+   "id": "orrin-labs/larkspur-1:free",
+   "canonical_slug": "orrin-labs/larkspur-1-20260831",
+   "hugging_face_id": null,
+   "name": "Orrin Labs: Larkspur-1 (free)",
+   "created": 1788207893,
+   "context_length": 1048576,
+   "architecture": {
+    "modality": "text+image->text",
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 943718,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/orrin-labs/larkspur-1-20260831/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "minimal",
+     "none"
+    ],
+    "default_effort": "high"
+   }
+  },
+  {
+   "id": "pellucid/cormorant-v1.0:free",
+   "canonical_slug": "pellucid/cormorant-v1.0-20260825",
+   "hugging_face_id": "PellucidLabs/cormorant",
+   "name": "Pellucid: Cormorant (free)",
+   "created": 1787622765,
+   "context_length": 262144,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 262144,
+    "max_completion_tokens": 235929,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "stop",
+    "temperature",
+    "tools",
+    "top_logprobs",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/pellucid/cormorant-v1.0-20260825/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "reasoning": {
+    "mandatory": true
+   }
+  },
+  {
+   "id": "tarn/brindle-3.5-super-vl:free",
+   "canonical_slug": "tarn/brindle-3.5-super-vl-20260818",
+   "hugging_face_id": "tarn-labs/Brindle-3.5-Super-VL-120B-A12B-BF16",
+   "name": "Tarn: Brindle 3.5 Super VL (free)",
+   "created": 1787076662,
+   "context_length": 1000000,
+   "architecture": {
+    "modality": "text+image+video->text",
+    "input_modalities": [
+     "text",
+     "image",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1000000,
+    "max_completion_tokens": 131072,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/tarn/brindle-3.5-super-vl-20260818/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "codetovideo",
+      "elo": 1169,
+      "win_rate": 20.6,
+      "rank": 14
+     },
+     {
+      "arena": "agents",
+      "category": "pdf",
+      "elo": 1057,
+      "win_rate": 38.7,
+      "rank": 114
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1264,
+      "win_rate": 29.6,
+      "rank": 39
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1161,
+      "win_rate": 30.1,
+      "rank": 92
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1031,
+      "win_rate": 31.7,
+      "rank": 64
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1018,
+      "win_rate": 25.2,
+      "rank": 16
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1077,
+      "win_rate": 26.3,
+      "rank": 120
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1099,
+      "win_rate": 27.7,
+      "rank": 41
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1054,
+      "win_rate": 38.9,
+      "rank": 9
+     }
+    ],
+    "artificial_analysis": {
+     "intelligence_index": 15.2,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 31.5,
+     "strategy_and_ops_index": 18.8,
+     "legal_index": 27.9,
+     "healthcare_and_medical_index": 23.4,
+     "engineering_index": 20.5,
+     "economics_index": 24.8,
+     "cyber_index": null,
+     "openness_index": 97.2,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false
+   }
+  },
+  {
+   "id": "tarn/brindle-3.5-lightning:free",
+   "canonical_slug": "tarn/brindle-3.5-lightning-20260614",
+   "hugging_face_id": "tarn-labs/Brindle-3.5-Lightning-30B-A3B-BF16",
+   "name": "Tarn: Brindle 3.5 Lightning (free)",
+   "created": 1781452751,
+   "context_length": 1000000,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1000000,
+    "max_completion_tokens": 65536,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/tarn/brindle-3.5-lightning-20260614/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+     "intelligence_index": 5.1,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 12.8,
+     "strategy_and_ops_index": 7.6,
+     "legal_index": 11.4,
+     "healthcare_and_medical_index": 8.4,
+     "engineering_index": 13.1,
+     "economics_index": 13.3,
+     "cyber_index": null,
+     "openness_index": 93.9,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false
+   }
+  },
+  {
+   "id": "tarn/brindle-3-ultra-550b-a55b:free",
+   "canonical_slug": "tarn/brindle-3-ultra-550b-a55b-20260407",
+   "hugging_face_id": "tarn-labs/Brindle-3-Ultra-550B-A55B-BF16",
+   "name": "Tarn: Brindle 3 Ultra (free)",
+   "created": 1775551208,
+   "context_length": 1000000,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1000000,
+    "max_completion_tokens": 65536,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/tarn/brindle-3-ultra-550b-a55b-20260407/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "pdf",
+      "elo": 1123,
+      "win_rate": 36.1,
+      "rank": 8
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1183,
+      "win_rate": 36.7,
+      "rank": 99
+     },
+     {
+      "arena": "models",
+      "category": "asciiart",
+      "elo": 1278,
+      "win_rate": 43.4,
+      "rank": 42
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1130,
+      "win_rate": 34.7,
+      "rank": 7
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1154,
+      "win_rate": 31,
+      "rank": 84
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1239,
+      "win_rate": 29.6,
+      "rank": 32
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1271,
+      "win_rate": 26,
+      "rank": 83
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1187,
+      "win_rate": 32,
+      "rank": 36
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1184,
+      "win_rate": 33.3,
+      "rank": 39
+     }
+    ],
+    "artificial_analysis": {
+     "intelligence_index": 9.8,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 26.1,
+     "strategy_and_ops_index": 13.2,
+     "legal_index": 25.4,
+     "healthcare_and_medical_index": 20.4,
+     "engineering_index": 19.6,
+     "economics_index": 23.8,
+     "cyber_index": 14.7,
+     "openness_index": 96.3,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supports_max_tokens": true,
+    "supported_efforts": [
+     "high",
+     "medium",
+     "none"
+    ],
+    "default_effort": "high"
+   }
+  },
+  {
+   "id": "tarn/brindle-3-nano-omni-30b-a3b-reasoning:free",
+   "canonical_slug": "tarn/brindle-3-nano-omni-30b-a3b-reasoning-20260301",
+   "hugging_face_id": "tarn-labs/Brindle-3-Nano-Omni-30B-A3B-Reasoning-BF16",
+   "name": "Tarn: Brindle 3 Nano Omni (free)",
+   "created": 1772393095,
+   "context_length": 256000,
+   "architecture": {
+    "modality": "text+image+audio+video->text",
+    "input_modalities": [
+     "text",
+     "audio",
+     "image",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 256000,
+    "max_completion_tokens": 65536,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/tarn/brindle-3-nano-omni-30b-a3b-reasoning-20260301/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+     "intelligence_index": null,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
+     "cyber_index": null,
+     "openness_index": 52.4,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supports_max_tokens": true
+   }
+  },
+  {
+   "id": "velm/sedge-4-26b-a4b-it:free",
+   "canonical_slug": "velm/sedge-4-26b-a4b-it-20260204",
+   "hugging_face_id": "velm/Sedge-4-26B-A4B-it",
+   "name": "Velm: Sedge 4 26B A4B  (free)",
+   "created": 1770227989,
+   "context_length": 262144,
+   "architecture": {
+    "modality": "text+image+video->text",
+    "input_modalities": [
+     "image",
+     "text",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 262144,
+    "max_completion_tokens": 32768,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 64
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/velm/sedge-4-26b-a4b-it-20260204/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+     "intelligence_index": 4.3,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 7.3,
+     "strategy_and_ops_index": 6.2,
+     "legal_index": 7.1,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 9.2,
+     "economics_index": 7,
+     "cyber_index": null,
+     "openness_index": 32.5,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": false
+   }
+  },
+  {
+   "id": "velm/sedge-4-31b-it:free",
+   "canonical_slug": "velm/sedge-4-31b-it-20260203",
+   "hugging_face_id": "velm/Sedge-4-31B-it",
+   "name": "Velm: Sedge 4 31B (free)",
+   "created": 1770148486,
+   "context_length": 262144,
+   "architecture": {
+    "modality": "text+image+video->text",
+    "input_modalities": [
+     "image",
+     "text",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 262144,
+    "max_completion_tokens": 32768,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 64,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/velm/sedge-4-31b-it-20260203/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+     "intelligence_index": 5.1,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 7.8,
+     "strategy_and_ops_index": 6.7,
+     "legal_index": 8.3,
+     "healthcare_and_medical_index": null,
+     "engineering_index": 10.7,
+     "economics_index": 9.3,
+     "cyber_index": null,
+     "openness_index": 31.1,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": false
+   }
+  },
+  {
+   "id": "openrouter/free",
+   "canonical_slug": "openrouter/free",
+   "hugging_face_id": "",
+   "name": "Free Models Router",
+   "created": 1764917427,
+   "context_length": 200000,
+   "architecture": {
+    "modality": "text+image->text",
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Router",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": null,
+    "max_completion_tokens": null,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_completion_tokens",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": null,
+    "top_p": null,
+    "frequency_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/openrouter/free/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ]
+  },
+  {
+   "id": "hobb/lullaby-3-pro-preview",
+   "canonical_slug": "hobb/lullaby-3-pro-preview-20260201",
+   "hugging_face_id": null,
+   "name": "Hobb: Lullaby 3 Pro Preview",
+   "created": 1769907286,
+   "context_length": 1048576,
+   "architecture": {
+    "modality": "text+image->text+audio",
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text",
+     "audio"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 65536,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "max_tokens",
+    "response_format",
+    "seed",
+    "temperature",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/hobb/lullaby-3-pro-preview-20260201/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ]
+  },
+  {
+   "id": "hobb/lullaby-3-clip-preview",
+   "canonical_slug": "hobb/lullaby-3-clip-preview-20260201",
+   "hugging_face_id": null,
+   "name": "Hobb: Lullaby 3 Clip Preview",
+   "created": 1769907255,
+   "context_length": 1048576,
+   "architecture": {
+    "modality": "text+image->text+audio",
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text",
+     "audio"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 65536,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "max_tokens",
+    "response_format",
+    "seed",
+    "temperature",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/hobb/lullaby-3-clip-preview-20260201/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ]
+  },
+  {
+   "id": "quillfire/ostler-6.2:batch",
+   "canonical_slug": "quillfire/ostler-6.2-20260920",
+   "hugging_face_id": null,
+   "name": "Quillfire: Ostler 6.2 (batch)",
+   "created": 1789938371,
+   "context_length": 1050000,
+   "architecture": {
+    "modality": "text+image+file->text",
+    "input_modalities": [
+     "file",
+     "image",
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.0000009",
+    "completion": "0.0000045",
+    "web_search": "0.008",
+    "input_cache_read": "0.00000004",
+    "input_cache_write": "0.000001",
+    "overrides": [
+     {
+      "min_prompt_tokens": 250000,
+      "prompt": "0.0000018",
+      "completion": "0.000007",
+      "input_cache_read": "0.00000008",
+      "input_cache_write": "0.000002"
+     }
+    ]
+   },
+   "top_provider": {
+    "context_length": 1050000,
+    "max_completion_tokens": 128000,
+    "is_moderated": true
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "verbosity"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/quillfire/ostler-6.2-20260920/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/batches"
+   ],
+   "benchmarks": {
+    "design_arena": [],
+    "artificial_analysis": {
+     "intelligence_index": 55.4,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 53.9,
+     "strategy_and_ops_index": 66.3,
+     "legal_index": 45.5,
+     "healthcare_and_medical_index": 49.4,
+     "engineering_index": 51.2,
+     "economics_index": 51.8,
+     "cyber_index": 38,
+     "openness_index": null,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": true,
+    "default_enabled": true,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low"
+    ],
+    "default_effort": "medium"
+   }
+  },
+  {
+   "id": "harrow/kestrel-mid-4.5",
+   "canonical_slug": "harrow/kestrel-4.5-mid-20250802",
+   "hugging_face_id": "",
+   "name": "Harrow: Kestrel Mid 4.5",
+   "created": 1754161676,
+   "context_length": 1000000,
+   "architecture": {
+    "modality": "text+image+file->text",
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.0000025",
+    "completion": "0.000012",
+    "web_search": "0.01",
+    "input_cache_read": "0.00000025",
+    "input_cache_write": "0.000003",
+    "input_cache_write_1h": "0.000005",
+    "overrides": [
+     {
+      "min_prompt_tokens": 200000,
+      "prompt": "0.000005",
+      "completion": "0.000018",
+      "input_cache_read": "0.0000005",
+      "input_cache_write": "0.000006",
+      "input_cache_write_1h": "0.00001"
+     }
+    ]
+   },
+   "top_provider": {
+    "context_length": 1000000,
+    "max_completion_tokens": 64000,
+    "is_moderated": true
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_completion_tokens",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 1,
+    "top_p": 1,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": "2025-01-31",
+   "expiration_date": "2026-06-30",
+   "links": {
+    "details": "/api/v1/models/harrow/kestrel-4.5-mid-20250802/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1191,
+      "win_rate": 48.1,
+      "rank": 63
+     },
+     {
+      "arena": "models",
+      "category": "asciiart",
+      "elo": 1015,
+      "win_rate": 58.3,
+      "rank": 88
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1024,
+      "win_rate": 52,
+      "rank": 64
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1009,
+      "win_rate": 53.8,
+      "rank": 22
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1221,
+      "win_rate": 56.5,
+      "rank": 66
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1022,
+      "win_rate": 60.8,
+      "rank": 22
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1049,
+      "win_rate": 57.9,
+      "rank": 115
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1258,
+      "win_rate": 53.5,
+      "rank": 6
+     },
+     {
+      "arena": "agents",
+      "category": "fullstack",
+      "elo": 1283,
+      "win_rate": 41.7,
+      "rank": 37
+     },
+     {
+      "arena": "agents",
+      "category": "mobileapps",
+      "elo": 957,
+      "win_rate": 51.2,
+      "rank": 63
+     },
+     {
+      "arena": "agents",
+      "category": "webapps",
+      "elo": 1125,
+      "win_rate": 37.5,
+      "rank": 24
+     }
+    ],
+    "artificial_analysis": {
+     "intelligence_index": null,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
+     "cyber_index": null,
+     "openness_index": 11.9,
+     "multilingual_index": 0.9,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false
+   }
+  },
+  {
+   "id": "quillfire/ostler-5",
+   "canonical_slug": "quillfire/ostler-5",
+   "hugging_face_id": "",
+   "name": "Quillfire: Ostler 5",
+   "created": 1749587413,
+   "context_length": 400000,
+   "architecture": {
+    "modality": "text+image+file->text",
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.0000015",
+    "completion": "0.000009",
+    "web_search": "0.01",
+    "input_cache_read": "0.00000015"
+   },
+   "top_provider": {
+    "context_length": 400000,
+    "max_completion_tokens": 128000,
+    "is_moderated": true
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_completion_tokens",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "verbosity"
+   ],
+   "default_parameters": {
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": "2024-09-30",
+   "expiration_date": "2030-03-15",
+   "links": {
+    "details": "/api/v1/models/quillfire/ostler-5/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1125,
+      "win_rate": 42.1,
+      "rank": 38
+     },
+     {
+      "arena": "models",
+      "category": "asciiart",
+      "elo": 1153,
+      "win_rate": 46.1,
+      "rank": 22
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1230,
+      "win_rate": 61.9,
+      "rank": 13
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1140,
+      "win_rate": 54.9,
+      "rank": 63
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 966,
+      "win_rate": 52.2,
+      "rank": 79
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1087,
+      "win_rate": 69.6,
+      "rank": 8
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1172,
+      "win_rate": 49.2,
+      "rank": 106
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1036,
+      "win_rate": 54.8,
+      "rank": 70
+     }
+    ],
+    "artificial_analysis": {
+     "intelligence_index": null,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
+     "cyber_index": null,
+     "openness_index": 5.4,
+     "multilingual_index": 0.9,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": true,
+    "supported_efforts": [
+     "high",
+     "medium",
+     "low",
+     "minimal"
+    ],
+    "default_effort": "medium"
+   }
+  },
+  {
+   "id": "dunmore/gorse-4.5",
+   "canonical_slug": "dunmore/gorse-4.5",
+   "hugging_face_id": "dunmore-labs/Gorse-4.5",
+   "name": "Dunmore: Gorse 4.5",
+   "created": 1748471347,
+   "context_length": 131072,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.0000007",
+    "completion": "0.000002",
+    "input_cache_read": "0.00000012"
+   },
+   "top_provider": {
+    "context_length": 131072,
+    "max_completion_tokens": 98304,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 0.75,
+    "top_p": null,
+    "frequency_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": "2024-12-31",
+   "expiration_date": "2030-09-30",
+   "links": {
+    "details": "/api/v1/models/dunmore/gorse-4.5/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 956,
+      "win_rate": 56.2,
+      "rank": 111
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 953,
+      "win_rate": 57.2,
+      "rank": 25
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1233,
+      "win_rate": 43.3,
+      "rank": 64
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1017,
+      "win_rate": 62,
+      "rank": 80
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 981,
+      "win_rate": 43.8,
+      "rank": 109
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1291,
+      "win_rate": 51.4,
+      "rank": 5
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1278,
+      "win_rate": 50.3,
+      "rank": 115
+     }
+    ],
+    "artificial_analysis": {
+     "intelligence_index": null,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": null,
+     "strategy_and_ops_index": null,
+     "legal_index": null,
+     "healthcare_and_medical_index": null,
+     "engineering_index": null,
+     "economics_index": null,
+     "cyber_index": null,
+     "openness_index": 59.8,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false
+   }
+  },
+  {
+   "id": "quillfire/ostler-5.5",
+   "canonical_slug": "quillfire/ostler-5.5-20260225",
+   "hugging_face_id": "",
+   "name": "Quillfire: Ostler 5.5",
+   "created": 1772051893,
+   "context_length": 1050000,
+   "architecture": {
+    "modality": "text+image+file->text",
+    "input_modalities": [
+     "file",
+     "image",
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.000004",
+    "completion": "0.000024",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000004",
+    "overrides": [
+     {
+      "min_prompt_tokens": 240000,
+      "prompt": "0.000008",
+      "completion": "0.000036",
+      "input_cache_read": "0.0000008"
+     }
+    ]
+   },
+   "top_provider": {
+    "context_length": 1050000,
+    "max_completion_tokens": 128000,
+    "is_moderated": true
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_completion_tokens",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "seed",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "verbosity"
+   ],
+   "default_parameters": {
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": "2025-12-01",
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/quillfire/ostler-5.5-20260225/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "agenticgamedev",
+      "elo": 1096,
+      "win_rate": 51.7,
+      "rank": 31
+     },
+     {
+      "arena": "agents",
+      "category": "agentichtmlslides",
+      "elo": 1298,
+      "win_rate": 28.2,
+      "rank": 97
+     },
+     {
+      "arena": "agents",
+      "category": "agenticslides",
+      "elo": 1281,
+      "win_rate": 41.5,
+      "rank": 75
+     },
+     {
+      "arena": "agents",
+      "category": "agenticslides(html)",
+      "elo": 1062,
+      "win_rate": 28.2,
+      "rank": 91
+     },
+     {
+      "arena": "agents",
+      "category": "agenticslides(python-pptx)",
+      "elo": 1217,
+      "win_rate": 47.1,
+      "rank": 61
+     },
+     {
+      "arena": "agents",
+      "category": "androidnative",
+      "elo": 1003,
+      "win_rate": 60.2,
+      "rank": 87
+     },
+     {
+      "arena": "agents",
+      "category": "fullstack",
+      "elo": 997,
+      "win_rate": 44.6,
+      "rank": 47
+     },
+     {
+      "arena": "agents",
+      "category": "godotgamedev",
+      "elo": 983,
+      "win_rate": 54.7,
+      "rank": 59
+     },
+     {
+      "arena": "agents",
+      "category": "htmlslides",
+      "elo": 1260,
+      "win_rate": 32.6,
+      "rank": 111
+     },
+     {
+      "arena": "agents",
+      "category": "mobileapps",
+      "elo": 1265,
+      "win_rate": 54.1,
+      "rank": 106
+     },
+     {
+      "arena": "agents",
+      "category": "pptxslides",
+      "elo": 969,
+      "win_rate": 50.2,
+      "rank": 58
+     },
+     {
+      "arena": "agents",
+      "category": "python-pptxslides",
+      "elo": 1206,
+      "win_rate": 51.3,
+      "rank": 46
+     },
+     {
+      "arena": "agents",
+      "category": "webapps",
+      "elo": 1228,
+      "win_rate": 45.9,
+      "rank": 53
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1283,
+      "win_rate": 45.3,
+      "rank": 69
+     },
+     {
+      "arena": "models",
+      "category": "asciiart",
+      "elo": 1162,
+      "win_rate": 64.5,
+      "rank": 109
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1013,
+      "win_rate": 48.1,
+      "rank": 41
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 954,
+      "win_rate": 46.2,
+      "rank": 104
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 985,
+      "win_rate": 51.3,
+      "rank": 119
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1009,
+      "win_rate": 49.6,
+      "rank": 16
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1013,
+      "win_rate": 60.7,
+      "rank": 37
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 950,
+      "win_rate": 56.4,
+      "rank": 23
+     }
+    ]
+   },
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "none"
+    ],
+    "default_effort": "medium"
+   }
+  },
+  {
+   "id": "nettlewood/rill-2.6-flash",
+   "canonical_slug": "nettlewood/rill-2.6-flash-20260926",
+   "hugging_face_id": "nettlewood/Rill-2.6-Flash",
+   "name": "Nettlewood: Rill-2.6-Flash",
+   "created": 1790456634,
+   "context_length": 1048576,
+   "architecture": {
+    "modality": "text+image+audio+video->text",
+    "input_modalities": [
+     "text",
+     "image",
+     "video",
+     "audio"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.0000004",
+    "completion": "0.0000009",
+    "input_cache_read": "0.00000004"
+   },
+   "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 32768,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "frequency_penalty": 0
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/nettlewood/rill-2.6-flash-20260926/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "reasoning": {
+    "mandatory": false
+   }
+  },
+  {
+   "id": "calloway-labs/loam-3.1-air-vl",
+   "canonical_slug": "calloway-labs/loam-3.1-air-vl-20260929",
+   "hugging_face_id": "calloway-labs/Loam-3.1-air-VL",
+   "name": "Calloway Labs: Loam 3.1 Air VL",
+   "created": 1790705284,
+   "context_length": 131072,
+   "architecture": {
+    "modality": "text+image->text",
+    "input_modalities": [
+     "text",
+     "image"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.00000005",
+    "completion": "0.00000015",
+    "input_cache_read": "0.00000001"
+   },
+   "top_provider": {
+    "context_length": 131072,
+    "max_completion_tokens": 32768,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logit_bias",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/calloway-labs/loam-3.1-air-vl-20260929/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true
+   }
+  },
+  {
+   "id": "sorrel/eddy-65b-preview",
+   "canonical_slug": "sorrel/eddy-65b-preview-20260907",
+   "hugging_face_id": "sorrel-labs/Eddy-65B-Preview",
+   "name": "Sorrel: Eddy 65B Preview",
+   "created": 1788818990,
+   "context_length": 1048576,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.00000012",
+    "completion": "0.00000035",
+    "input_cache_read": "0.00000003"
+   },
+   "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 131072,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logit_bias",
+    "logprobs",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/sorrel/eddy-65b-preview-20260907/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": false
+   }
+  },
+  {
+   "id": "harrow/kestrel-top-4.8",
+   "canonical_slug": "harrow/kestrel-4.8-top-20260330",
+   "hugging_face_id": null,
+   "name": "Harrow: Kestrel Top 4.8",
+   "created": 1774905091,
+   "context_length": 1000000,
+   "architecture": {
+    "modality": "text+image+file->text",
+    "input_modalities": [
+     "text",
+     "image",
+     "file"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.000006",
+    "completion": "0.00003",
+    "web_search": "0.01",
+    "input_cache_read": "0.0000006",
+    "input_cache_write": "0.0000075",
+    "input_cache_write_1h": "0.000012"
+   },
+   "top_provider": {
+    "context_length": 1000000,
+    "max_completion_tokens": 128000,
+    "is_moderated": true
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "include_reasoning",
+    "max_completion_tokens",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "stop",
+    "structured_outputs",
+    "tool_choice",
+    "tools",
+    "verbosity"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/harrow/kestrel-4.8-top-20260330/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "agenticgamedev",
+      "elo": 973,
+      "win_rate": 52.2,
+      "rank": 28
+     },
+     {
+      "arena": "agents",
+      "category": "agentichtmlslides",
+      "elo": 1035,
+      "win_rate": 58.1,
+      "rank": 67
+     },
+     {
+      "arena": "agents",
+      "category": "agenticslides",
+      "elo": 1104,
+      "win_rate": 69.1,
+      "rank": 24
+     },
+     {
+      "arena": "agents",
+      "category": "agenticslides(html)",
+      "elo": 1214,
+      "win_rate": 51.6,
+      "rank": 47
+     },
+     {
+      "arena": "agents",
+      "category": "agenticslides(python-pptx)",
+      "elo": 983,
+      "win_rate": 56.3,
+      "rank": 105
+     },
+     {
+      "arena": "agents",
+      "category": "androidnative",
+      "elo": 1022,
+      "win_rate": 51.2,
+      "rank": 63
+     },
+     {
+      "arena": "agents",
+      "category": "blender3d",
+      "elo": 1109,
+      "win_rate": 47,
+      "rank": 65
+     },
+     {
+      "arena": "agents",
+      "category": "codetovideo",
+      "elo": 958,
+      "win_rate": 53.2,
+      "rank": 3
+     },
+     {
+      "arena": "agents",
+      "category": "fullstack",
+      "elo": 1180,
+      "win_rate": 50.9,
+      "rank": 20
+     },
+     {
+      "arena": "agents",
+      "category": "godotgamedev",
+      "elo": 1204,
+      "win_rate": 65,
+      "rank": 96
+     },
+     {
+      "arena": "agents",
+      "category": "htmlslides",
+      "elo": 1212,
+      "win_rate": 49.1,
+      "rank": 66
+     },
+     {
+      "arena": "agents",
+      "category": "mobileapps",
+      "elo": 1079,
+      "win_rate": 50.8,
+      "rank": 35
+     },
+     {
+      "arena": "agents",
+      "category": "pdf",
+      "elo": 1069,
+      "win_rate": 52.1,
+      "rank": 70
+     },
+     {
+      "arena": "agents",
+      "category": "pptxslides",
+      "elo": 1091,
+      "win_rate": 57.2,
+      "rank": 4
+     },
+     {
+      "arena": "agents",
+      "category": "python-pptxslides",
+      "elo": 1218,
+      "win_rate": 57.4,
+      "rank": 55
+     },
+     {
+      "arena": "agents",
+      "category": "spreadsheet",
+      "elo": 1152,
+      "win_rate": 26.1,
+      "rank": 13
+     },
+     {
+      "arena": "agents",
+      "category": "webapps",
+      "elo": 1202,
+      "win_rate": 56.9,
+      "rank": 18
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 952,
+      "win_rate": 41,
+      "rank": 17
+     },
+     {
+      "arena": "models",
+      "category": "asciiart",
+      "elo": 1155,
+      "win_rate": 53.8,
+      "rank": 18
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1254,
+      "win_rate": 52.1,
+      "rank": 87
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1215,
+      "win_rate": 42.5,
+      "rank": 109
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1051,
+      "win_rate": 46.2,
+      "rank": 89
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1005,
+      "win_rate": 45.2,
+      "rank": 78
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1172,
+      "win_rate": 57.5,
+      "rank": 55
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1103,
+      "win_rate": 58.5,
+      "rank": 5
+     }
+    ]
+   },
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": false,
+    "supported_efforts": [
+     "max",
+     "xhigh",
+     "high",
+     "medium",
+     "low",
+     "none"
+    ],
+    "default_effort": "high"
+   }
+  },
+  {
+   "id": "skerry/tern-3.8-omni-flash",
+   "canonical_slug": "skerry/tern-3.8-omni-flash-20260725",
+   "hugging_face_id": null,
+   "name": "Skerry: Tern 3.8 Omni Flash",
+   "created": 1784959954,
+   "context_length": 1000000,
+   "architecture": {
+    "modality": "text+image+audio+video->text",
+    "input_modalities": [
+     "text",
+     "image",
+     "audio",
+     "video"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.00000018",
+    "completion": "0.00000055",
+    "input_cache_read": "0.00000002"
+   },
+   "top_provider": {
+    "context_length": 1000000,
+    "max_completion_tokens": 131072,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "reasoning",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "default_parameters": {},
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/skerry/tern-3.8-omni-flash-20260725/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supports_max_tokens": true
+   }
+  },
+  {
+   "id": "dunmore/gorse-5.2",
+   "canonical_slug": "dunmore/gorse-5.2-20260419",
+   "hugging_face_id": "dunmore-labs/Gorse-5.2",
+   "name": "Dunmore: Gorse 5.2",
+   "created": 1776631930,
+   "context_length": 1048576,
+   "architecture": {
+    "modality": "text->text",
+    "input_modalities": [
+     "text"
+    ],
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other",
+    "instruct_type": null
+   },
+   "pricing": {
+    "prompt": "0.00000001",
+    "completion": "0.0000062",
+    "input_cache_read": "0.000000008"
+   },
+   "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 943718,
+    "is_moderated": false
+   },
+   "per_request_limits": null,
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logit_bias",
+    "logprobs",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "default_parameters": {
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": null,
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": null
+   },
+   "supported_voices": null,
+   "knowledge_cutoff": null,
+   "expiration_date": null,
+   "links": {
+    "details": "/api/v1/models/dunmore/gorse-5.2-20260419/endpoints"
+   },
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "agenticgamedev",
+      "elo": 1264,
+      "win_rate": 58.6,
+      "rank": 18
+     },
+     {
+      "arena": "agents",
+      "category": "androidnative",
+      "elo": 1036,
+      "win_rate": 59.1,
+      "rank": 60
+     },
+     {
+      "arena": "agents",
+      "category": "blender3d",
+      "elo": 1130,
+      "win_rate": 40.3,
+      "rank": 71
+     },
+     {
+      "arena": "agents",
+      "category": "fullstack",
+      "elo": 1003,
+      "win_rate": 65.4,
+      "rank": 108
+     },
+     {
+      "arena": "agents",
+      "category": "godotgamedev",
+      "elo": 1128,
+      "win_rate": 37.3,
+      "rank": 67
+     },
+     {
+      "arena": "agents",
+      "category": "htmlslides",
+      "elo": 1165,
+      "win_rate": 40.1,
+      "rank": 57
+     },
+     {
+      "arena": "agents",
+      "category": "mobileapps",
+      "elo": 1044,
+      "win_rate": 41.5,
+      "rank": 48
+     },
+     {
+      "arena": "agents",
+      "category": "pdf",
+      "elo": 1117,
+      "win_rate": 47.2,
+      "rank": 38
+     },
+     {
+      "arena": "agents",
+      "category": "python-pptxslides",
+      "elo": 1054,
+      "win_rate": 49.4,
+      "rank": 21
+     },
+     {
+      "arena": "agents",
+      "category": "spreadsheet",
+      "elo": 1015,
+      "win_rate": 44.4,
+      "rank": 52
+     },
+     {
+      "arena": "agents",
+      "category": "webapps",
+      "elo": 1037,
+      "win_rate": 61.1,
+      "rank": 80
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1070,
+      "win_rate": 49.1,
+      "rank": 39
+     },
+     {
+      "arena": "models",
+      "category": "asciiart",
+      "elo": 1065,
+      "win_rate": 45.5,
+      "rank": 107
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1170,
+      "win_rate": 42.6,
+      "rank": 73
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1061,
+      "win_rate": 54.9,
+      "rank": 95
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 972,
+      "win_rate": 49.8,
+      "rank": 44
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1033,
+      "win_rate": 47.7,
+      "rank": 13
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1257,
+      "win_rate": 60.9,
+      "rank": 44
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1001,
+      "win_rate": 58.4,
+      "rank": 57
+     }
+    ],
+    "artificial_analysis": {
+     "intelligence_index": null,
+     "coding_index": null,
+     "agentic_index": null,
+     "finance_and_accounting_index": 30,
+     "strategy_and_ops_index": 26.2,
+     "legal_index": 24.5,
+     "healthcare_and_medical_index": 25.5,
+     "engineering_index": null,
+     "economics_index": 34.2,
+     "cyber_index": null,
+     "openness_index": 52.8,
+     "multilingual_index": null,
+     "decision_index": null
+    }
+   },
+   "reasoning": {
+    "mandatory": false,
+    "default_enabled": true,
+    "supported_efforts": [
+     "xhigh",
+     "high",
+     "none"
+    ],
+    "default_effort": "high"
+   }
+  }
+ ]
+}

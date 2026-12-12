@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDF reader · Knowledge Wizard</title>
+  <link rel="stylesheet" href="../panel/panel.css">
+  <link rel="stylesheet" href="pdf-reader.css">
+  <link rel="stylesheet" href="../panel/theme.css">
+  <script src="../panel/theme.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <span class="brand"><span class="brand-mark">W</span>Knowledge Wizard</span>
+    <a id="pdfOriginal" target="_blank" rel="noopener noreferrer" hidden>Open original PDF</a>
+    <h1 id="pdfTitle">PDF reader</h1>
+    <form id="pdfNavigation" class="row">
+      <button id="pdfPrev" type="button" disabled>Previous</button>
+      <label>Page <input id="pdfPage" type="number" min="1" step="1" value="1" required disabled></label>
+      <span id="pdfCount"></span>
+      <button id="pdfNext" type="button" disabled>Next</button>
+      <label>Zoom <select id="pdfZoom" disabled><option value="fit">Fit width</option><option value="1">100%</option><option value="1.5">150%</option><option value="2">200%</option></select></label>
+    </form>
+  </header>
+  <p id="pdfStatus" role="status">Loading PDF…</p>
+  <main id="pdfViewport" tabindex="0" aria-label="PDF document">
+    <div id="pdfSheet" role="region" aria-label="PDF page" hidden></div>
+  </main>
+  <script type="module" src="pdf-reader.js"></script>
+</body>
+</html>

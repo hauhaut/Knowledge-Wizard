@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sticky and fixed furniture</title>
+<style>
+  html, body { margin: 0 }
+  header { position: sticky; top: 0; height: 60px; background: #cc0000; color: #fff }
+  .band { height: 640px; color: #fff; font: 40px sans-serif }
+  #footer { position: fixed; left: 0; bottom: 0; width: 100%; height: 40px; background: #0000cc; color: #fff }
+  #badge { position: absolute; top: 100px; left: 0; width: 50px; height: 50px; background: #00aa00 }
+</style>
+</head>
+<body>
+<header id="head" style="visibility: visible">Sticky header</header>
+<div class="band" style="background: #884400">Band one</div>
+<div class="band" style="background: #448800">Band two</div>
+<div class="band" style="background: #008844">Band three</div>
+<div class="band" style="background: #004488">Band four</div>
+<div id="footer">Fixed footer</div>
+<div id="badge">Absolute</div>
+</body>
+</html>

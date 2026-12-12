@@ -1,0 +1,160 @@
+/* Rendered answers: math, code, diagrams, tables, callouts. Colors come from the custom properties in panel.css. */
+.math { max-width: 100%; }
+.math-display { display: block; margin: 14px 0; overflow-x: auto; overflow-y: hidden; }
+.math-display .katex-display { margin: 0; }
+.math-pending, .math-error { font: .8125em/1.6 ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+.math-pending { color: var(--dim); }
+.math-error { color: var(--danger); text-decoration: underline wavy; text-underline-offset: 3px; }
+
+/* tables */
+.table-block { margin: 16px 0; }
+.table-tools { display: flex; justify-content: flex-end; gap: 2px; }
+.table-tools button { min-height: 28px; padding: 2px 8px; font-size: 12px; }
+.table-wrap { overflow: auto; max-height: min(70vh, 560px); border: 1px solid var(--border); border-radius: 6px; }
+.markdown table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: .875em; }
+.markdown th, .markdown td { padding: 9px 12px; border-bottom: 1px solid var(--border); text-align: start; min-width: 80px; }
+.markdown th[align="center"], .markdown td[align="center"] { text-align: center; }
+.markdown th[align="right"], .markdown td[align="right"] { text-align: right; }
+.markdown tbody tr:last-child td { border-bottom: 0; }
+.markdown thead th { position: sticky; top: 0; z-index: 1; background: var(--raised); font-weight: 600; box-shadow: 0 1px 0 var(--border); }
+.markdown th button.sort { display: inline-flex; align-items: center; gap: 6px; min-height: 0; padding: 0; border: 0; background: none; font-weight: 600; text-align: inherit; }
+.markdown th button.sort:hover { background: none; color: var(--accent); }
+.markdown th button.sort::after { content: ""; width: 0; height: 0; border: 4px solid transparent; border-top-color: currentColor; border-bottom: 0; opacity: .4; }
+.markdown th[aria-sort="ascending"] button.sort::after { border: 4px solid transparent; border-top: 0; border-bottom-color: currentColor; opacity: 1; }
+.markdown th[aria-sort="descending"] button.sort::after { opacity: 1; }
+
+/* code */
+:root {
+  --tok-keyword: #8b2f8f; --tok-string: #1f6b4a; --tok-number: #a15a00; --tok-comment: #5f6b5f; --tok-title: #1d5fa6; --tok-meta: #6b4aa0;
+  --diff-add: #1f4d34; --diff-add-bg: #dff1e2; --diff-del: #7a2a1c; --diff-del-bg: #f8e1dc;
+}
+.markdown code { font: .8125em/1.6 ui-monospace, Consolas, monospace; border-radius: 3px; background: var(--raised); padding: 2px 4px; }
+.code-block { margin: 16px 0; border: 1px solid var(--border); border-radius: 6px; background: var(--code-bg); overflow: hidden; }
+.code-head { display: flex; align-items: center; gap: 2px; padding: 2px 4px 2px 12px; border-bottom: 1px solid var(--border); }
+.code-lang { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--dim); font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.code-head button, .code-more { min-height: 28px; padding: 2px 8px; font-size: 12px; }
+.code-head button[aria-pressed="true"] { background: var(--tint); color: var(--accent); }
+.markdown pre { margin: 0; padding: 12px 14px; overflow: auto; }
+.markdown pre.collapsed { max-height: 300px; overflow-y: hidden; }
+.markdown pre code { display: block; background: none; padding: 0; white-space: pre; overflow-wrap: normal; }
+.code-block.wrap pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+.code-more { display: flex; width: 100%; border-top: 1px solid var(--border); border-radius: 0; }
+.code-block .table-block { margin: 0; }
+.code-block .table-wrap { border: 0; border-radius: 0; }
+.hljs-keyword, .hljs-selector-tag, .hljs-name, .hljs-built_in, .hljs-type { color: var(--tok-keyword); }
+.hljs-string, .hljs-regexp, .hljs-symbol, .hljs-char, .hljs-template-variable { color: var(--tok-string); }
+.hljs-number, .hljs-literal, .hljs-bullet { color: var(--tok-number); }
+.hljs-comment, .hljs-quote, .hljs-doctag { color: var(--tok-comment); font-style: italic; }
+.hljs-title, .hljs-section, .hljs-selector-id, .hljs-selector-class, .hljs-attr, .hljs-attribute, .hljs-property { color: var(--tok-title); }
+.hljs-meta, .hljs-params, .hljs-link, .hljs-tag, .hljs-selector-attr, .hljs-selector-pseudo { color: var(--tok-meta); }
+.hljs-emphasis { font-style: italic; }
+.hljs-strong { font-weight: 700; }
+.hljs-addition, .hljs-deletion { display: inline-block; min-width: 100%; }
+.hljs-addition { color: var(--diff-add); background: var(--diff-add-bg); }
+.hljs-deletion { color: var(--diff-del); background: var(--diff-del-bg); }
+
+/* diagrams */
+:root {
+  --chart-1: #285b46; --chart-2: #a15a00; --chart-3: #1d5fa6; --chart-4: #8b2f8f; --chart-5: #7a6b1f; --chart-6: #a13d2d; --chart-7: #2f7f86; --chart-8: #5b5f97; --chart-on: #fff;
+}
+.diagram { margin: 16px 0; border: 1px solid var(--border); border-radius: 6px; background: var(--panel); overflow: hidden; }
+.diagram-view { padding: 12px; overflow-x: auto; }
+.diagram-view.pending { display: grid; place-items: center; min-height: 96px; color: var(--dim); font-size: 13px; }
+.diagram-view svg { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+/* where Mermaid measures a drawing (diagrams.js): laid out, so text has its size, but out of the page's flow and unseen */
+.diagram-scratch { position: fixed; left: 0; top: 0; width: 100vw; visibility: hidden; pointer-events: none; z-index: -1; }
+.diagram-actions { display: flex; flex-wrap: wrap; gap: 2px; padding: 2px 6px; border-top: 1px solid var(--border); }
+.diagram-actions button { min-height: 28px; padding: 2px 8px; font-size: 12px; }
+.diagram-error { margin: 0; padding: 10px 12px; color: var(--danger); background: var(--danger-bg); border-bottom: 1px solid var(--danger-border); font-size: .8125em; white-space: pre-wrap; overflow-wrap: anywhere; }
+.code-block.diagram[data-state="ready"] .code-wrap { display: none; }
+.table-chart { margin-top: 12px; }
+/* View larger: as tall as the window, the zoom controls between the title and Close (under the title on a narrow panel), and a stage
+   that scrolls the drawing, which diagrams.js sizes. Pointers and fingers on the stage pan and pinch the drawing, never the page. */
+#diagramDialog { max-width: 1600px; }
+#diagramDialog[open] { display: flex; flex-direction: column; height: calc(100dvh - 24px); }
+#diagramDialog, #diagramDialog::backdrop, .diagram-stage { touch-action: none; }
+#diagramDialog .row { flex-wrap: wrap; row-gap: var(--sp-2); }
+#diagramDialog .row h1 { flex: 1; margin: 0; }
+.diagram-zoom { display: flex; align-items: center; border: 1px solid var(--border); border-radius: var(--radius); }
+.diagram-zoom button { min-width: var(--h-control); border-radius: calc(var(--radius) - 1px); }
+.diagram-zoom button:focus-visible { outline-offset: -2px; }
+#btnZoomOut, #btnZoomIn { padding: 0; font-size: 20px; font-weight: 400; line-height: 1; }
+/* a control at its limit is faded, its focus ring is not */
+.diagram-zoom button[aria-disabled="true"] { color: color-mix(in srgb, var(--dim) 45%, transparent); background: transparent; cursor: default; }
+#diagramZoom { min-width: 6ch; text-align: center; color: var(--dim); font-size: var(--fs-control); font-variant-numeric: tabular-nums; }
+.diagram-stage { display: flex; flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; user-select: none; margin-top: 12px; padding: 12px; border: 1px solid var(--border); background: var(--panel); }
+.diagram-stage svg { flex: none; margin: auto; }
+.diagram-stage.pannable { cursor: grab; }
+.diagram-stage.pannable:active { cursor: grabbing; }
+@media (max-width: 479px) {
+  #diagramDialog .row h1 { flex-basis: 100%; }
+  #diagramDialog .row form { margin-left: auto; }
+}
+
+/* callouts, task lists, footnotes, details, contents */
+:root { --callout-note: #1d5fa6; --callout-tip: #285b46; --callout-important: #8b2f8f; --callout-warning: #8f5000; --callout-caution: #a13d2d; }
+.markdown blockquote.callout { margin: 16px 0; padding: 2px 16px 2px 14px; border: 1px solid color-mix(in srgb, var(--callout) 30%, var(--border)); border-left: 4px solid var(--callout); border-radius: 0 6px 6px 0; background: color-mix(in srgb, var(--callout) 7%, var(--panel)); color: var(--text); }
+.callout[data-callout="note"] { --callout: var(--callout-note); }
+.callout[data-callout="tip"] { --callout: var(--callout-tip); }
+.callout[data-callout="important"] { --callout: var(--callout-important); }
+.callout[data-callout="warning"] { --callout: var(--callout-warning); }
+.callout[data-callout="caution"] { --callout: var(--callout-caution); }
+.markdown .callout > p { margin: 8px 0; }
+.markdown .callout > .callout-title { display: flex; align-items: center; gap: 8px; color: var(--callout); font-size: .875em; font-weight: 600; }
+.markdown li.task { list-style: none; margin-left: -2px; }
+.markdown li.task > input[type="checkbox"] { margin: 0 6px 0 0; vertical-align: -3px; }
+.markdown sup.fn-ref { font-size: .75em; line-height: 0; }
+.markdown sup.fn-ref:not(:has(a)) { font-size: inherit; vertical-align: baseline; }
+.markdown sup.fn-ref a { font-weight: 600; text-decoration: none; }
+/* the host a web link opens, after its words (render.js webLinks): an inline block, so the link's underline stops at its words */
+.markdown a[data-host]::after { content: " (" attr(data-host) ")"; display: inline-block; white-space: pre-wrap; color: var(--dim); font-size: .85em; overflow-wrap: anywhere; }
+.footnotes { margin-top: 28px; padding-top: 4px; border-top: 1px solid var(--border); font-size: .875em; }
+.footnotes ol { padding-left: 22px; }
+.footnotes .fn-back { margin-left: 4px; }
+.markdown :target { scroll-margin-top: 12px; }
+.footnotes li:target { background: var(--tint); }
+.markdown details { margin: 14px 0; padding: 0 14px; border: 1px solid var(--border); border-radius: 6px; }
+.markdown details > summary { padding: 9px 0; color: var(--text); font-size: 15px; font-weight: 600; }
+.markdown details[open] > summary { margin-bottom: 6px; border-bottom: 1px solid var(--border); }
+.toc { margin: 8px 0 16px; border: 1px solid var(--border); border-radius: 6px; background: var(--tint); font-size: .875em; }
+.toc details { margin: 0; padding: 0 14px; }
+.toc summary { padding: 8px 0; color: var(--text); font-weight: 600; }
+.toc ol { margin: 0 0 10px; padding: 0; list-style: none; }
+.toc li { margin: 4px 0; padding: 0; }
+.toc a { color: var(--text); text-underline-offset: 3px; }
+.toc-l1 { padding-left: 14px !important; }
+.toc-l2 { padding-left: 28px !important; }
+.toc-l3 { padding-left: 42px !important; }
+
+
+/* reading controls: theme.js sets --text-scale and --line-width on the root element */
+#out { --measure: calc(var(--line-width, 660px) * var(--text-scale, 1)); font-size: calc(16px * var(--text-scale, 1)); container-type: inline-size; }
+#out > :is(#sumBody, #thread, #copySummary) { max-width: var(--measure); margin-left: max(0px, calc((100% - var(--measure)) / 2)); }
+/* Text keeps the reading measure; what an answer draws (diagrams, cards, tables, code, display formulas) takes the reader's width up to
+   1200px at the text size, centred on the text, so a panel made wider gives it room instead of margins. 100cqw is #out's own width. */
+#out .markdown > :is(.code-block, .table-block, .visual, .math-display) {
+  --wide: max(100%, min(100cqw, calc(1200px * var(--text-scale, 1))));
+  width: var(--wide); max-width: none; margin-left: calc((100% - var(--wide)) / 2);
+}
+/* a table or a formula is only as wide as its content, from the text's width up to that, so two short columns do not stretch across a
+   wide panel; it is centred on the text by its own half-width */
+#out .markdown > :is(.table-block, .math-display) { position: relative; left: 50%; translate: -50%; width: max-content; min-width: 100%; max-width: var(--wide); margin-left: 0; }
+.markdown h1 { font-size: 1.75em; }
+.markdown h2 { font-size: 1.4375em; }
+.markdown h3 { font-size: 1.125em; }
+.markdown h4, .markdown h5, .markdown h6 { font-size: 1em; }
+
+@media print {
+  :root { color-scheme: light; }
+  body, body.expanded { display: block; height: auto; overflow: visible; background: #fff; color: #000; }
+  .app-header, .source-bar, .reader-tabs, .composer-area, .jump-latest, #sourceView, .workspace-menu, .error, .answer-tools, .answer-copy, .table-tools, .code-head, .diagram-actions, .code-more, .toc, dialog { display: none !important; }
+  .main-view, .expanded .main-view, .reader-wrap, .expanded .reader-wrap { display: block !important; height: auto; margin: 0; border: 0; overflow: visible; }
+  #out, .expanded #out { height: auto; padding: 0; overflow: visible; background: #fff; font-size: 11pt; }
+  #out > :is(#sumBody, #thread, #copySummary) { max-width: none; margin-left: 0; }
+  .markdown a[href^="http"]::after { content: " (" attr(href) ")"; color: #555; font-size: .85em; overflow-wrap: anywhere; }
+  .markdown pre, .markdown pre.collapsed, .table-wrap { max-height: none; overflow: visible; }
+  /* a page has no sideways scroll: drawings shrink to its width */
+  .diagram-view svg { min-width: 0 !important; }
+  .markdown pre, .markdown table, .markdown blockquote, .diagram, .code-block { break-inside: avoid; }
+  .markdown h1, .markdown h2, .markdown h3, .markdown h4 { break-after: avoid; }
+}

@@ -1,0 +1,34 @@
+{
+  "type": "search",
+  "query": {
+    "original": "how do tides work"
+  },
+  "web": {
+    "type": "search",
+    "results": [
+      {
+        "title": "<strong>Tides</strong> - Skerrywick Almanac",
+        "url": "https://almanac.skerrywick.example/sea/tides/",
+        "description": "The Moon&#x27;s pull lifts the sea into a <strong>tide</strong>, but high <strong>tides</strong> don&#x27;t arrive just when the Moon is overhead.",
+        "extra_snippets": [
+          "When the tide comes in or goes out, what moves is a small change in how the sea is spread around the planet."
+        ]
+      },
+      {
+        "title": "Tide - Lorewick",
+        "url": "https://wiki.lorewick.example/wiki/Tide",
+        "description": "<strong>Tides</strong> are the rise and fall of the sea caused by the pull of the Moon and the Sun together."
+      },
+      {
+        "title": "Tide tables on a file server",
+        "url": "ftp://files.example.org/tides.txt",
+        "description": "Not a web address."
+      },
+      {
+        "title": "Tide - Lorewick",
+        "url": "https://wiki.lorewick.example/wiki/Tide#Physics",
+        "description": "The same page again, at a fragment."
+      }
+    ]
+  }
+}

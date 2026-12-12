@@ -1,0 +1,751 @@
+﻿Date;Department;Supplier;Amount;Approved
+2026-03-01;Schools;Fennick Joinery;12.50;no
+2026-03-02;Roads;"Brook; Sons ""North""";91.69;yes
+2026-03-03;Parks;"Quayside
+Haulage";170.88;yes
+2026-03-04;Schools;Café Marram;250.07;yes
+2026-03-05;Roads;Fennick Joinery;329.26;yes
+2026-03-06;Parks;"Brook; Sons ""North""";408.45;yes
+2026-03-07;Schools;"Quayside
+Haulage";487.64;yes
+2026-03-08;Roads;Café Marram;566.83;yes
+2026-03-09;Parks;Fennick Joinery;646.02;yes
+2026-03-10;Schools;"Brook; Sons ""North""";725.21;no
+2026-03-11;Roads;"Quayside
+Haulage";804.40;yes
+2026-03-12;Parks;Café Marram;883.59;yes
+2026-03-13;Schools;Fennick Joinery;962.78;yes
+2026-03-14;Roads;"Brook; Sons ""North""";1,041.97;yes
+2026-03-15;Parks;"Quayside
+Haulage";1,121.16;yes
+2026-03-16;Schools;Café Marram;1,200.35;yes
+2026-03-17;Roads;Fennick Joinery;1,279.54;yes
+2026-03-18;Parks;"Brook; Sons ""North""";1,358.73;yes
+2026-03-19;Schools;"Quayside
+Haulage";1,437.92;no
+2026-03-20;Roads;Café Marram;1,517.11;yes
+2026-03-21;Parks;Fennick Joinery;1,596.30;yes
+2026-03-22;Schools;"Brook; Sons ""North""";1,675.49;yes
+2026-03-23;Roads;"Quayside
+Haulage";1,754.68;yes
+2026-03-24;Parks;Café Marram;1,833.87;yes
+2026-03-25;Schools;Fennick Joinery;1,913.06;yes
+2026-03-26;Roads;"Brook; Sons ""North""";1,992.25;yes
+2026-03-27;Parks;"Quayside
+Haulage";2,071.44;yes
+2026-03-28;Schools;Café Marram;2,150.63;no
+2026-03-29;Roads;Fennick Joinery;2,229.82;yes
+2026-03-30;Parks;"Brook; Sons ""North""";2,309.01;yes
+2026-03-31;Schools;"Quayside
+Haulage";2,388.20;yes
+2026-04-01;Roads;Café Marram;2,467.39;yes
+2026-04-02;Parks;Fennick Joinery;46.58;yes
+2026-04-03;Schools;"Brook; Sons ""North""";125.77;yes
+2026-04-04;Roads;"Quayside
+Haulage";204.96;yes
+2026-04-05;Parks;Café Marram;284.15;yes
+2026-04-06;Schools;Fennick Joinery;363.34;no
+2026-04-07;Roads;"Brook; Sons ""North""";442.53;yes
+2026-04-08;Parks;"Quayside
+Haulage";521.72;yes
+2026-04-09;Schools;Café Marram;600.91;yes
+2026-04-10;Roads;Fennick Joinery;680.10;yes
+2026-04-11;Parks;"Brook; Sons ""North""";759.29;yes
+2026-04-12;Schools;"Quayside
+Haulage";838.48;yes
+2026-04-13;Roads;Café Marram;917.67;yes
+2026-04-14;Parks;Fennick Joinery;996.86;yes
+2026-04-15;Schools;"Brook; Sons ""North""";1,076.05;no
+2026-04-16;Roads;"Quayside
+Haulage";1,155.24;yes
+2026-04-17;Parks;Café Marram;1,234.43;yes
+2026-04-18;Schools;Fennick Joinery;1,313.62;yes
+2026-04-19;Roads;"Brook; Sons ""North""";1,392.81;yes
+2026-04-20;Parks;"Quayside
+Haulage";1,472.00;yes
+2026-04-21;Schools;Café Marram;1,551.19;yes
+2026-04-22;Roads;Fennick Joinery;1,630.38;yes
+2026-04-23;Parks;"Brook; Sons ""North""";1,709.57;yes
+2026-04-24;Schools;"Quayside
+Haulage";1,788.76;no
+2026-04-25;Roads;Café Marram;1,867.95;yes
+2026-04-26;Parks;Fennick Joinery;1,947.14;yes
+2026-04-27;Schools;"Brook; Sons ""North""";2,026.33;yes
+2026-04-28;Roads;"Quayside
+Haulage";2,105.52;yes
+2026-04-29;Parks;Café Marram;2,184.71;yes
+2026-04-30;Schools;Fennick Joinery;2,263.90;yes
+2026-05-01;Roads;"Brook; Sons ""North""";2,343.09;yes
+2026-05-02;Parks;"Quayside
+Haulage";2,422.28;yes
+2026-05-03;Schools;Café Marram;2,501.47;no
+2026-05-04;Roads;Fennick Joinery;80.66;yes
+2026-05-05;Parks;"Brook; Sons ""North""";159.85;yes
+2026-05-06;Schools;"Quayside
+Haulage";239.04;yes
+2026-05-07;Roads;Café Marram;318.23;yes
+2026-05-08;Parks;Fennick Joinery;397.42;yes
+2026-05-09;Schools;"Brook; Sons ""North""";476.61;yes
+2026-05-10;Roads;"Quayside
+Haulage";555.80;yes
+2026-05-11;Parks;Café Marram;634.99;yes
+2026-05-12;Schools;Fennick Joinery;714.18;no
+2026-05-13;Roads;"Brook; Sons ""North""";793.37;yes
+2026-05-14;Parks;"Quayside
+Haulage";872.56;yes
+2026-05-15;Schools;Café Marram;951.75;yes
+2026-05-16;Roads;Fennick Joinery;1,030.94;yes
+2026-05-17;Parks;"Brook; Sons ""North""";1,110.13;yes
+2026-05-18;Schools;"Quayside
+Haulage";1,189.32;yes
+2026-05-19;Roads;Café Marram;1,268.51;yes
+2026-05-20;Parks;Fennick Joinery;1,347.70;yes
+2026-05-21;Schools;"Brook; Sons ""North""";1,426.89;no
+2026-05-22;Roads;"Quayside
+Haulage";1,506.08;yes
+2026-05-23;Parks;Café Marram;1,585.27;yes
+2026-05-24;Schools;Fennick Joinery;1,664.46;yes
+2026-05-25;Roads;"Brook; Sons ""North""";1,743.65;yes
+2026-05-26;Parks;"Quayside
+Haulage";1,822.84;yes
+2026-05-27;Schools;Café Marram;1,902.03;yes
+2026-05-28;Roads;Fennick Joinery;1,981.22;yes
+2026-05-29;Parks;"Brook; Sons ""North""";2,060.41;yes
+2026-05-30;Schools;"Quayside
+Haulage";2,139.60;no
+2026-05-31;Roads;Café Marram;2,218.79;yes
+2026-06-01;Parks;Fennick Joinery;2,297.98;yes
+2026-06-02;Schools;"Brook; Sons ""North""";2,377.17;yes
+2026-06-03;Roads;"Quayside
+Haulage";2,456.36;yes
+2026-06-04;Parks;Café Marram;35.55;yes
+2026-06-05;Schools;Fennick Joinery;114.74;yes
+2026-06-06;Roads;"Brook; Sons ""North""";193.93;yes
+2026-06-07;Parks;"Quayside
+Haulage";273.12;yes
+2026-06-08;Schools;Café Marram;352.31;no
+2026-06-09;Roads;Fennick Joinery;431.50;yes
+2026-06-10;Parks;"Brook; Sons ""North""";510.69;yes
+2026-06-11;Schools;"Quayside
+Haulage";589.88;yes
+2026-06-12;Roads;Café Marram;669.07;yes
+2026-06-13;Parks;Fennick Joinery;748.26;yes
+2026-06-14;Schools;"Brook; Sons ""North""";827.45;yes
+2026-06-15;Roads;"Quayside
+Haulage";906.64;yes
+2026-06-16;Parks;Café Marram;985.83;yes
+2026-06-17;Schools;Fennick Joinery;1,065.02;no
+2026-06-18;Roads;"Brook; Sons ""North""";1,144.21;yes
+2026-06-19;Parks;"Quayside
+Haulage";1,223.40;yes
+2026-06-20;Schools;Café Marram;1,302.59;yes
+2026-06-21;Roads;Fennick Joinery;1,381.78;yes
+2026-06-22;Parks;"Brook; Sons ""North""";1,460.97;yes
+2026-06-23;Schools;"Quayside
+Haulage";1,540.16;yes
+2026-06-24;Roads;Café Marram;1,619.35;yes
+2026-06-25;Parks;Fennick Joinery;1,698.54;yes
+2026-06-26;Schools;"Brook; Sons ""North""";1,777.73;no
+2026-06-27;Roads;"Quayside
+Haulage";1,856.92;yes
+2026-06-28;Parks;Café Marram;1,936.11;yes
+2026-06-29;Schools;Fennick Joinery;2,015.30;yes
+2026-06-30;Roads;"Brook; Sons ""North""";2,094.49;yes
+2026-07-01;Parks;"Quayside
+Haulage";2,173.68;yes
+2026-07-02;Schools;Café Marram;2,252.87;yes
+2026-07-03;Roads;Fennick Joinery;2,332.06;yes
+2026-07-04;Parks;"Brook; Sons ""North""";2,411.25;yes
+2026-07-05;Schools;"Quayside
+Haulage";2,490.44;no
+2026-07-06;Roads;Café Marram;69.63;yes
+2026-07-07;Parks;Fennick Joinery;148.82;yes
+2026-07-08;Schools;"Brook; Sons ""North""";228.01;yes
+2026-07-09;Roads;"Quayside
+Haulage";307.20;yes
+2026-07-10;Parks;Café Marram;386.39;yes
+2026-07-11;Schools;Fennick Joinery;465.58;yes
+2026-07-12;Roads;"Brook; Sons ""North""";544.77;yes
+2026-07-13;Parks;"Quayside
+Haulage";623.96;yes
+2026-07-14;Schools;Café Marram;703.15;no
+2026-07-15;Roads;Fennick Joinery;782.34;yes
+2026-07-16;Parks;"Brook; Sons ""North""";861.53;yes
+2026-07-17;Schools;"Quayside
+Haulage";940.72;yes
+2026-07-18;Roads;Café Marram;1,019.91;yes
+2026-07-19;Parks;Fennick Joinery;1,099.10;yes
+2026-07-20;Schools;"Brook; Sons ""North""";1,178.29;yes
+2026-07-21;Roads;"Quayside
+Haulage";1,257.48;yes
+2026-07-22;Parks;Café Marram;1,336.67;yes
+2026-07-23;Schools;Fennick Joinery;1,415.86;no
+2026-07-24;Roads;"Brook; Sons ""North""";1,495.05;yes
+2026-07-25;Parks;"Quayside
+Haulage";1,574.24;yes
+2026-07-26;Schools;Café Marram;1,653.43;yes
+2026-07-27;Roads;Fennick Joinery;1,732.62;yes
+2026-07-28;Parks;"Brook; Sons ""North""";1,811.81;yes
+2026-07-29;Schools;"Quayside
+Haulage";1,891.00;yes
+2026-07-30;Roads;Café Marram;1,970.19;yes
+2026-07-31;Parks;Fennick Joinery;2,049.38;yes
+2026-08-01;Schools;"Brook; Sons ""North""";2,128.57;no
+2026-08-02;Roads;"Quayside
+Haulage";2,207.76;yes
+2026-08-03;Parks;Café Marram;2,286.95;yes
+2026-08-04;Schools;Fennick Joinery;2,366.14;yes
+2026-08-05;Roads;"Brook; Sons ""North""";2,445.33;yes
+2026-08-06;Parks;"Quayside
+Haulage";24.52;yes
+2026-08-07;Schools;Café Marram;103.71;yes
+2026-08-08;Roads;Fennick Joinery;182.90;yes
+2026-08-09;Parks;"Brook; Sons ""North""";262.09;yes
+2026-08-10;Schools;"Quayside
+Haulage";341.28;no
+2026-08-11;Roads;Café Marram;420.47;yes
+2026-08-12;Parks;Fennick Joinery;499.66;yes
+2026-08-13;Schools;"Brook; Sons ""North""";578.85;yes
+2026-08-14;Roads;"Quayside
+Haulage";658.04;yes
+2026-08-15;Parks;Café Marram;737.23;yes
+2026-08-16;Schools;Fennick Joinery;816.42;yes
+2026-08-17;Roads;"Brook; Sons ""North""";895.61;yes
+2026-08-18;Parks;"Quayside
+Haulage";974.80;yes
+2026-08-19;Schools;Café Marram;1,053.99;no
+2026-08-20;Roads;Fennick Joinery;1,133.18;yes
+2026-08-21;Parks;"Brook; Sons ""North""";1,212.37;yes
+2026-08-22;Schools;"Quayside
+Haulage";1,291.56;yes
+2026-08-23;Roads;Café Marram;1,370.75;yes
+2026-08-24;Parks;Fennick Joinery;1,449.94;yes
+2026-08-25;Schools;"Brook; Sons ""North""";1,529.13;yes
+2026-08-26;Roads;"Quayside
+Haulage";1,608.32;yes
+2026-08-27;Parks;Café Marram;1,687.51;yes
+2026-08-28;Schools;Fennick Joinery;1,766.70;no
+2026-08-29;Roads;"Brook; Sons ""North""";1,845.89;yes
+2026-08-30;Parks;"Quayside
+Haulage";1,925.08;yes
+2026-08-31;Schools;Café Marram;2,004.27;yes
+2026-09-01;Roads;Fennick Joinery;2,083.46;yes
+2026-09-02;Parks;"Brook; Sons ""North""";2,162.65;yes
+2026-09-03;Schools;"Quayside
+Haulage";2,241.84;yes
+2026-09-04;Roads;Café Marram;2,321.03;yes
+2026-09-05;Parks;Fennick Joinery;2,400.22;yes
+2026-09-06;Schools;"Brook; Sons ""North""";2,479.41;no
+2026-09-07;Roads;"Quayside
+Haulage";58.60;yes
+2026-09-08;Parks;Café Marram;137.79;yes
+2026-09-09;Schools;Fennick Joinery;216.98;yes
+2026-09-10;Roads;"Brook; Sons ""North""";296.17;yes
+2026-09-11;Parks;"Quayside
+Haulage";375.36;yes
+2026-09-12;Schools;Café Marram;454.55;yes
+2026-09-13;Roads;Fennick Joinery;533.74;yes
+2026-09-14;Parks;"Brook; Sons ""North""";612.93;yes
+2026-09-15;Schools;"Quayside
+Haulage";692.12;no
+2026-09-16;Roads;Café Marram;771.31;yes
+2026-03-01;Parks;Fennick Joinery;850.50;yes
+2026-03-02;Schools;"Brook; Sons ""North""";929.69;yes
+2026-03-03;Roads;"Quayside
+Haulage";1,008.88;yes
+2026-03-04;Parks;Café Marram;1,088.07;yes
+2026-03-05;Schools;Fennick Joinery;1,167.26;yes
+2026-03-06;Roads;"Brook; Sons ""North""";1,246.45;yes
+2026-03-07;Parks;"Quayside
+Haulage";1,325.64;yes
+2026-03-08;Schools;Café Marram;1,404.83;no
+2026-03-09;Roads;Fennick Joinery;1,484.02;yes
+2026-03-10;Parks;"Brook; Sons ""North""";1,563.21;yes
+2026-03-11;Schools;"Quayside
+Haulage";1,642.40;yes
+2026-03-12;Roads;Café Marram;1,721.59;yes
+2026-03-13;Parks;Fennick Joinery;1,800.78;yes
+2026-03-14;Schools;"Brook; Sons ""North""";1,879.97;yes
+2026-03-15;Roads;"Quayside
+Haulage";1,959.16;yes
+2026-03-16;Parks;Café Marram;2,038.35;yes
+2026-03-17;Schools;Fennick Joinery;2,117.54;no
+2026-03-18;Roads;"Brook; Sons ""North""";2,196.73;yes
+2026-03-19;Parks;"Quayside
+Haulage";2,275.92;yes
+2026-03-20;Schools;Café Marram;2,355.11;yes
+2026-03-21;Roads;Fennick Joinery;2,434.30;yes
+2026-03-22;Parks;"Brook; Sons ""North""";13.49;yes
+2026-03-23;Schools;"Quayside
+Haulage";92.68;yes
+2026-03-24;Roads;Café Marram;171.87;yes
+2026-03-25;Parks;Fennick Joinery;251.06;yes
+2026-03-26;Schools;"Brook; Sons ""North""";330.25;no
+2026-03-27;Roads;"Quayside
+Haulage";409.44;yes
+2026-03-28;Parks;Café Marram;488.63;yes
+2026-03-29;Schools;Fennick Joinery;567.82;yes
+2026-03-30;Roads;"Brook; Sons ""North""";647.01;yes
+2026-03-31;Parks;"Quayside
+Haulage";726.20;yes
+2026-04-01;Schools;Café Marram;805.39;yes
+2026-04-02;Roads;Fennick Joinery;884.58;yes
+2026-04-03;Parks;"Brook; Sons ""North""";963.77;yes
+2026-04-04;Schools;"Quayside
+Haulage";1,042.96;no
+2026-04-05;Roads;Café Marram;1,122.15;yes
+2026-04-06;Parks;Fennick Joinery;1,201.34;yes
+2026-04-07;Schools;"Brook; Sons ""North""";1,280.53;yes
+2026-04-08;Roads;"Quayside
+Haulage";1,359.72;yes
+2026-04-09;Parks;Café Marram;1,438.91;yes
+2026-04-10;Schools;Fennick Joinery;1,518.10;yes
+2026-04-11;Roads;"Brook; Sons ""North""";1,597.29;yes
+2026-04-12;Parks;"Quayside
+Haulage";1,676.48;yes
+2026-04-13;Schools;Café Marram;1,755.67;no
+2026-04-14;Roads;Fennick Joinery;1,834.86;yes
+2026-04-15;Parks;"Brook; Sons ""North""";1,914.05;yes
+2026-04-16;Schools;"Quayside
+Haulage";1,993.24;yes
+2026-04-17;Roads;Café Marram;2,072.43;yes
+2026-04-18;Parks;Fennick Joinery;2,151.62;yes
+2026-04-19;Schools;"Brook; Sons ""North""";2,230.81;yes
+2026-04-20;Roads;"Quayside
+Haulage";2,310.00;yes
+2026-04-21;Parks;Café Marram;2,389.19;yes
+2026-04-22;Schools;Fennick Joinery;2,468.38;no
+2026-04-23;Roads;"Brook; Sons ""North""";47.57;yes
+2026-04-24;Parks;"Quayside
+Haulage";126.76;yes
+2026-04-25;Schools;Café Marram;205.95;yes
+2026-04-26;Roads;Fennick Joinery;285.14;yes
+2026-04-27;Parks;"Brook; Sons ""North""";364.33;yes
+2026-04-28;Schools;"Quayside
+Haulage";443.52;yes
+2026-04-29;Roads;Café Marram;522.71;yes
+2026-04-30;Parks;Fennick Joinery;601.90;yes
+2026-05-01;Schools;"Brook; Sons ""North""";681.09;no
+2026-05-02;Roads;"Quayside
+Haulage";760.28;yes
+2026-05-03;Parks;Café Marram;839.47;yes
+2026-05-04;Schools;Fennick Joinery;918.66;yes
+2026-05-05;Roads;"Brook; Sons ""North""";997.85;yes
+2026-05-06;Parks;"Quayside
+Haulage";1,077.04;yes
+2026-05-07;Schools;Café Marram;1,156.23;yes
+2026-05-08;Roads;Fennick Joinery;1,235.42;yes
+2026-05-09;Parks;"Brook; Sons ""North""";1,314.61;yes
+2026-05-10;Schools;"Quayside
+Haulage";1,393.80;no
+2026-05-11;Roads;Café Marram;1,472.99;yes
+2026-05-12;Parks;Fennick Joinery;1,552.18;yes
+2026-05-13;Schools;"Brook; Sons ""North""";1,631.37;yes
+2026-05-14;Roads;"Quayside
+Haulage";1,710.56;yes
+2026-05-15;Parks;Café Marram;1,789.75;yes
+2026-05-16;Schools;Fennick Joinery;1,868.94;yes
+2026-05-17;Roads;"Brook; Sons ""North""";1,948.13;yes
+2026-05-18;Parks;"Quayside
+Haulage";2,027.32;yes
+2026-05-19;Schools;Café Marram;2,106.51;no
+2026-05-20;Roads;Fennick Joinery;2,185.70;yes
+2026-05-21;Parks;"Brook; Sons ""North""";2,264.89;yes
+2026-05-22;Schools;"Quayside
+Haulage";2,344.08;yes
+2026-05-23;Roads;Café Marram;2,423.27;yes
+2026-05-24;Parks;Fennick Joinery;2,502.46;yes
+2026-05-25;Schools;"Brook; Sons ""North""";81.65;yes
+2026-05-26;Roads;"Quayside
+Haulage";160.84;yes
+2026-05-27;Parks;Café Marram;240.03;yes
+2026-05-28;Schools;Fennick Joinery;319.22;no
+2026-05-29;Roads;"Brook; Sons ""North""";398.41;yes
+2026-05-30;Parks;"Quayside
+Haulage";477.60;yes
+2026-05-31;Schools;Café Marram;556.79;yes
+2026-06-01;Roads;Fennick Joinery;635.98;yes
+2026-06-02;Parks;"Brook; Sons ""North""";715.17;yes
+2026-06-03;Schools;"Quayside
+Haulage";794.36;yes
+2026-06-04;Roads;Café Marram;873.55;yes
+2026-06-05;Parks;Fennick Joinery;952.74;yes
+2026-06-06;Schools;"Brook; Sons ""North""";1,031.93;no
+2026-06-07;Roads;"Quayside
+Haulage";1,111.12;yes
+2026-06-08;Parks;Café Marram;1,190.31;yes
+2026-06-09;Schools;Fennick Joinery;1,269.50;yes
+2026-06-10;Roads;"Brook; Sons ""North""";1,348.69;yes
+2026-06-11;Parks;"Quayside
+Haulage";1,427.88;yes
+2026-06-12;Schools;Café Marram;1,507.07;yes
+2026-06-13;Roads;Fennick Joinery;1,586.26;yes
+2026-06-14;Parks;"Brook; Sons ""North""";1,665.45;yes
+2026-06-15;Schools;"Quayside
+Haulage";1,744.64;no
+2026-06-16;Roads;Café Marram;1,823.83;yes
+2026-06-17;Parks;Fennick Joinery;1,903.02;yes
+2026-06-18;Schools;"Brook; Sons ""North""";1,982.21;yes
+2026-06-19;Roads;"Quayside
+Haulage";2,061.40;yes
+2026-06-20;Parks;Café Marram;2,140.59;yes
+2026-06-21;Schools;Fennick Joinery;2,219.78;yes
+2026-06-22;Roads;"Brook; Sons ""North""";2,298.97;yes
+2026-06-23;Parks;"Quayside
+Haulage";2,378.16;yes
+2026-06-24;Schools;Café Marram;2,457.35;no
+2026-06-25;Roads;Fennick Joinery;36.54;yes
+2026-06-26;Parks;"Brook; Sons ""North""";115.73;yes
+2026-06-27;Schools;"Quayside
+Haulage";194.92;yes
+2026-06-28;Roads;Café Marram;274.11;yes
+2026-06-29;Parks;Fennick Joinery;353.30;yes
+2026-06-30;Schools;"Brook; Sons ""North""";432.49;yes
+2026-07-01;Roads;"Quayside
+Haulage";511.68;yes
+2026-07-02;Parks;Café Marram;590.87;yes
+2026-07-03;Schools;Fennick Joinery;670.06;no
+2026-07-04;Roads;"Brook; Sons ""North""";749.25;yes
+2026-07-05;Parks;"Quayside
+Haulage";828.44;yes
+2026-07-06;Schools;Café Marram;907.63;yes
+2026-07-07;Roads;Fennick Joinery;986.82;yes
+2026-07-08;Parks;"Brook; Sons ""North""";1,066.01;yes
+2026-07-09;Schools;"Quayside
+Haulage";1,145.20;yes
+2026-07-10;Roads;Café Marram;1,224.39;yes
+2026-07-11;Parks;Fennick Joinery;1,303.58;yes
+2026-07-12;Schools;"Brook; Sons ""North""";1,382.77;no
+2026-07-13;Roads;"Quayside
+Haulage";1,461.96;yes
+2026-07-14;Parks;Café Marram;1,541.15;yes
+2026-07-15;Schools;Fennick Joinery;1,620.34;yes
+2026-07-16;Roads;"Brook; Sons ""North""";1,699.53;yes
+2026-07-17;Parks;"Quayside
+Haulage";1,778.72;yes
+2026-07-18;Schools;Café Marram;1,857.91;yes
+2026-07-19;Roads;Fennick Joinery;1,937.10;yes
+2026-07-20;Parks;"Brook; Sons ""North""";2,016.29;yes
+2026-07-21;Schools;"Quayside
+Haulage";2,095.48;no
+2026-07-22;Roads;Café Marram;2,174.67;yes
+2026-07-23;Parks;Fennick Joinery;2,253.86;yes
+2026-07-24;Schools;"Brook; Sons ""North""";2,333.05;yes
+2026-07-25;Roads;"Quayside
+Haulage";2,412.24;yes
+2026-07-26;Parks;Café Marram;2,491.43;yes
+2026-07-27;Schools;Fennick Joinery;70.62;yes
+2026-07-28;Roads;"Brook; Sons ""North""";149.81;yes
+2026-07-29;Parks;"Quayside
+Haulage";229.00;yes
+2026-07-30;Schools;Café Marram;308.19;no
+2026-07-31;Roads;Fennick Joinery;387.38;yes
+2026-08-01;Parks;"Brook; Sons ""North""";466.57;yes
+2026-08-02;Schools;"Quayside
+Haulage";545.76;yes
+2026-08-03;Roads;Café Marram;624.95;yes
+2026-08-04;Parks;Fennick Joinery;704.14;yes
+2026-08-05;Schools;"Brook; Sons ""North""";783.33;yes
+2026-08-06;Roads;"Quayside
+Haulage";862.52;yes
+2026-08-07;Parks;Café Marram;941.71;yes
+2026-08-08;Schools;Fennick Joinery;1,020.90;no
+2026-08-09;Roads;"Brook; Sons ""North""";1,100.09;yes
+2026-08-10;Parks;"Quayside
+Haulage";1,179.28;yes
+2026-08-11;Schools;Café Marram;1,258.47;yes
+2026-08-12;Roads;Fennick Joinery;1,337.66;yes
+2026-08-13;Parks;"Brook; Sons ""North""";1,416.85;yes
+2026-08-14;Schools;"Quayside
+Haulage";1,496.04;yes
+2026-08-15;Roads;Café Marram;1,575.23;yes
+2026-08-16;Parks;Fennick Joinery;1,654.42;yes
+2026-08-17;Schools;"Brook; Sons ""North""";1,733.61;no
+2026-08-18;Roads;"Quayside
+Haulage";1,812.80;yes
+2026-08-19;Parks;Café Marram;1,891.99;yes
+2026-08-20;Schools;Fennick Joinery;1,971.18;yes
+2026-08-21;Roads;"Brook; Sons ""North""";2,050.37;yes
+2026-08-22;Parks;"Quayside
+Haulage";2,129.56;yes
+2026-08-23;Schools;Café Marram;2,208.75;yes
+2026-08-24;Roads;Fennick Joinery;2,287.94;yes
+2026-08-25;Parks;"Brook; Sons ""North""";2,367.13;yes
+2026-08-26;Schools;"Quayside
+Haulage";2,446.32;no
+2026-08-27;Roads;Café Marram;25.51;yes
+2026-08-28;Parks;Fennick Joinery;104.70;yes
+2026-08-29;Schools;"Brook; Sons ""North""";183.89;yes
+2026-08-30;Roads;"Quayside
+Haulage";263.08;yes
+2026-08-31;Parks;Café Marram;342.27;yes
+2026-09-01;Schools;Fennick Joinery;421.46;yes
+2026-09-02;Roads;"Brook; Sons ""North""";500.65;yes
+2026-09-03;Parks;"Quayside
+Haulage";579.84;yes
+2026-09-04;Schools;Café Marram;659.03;no
+2026-09-05;Roads;Fennick Joinery;738.22;yes
+2026-09-06;Parks;"Brook; Sons ""North""";817.41;yes
+2026-09-07;Schools;"Quayside
+Haulage";896.60;yes
+2026-09-08;Roads;Café Marram;975.79;yes
+2026-09-09;Parks;Fennick Joinery;1,054.98;yes
+2026-09-10;Schools;"Brook; Sons ""North""";1,134.17;yes
+2026-09-11;Roads;"Quayside
+Haulage";1,213.36;yes
+2026-09-12;Parks;Café Marram;1,292.55;yes
+2026-09-13;Schools;Fennick Joinery;1,371.74;no
+2026-09-14;Roads;"Brook; Sons ""North""";1,450.93;yes
+2026-09-15;Parks;"Quayside
+Haulage";1,530.12;yes
+2026-09-16;Schools;Café Marram;1,609.31;yes
+2026-03-01;Roads;Fennick Joinery;1,688.50;yes
+2026-03-02;Parks;"Brook; Sons ""North""";1,767.69;yes
+2026-03-03;Schools;"Quayside
+Haulage";1,846.88;yes
+2026-03-04;Roads;Café Marram;1,926.07;yes
+2026-03-05;Parks;Fennick Joinery;2,005.26;yes
+2026-03-06;Schools;"Brook; Sons ""North""";2,084.45;no
+2026-03-07;Roads;"Quayside
+Haulage";2,163.64;yes
+2026-03-08;Parks;Café Marram;2,242.83;yes
+2026-03-09;Schools;Fennick Joinery;2,322.02;yes
+2026-03-10;Roads;"Brook; Sons ""North""";2,401.21;yes
+2026-03-11;Parks;"Quayside
+Haulage";2,480.40;yes
+2026-03-12;Schools;Café Marram;59.59;yes
+2026-03-13;Roads;Fennick Joinery;138.78;yes
+2026-03-14;Parks;"Brook; Sons ""North""";217.97;yes
+2026-03-15;Schools;"Quayside
+Haulage";297.16;no
+2026-03-16;Roads;Café Marram;376.35;yes
+2026-03-17;Parks;Fennick Joinery;455.54;yes
+2026-03-18;Schools;"Brook; Sons ""North""";534.73;yes
+2026-03-19;Roads;"Quayside
+Haulage";613.92;yes
+2026-03-20;Parks;Café Marram;693.11;yes
+2026-03-21;Schools;Fennick Joinery;772.30;yes
+2026-03-22;Roads;"Brook; Sons ""North""";851.49;yes
+2026-03-23;Parks;"Quayside
+Haulage";930.68;yes
+2026-03-24;Schools;Café Marram;1,009.87;no
+2026-03-25;Roads;Fennick Joinery;1,089.06;yes
+2026-03-26;Parks;"Brook; Sons ""North""";1,168.25;yes
+2026-03-27;Schools;"Quayside
+Haulage";1,247.44;yes
+2026-03-28;Roads;Café Marram;1,326.63;yes
+2026-03-29;Parks;Fennick Joinery;1,405.82;yes
+2026-03-30;Schools;"Brook; Sons ""North""";1,485.01;yes
+2026-03-31;Roads;"Quayside
+Haulage";1,564.20;yes
+2026-04-01;Parks;Café Marram;1,643.39;yes
+2026-04-02;Schools;Fennick Joinery;1,722.58;no
+2026-04-03;Roads;"Brook; Sons ""North""";1,801.77;yes
+2026-04-04;Parks;"Quayside
+Haulage";1,880.96;yes
+2026-04-05;Schools;Café Marram;1,960.15;yes
+2026-04-06;Roads;Fennick Joinery;2,039.34;yes
+2026-04-07;Parks;"Brook; Sons ""North""";2,118.53;yes
+2026-04-08;Schools;"Quayside
+Haulage";2,197.72;yes
+2026-04-09;Roads;Café Marram;2,276.91;yes
+2026-04-10;Parks;Fennick Joinery;2,356.10;yes
+2026-04-11;Schools;"Brook; Sons ""North""";2,435.29;no
+2026-04-12;Roads;"Quayside
+Haulage";14.48;yes
+2026-04-13;Parks;Café Marram;93.67;yes
+2026-04-14;Schools;Fennick Joinery;172.86;yes
+2026-04-15;Roads;"Brook; Sons ""North""";252.05;yes
+2026-04-16;Parks;"Quayside
+Haulage";331.24;yes
+2026-04-17;Schools;Café Marram;410.43;yes
+2026-04-18;Roads;Fennick Joinery;489.62;yes
+2026-04-19;Parks;"Brook; Sons ""North""";568.81;yes
+2026-04-20;Schools;"Quayside
+Haulage";648.00;no
+2026-04-21;Roads;Café Marram;727.19;yes
+2026-04-22;Parks;Fennick Joinery;806.38;yes
+2026-04-23;Schools;"Brook; Sons ""North""";885.57;yes
+2026-04-24;Roads;"Quayside
+Haulage";964.76;yes
+2026-04-25;Parks;Café Marram;1,043.95;yes
+2026-04-26;Schools;Fennick Joinery;1,123.14;yes
+2026-04-27;Roads;"Brook; Sons ""North""";1,202.33;yes
+2026-04-28;Parks;"Quayside
+Haulage";1,281.52;yes
+2026-04-29;Schools;Café Marram;1,360.71;no
+2026-04-30;Roads;Fennick Joinery;1,439.90;yes
+2026-05-01;Parks;"Brook; Sons ""North""";1,519.09;yes
+2026-05-02;Schools;"Quayside
+Haulage";1,598.28;yes
+2026-05-03;Roads;Café Marram;1,677.47;yes
+2026-05-04;Parks;Fennick Joinery;1,756.66;yes
+2026-05-05;Schools;"Brook; Sons ""North""";1,835.85;yes
+2026-05-06;Roads;"Quayside
+Haulage";1,915.04;yes
+2026-05-07;Parks;Café Marram;1,994.23;yes
+2026-05-08;Schools;Fennick Joinery;2,073.42;no
+2026-05-09;Roads;"Brook; Sons ""North""";2,152.61;yes
+2026-05-10;Parks;"Quayside
+Haulage";2,231.80;yes
+2026-05-11;Schools;Café Marram;2,310.99;yes
+2026-05-12;Roads;Fennick Joinery;2,390.18;yes
+2026-05-13;Parks;"Brook; Sons ""North""";2,469.37;yes
+2026-05-14;Schools;"Quayside
+Haulage";48.56;yes
+2026-05-15;Roads;Café Marram;127.75;yes
+2026-05-16;Parks;Fennick Joinery;206.94;yes
+2026-05-17;Schools;"Brook; Sons ""North""";286.13;no
+2026-05-18;Roads;"Quayside
+Haulage";365.32;yes
+2026-05-19;Parks;Café Marram;444.51;yes
+2026-05-20;Schools;Fennick Joinery;523.70;yes
+2026-05-21;Roads;"Brook; Sons ""North""";602.89;yes
+2026-05-22;Parks;"Quayside
+Haulage";682.08;yes
+2026-05-23;Schools;Café Marram;761.27;yes
+2026-05-24;Roads;Fennick Joinery;840.46;yes
+2026-05-25;Parks;"Brook; Sons ""North""";919.65;yes
+2026-05-26;Schools;"Quayside
+Haulage";998.84;no
+2026-05-27;Roads;Café Marram;1,078.03;yes
+2026-05-28;Parks;Fennick Joinery;1,157.22;yes
+2026-05-29;Schools;"Brook; Sons ""North""";1,236.41;yes
+2026-05-30;Roads;"Quayside
+Haulage";1,315.60;yes
+2026-05-31;Parks;Café Marram;1,394.79;yes
+2026-06-01;Schools;Fennick Joinery;1,473.98;yes
+2026-06-02;Roads;"Brook; Sons ""North""";1,553.17;yes
+2026-06-03;Parks;"Quayside
+Haulage";1,632.36;yes
+2026-06-04;Schools;Café Marram;1,711.55;no
+2026-06-05;Roads;Fennick Joinery;1,790.74;yes
+2026-06-06;Parks;"Brook; Sons ""North""";1,869.93;yes
+2026-06-07;Schools;"Quayside
+Haulage";1,949.12;yes
+2026-06-08;Roads;Café Marram;2,028.31;yes
+2026-06-09;Parks;Fennick Joinery;2,107.50;yes
+2026-06-10;Schools;"Brook; Sons ""North""";2,186.69;yes
+2026-06-11;Roads;"Quayside
+Haulage";2,265.88;yes
+2026-06-12;Parks;Café Marram;2,345.07;yes
+2026-06-13;Schools;Fennick Joinery;2,424.26;no
+2026-06-14;Roads;"Brook; Sons ""North""";2,503.45;yes
+2026-06-15;Parks;"Quayside
+Haulage";82.64;yes
+2026-06-16;Schools;Café Marram;161.83;yes
+2026-06-17;Roads;Fennick Joinery;241.02;yes
+2026-06-18;Parks;"Brook; Sons ""North""";320.21;yes
+2026-06-19;Schools;"Quayside
+Haulage";399.40;yes
+2026-06-20;Roads;Café Marram;478.59;yes
+2026-06-21;Parks;Fennick Joinery;557.78;yes
+2026-06-22;Schools;"Brook; Sons ""North""";636.97;no
+2026-06-23;Roads;"Quayside
+Haulage";716.16;yes
+2026-06-24;Parks;Café Marram;795.35;yes
+2026-06-25;Schools;Fennick Joinery;874.54;yes
+2026-06-26;Roads;"Brook; Sons ""North""";953.73;yes
+2026-06-27;Parks;"Quayside
+Haulage";1,032.92;yes
+2026-06-28;Schools;Café Marram;1,112.11;yes
+2026-06-29;Roads;Fennick Joinery;1,191.30;yes
+2026-06-30;Parks;"Brook; Sons ""North""";1,270.49;yes
+2026-07-01;Schools;"Quayside
+Haulage";1,349.68;no
+2026-07-02;Roads;Café Marram;1,428.87;yes
+2026-07-03;Parks;Fennick Joinery;1,508.06;yes
+2026-07-04;Schools;"Brook; Sons ""North""";1,587.25;yes
+2026-07-05;Roads;"Quayside
+Haulage";1,666.44;yes
+2026-07-06;Parks;Café Marram;1,745.63;yes
+2026-07-07;Schools;Fennick Joinery;1,824.82;yes
+2026-07-08;Roads;"Brook; Sons ""North""";1,904.01;yes
+2026-07-09;Parks;"Quayside
+Haulage";1,983.20;yes
+2026-07-10;Schools;Café Marram;2,062.39;no
+2026-07-11;Roads;Fennick Joinery;2,141.58;yes
+2026-07-12;Parks;"Brook; Sons ""North""";2,220.77;yes
+2026-07-13;Schools;"Quayside
+Haulage";2,299.96;yes
+2026-07-14;Roads;Café Marram;2,379.15;yes
+2026-07-15;Parks;Fennick Joinery;2,458.34;yes
+2026-07-16;Schools;"Brook; Sons ""North""";37.53;yes
+2026-07-17;Roads;"Quayside
+Haulage";116.72;yes
+2026-07-18;Parks;Café Marram;195.91;yes
+2026-07-19;Schools;Fennick Joinery;275.10;no
+2026-07-20;Roads;"Brook; Sons ""North""";354.29;yes
+2026-07-21;Parks;"Quayside
+Haulage";433.48;yes
+2026-07-22;Schools;Café Marram;512.67;yes
+2026-07-23;Roads;Fennick Joinery;591.86;yes
+2026-07-24;Parks;"Brook; Sons ""North""";671.05;yes
+2026-07-25;Schools;"Quayside
+Haulage";750.24;yes
+2026-07-26;Roads;Café Marram;829.43;yes
+2026-07-27;Parks;Fennick Joinery;908.62;yes
+2026-07-28;Schools;"Brook; Sons ""North""";987.81;no
+2026-07-29;Roads;"Quayside
+Haulage";1,067.00;yes
+2026-07-30;Parks;Café Marram;1,146.19;yes
+2026-07-31;Schools;Fennick Joinery;1,225.38;yes
+2026-08-01;Roads;"Brook; Sons ""North""";1,304.57;yes
+2026-08-02;Parks;"Quayside
+Haulage";1,383.76;yes
+2026-08-03;Schools;Café Marram;1,462.95;yes
+2026-08-04;Roads;Fennick Joinery;1,542.14;yes
+2026-08-05;Parks;"Brook; Sons ""North""";1,621.33;yes
+2026-08-06;Schools;"Quayside
+Haulage";1,700.52;no
+2026-08-07;Roads;Café Marram;1,779.71;yes
+2026-08-08;Parks;Fennick Joinery;1,858.90;yes
+2026-08-09;Schools;"Brook; Sons ""North""";1,938.09;yes
+2026-08-10;Roads;"Quayside
+Haulage";2,017.28;yes
+2026-08-11;Parks;Café Marram;2,096.47;yes
+2026-08-12;Schools;Fennick Joinery;2,175.66;yes
+2026-08-13;Roads;"Brook; Sons ""North""";2,254.85;yes
+2026-08-14;Parks;"Quayside
+Haulage";2,334.04;yes
+2026-08-15;Schools;Café Marram;2,413.23;no
+2026-08-16;Roads;Fennick Joinery;2,492.42;yes
+2026-08-17;Parks;"Brook; Sons ""North""";71.61;yes
+2026-08-18;Schools;"Quayside
+Haulage";150.80;yes
+2026-08-19;Roads;Café Marram;229.99;yes
+2026-08-20;Parks;Fennick Joinery;309.18;yes
+2026-08-21;Schools;"Brook; Sons ""North""";388.37;yes
+2026-08-22;Roads;"Quayside
+Haulage";467.56;yes
+2026-08-23;Parks;Café Marram;546.75;yes
+2026-08-24;Schools;Fennick Joinery;625.94;no
+2026-08-25;Roads;"Brook; Sons ""North""";705.13;yes
+2026-08-26;Parks;"Quayside
+Haulage";784.32;yes
+2026-08-27;Schools;Café Marram;863.51;yes
+2026-08-28;Roads;Fennick Joinery;942.70;yes
+2026-08-29;Parks;"Brook; Sons ""North""";1,021.89;yes
+2026-08-30;Schools;"Quayside
+Haulage";1,101.08;yes
+2026-08-31;Roads;Café Marram;1,180.27;yes
+2026-09-01;Parks;Fennick Joinery;1,259.46;yes
+2026-09-02;Schools;"Brook; Sons ""North""";1,338.65;no
+2026-09-03;Roads;"Quayside
+Haulage";1,417.84;yes
+2026-09-04;Parks;Café Marram;1,497.03;yes
+2026-09-05;Schools;Fennick Joinery;1,576.22;yes
+2026-09-06;Roads;"Brook; Sons ""North""";1,655.41;yes
+2026-09-07;Parks;"Quayside
+Haulage";1,734.60;yes
+2026-09-08;Schools;Café Marram;1,813.79;yes
+2026-09-09;Roads;Fennick Joinery;1,892.98;yes
+2026-09-10;Parks;"Brook; Sons ""North""";1,972.17;yes
+2026-09-11;Schools;"Quayside
+Haulage";2,051.36;no
+2026-09-12;Roads;Café Marram;2,130.55;yes
+2026-09-13;Parks;Fennick Joinery;2,209.74;yes
+2026-09-14;Schools;"Brook; Sons ""North""";2,288.93;yes
+2026-09-15;Roads;"Quayside
+Haulage";2,368.12;yes
+2026-09-16;Parks;Café Marram;2,447.31;yes

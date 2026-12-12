@@ -1,0 +1,31 @@
+// The 0.9.3 page extractor, verbatim from extract.js of 0.9.3 apart from its name: the oracle for falling back unchanged. Loaded as a script by tests/browser/extract.test.cjs.
+function legacyInjPage(selectionOnly, maxChars) {
+  try {
+  if (document.contentType === "application/pdf") return { pdfUrl: location.href };
+  const sel = String(getSelection() || "").trim();
+  if (selectionOnly || sel.length >= 200) {
+    if (sel.length >= (selectionOnly ? 1 : 200))
+      return { kind: "selection", url: location.href, title: document.title, text: sel.slice(0, maxChars), totalChars: sel.length };
+    if (selectionOnly) return { error: "nothing is selected on the page" };
+  }
+  const meta = (n) => document.querySelector(`meta[property="${n}"], meta[name="${n}"]`)?.content || "";
+  let best = null, bestLen = 0;
+  for (const el of document.querySelectorAll('article, main, [role="main"], [itemprop="articleBody"]')) {
+    const L = (el.innerText || "").length;
+    if (L > bestLen) { bestLen = L; best = el; }
+  }
+  const raw = bestLen > 800 ? best.innerText : document.body.innerText || "";
+  const text = raw.replace(/[ \t]+\n/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
+  if (text.length < 200) return { error: "could not find readable text on this page" };
+  return {
+    kind: "article",
+    url: location.href,
+    title: meta("og:title") || document.title,
+    site: meta("og:site_name"),
+    byline: meta("author") || meta("article:author"),
+    published: (meta("article:published_time") || "").slice(0, 10),
+    text: text.slice(0, maxChars),
+    totalChars: text.length,
+  };
+  } catch (e) { return { error: "page read failed: " + e }; }
+}

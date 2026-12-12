@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <language>en</language>
+    <title>Marrowgate - News</title>
+    <description>Marrowgate News</description>
+    <pubDate>Thu, 26 Nov 2026 07:35:54 +0000</pubDate>
+    <generator>Reedbed_Feed_Writer 3 (https://reedbed.example)</generator>
+    <link>https://www.marrowgate.example/news/</link>
+    <atom:link rel="self" type="application/rss+xml" href="https://www.marrowgate.example/news/feed/"/>
+    <item>
+      <title>First Public Draft: Ribbon Layout Module Level 2</title>
+      <description><![CDATA[Ribbon layouts are a way of arranging an element’s children along a curved track before they are painted in the page.]]></description>
+      <pubDate>Tue, 24 Nov 2026 07:00:00 +0000</pubDate>
+      <link>https://www.marrowgate.example/news/2026/first-public-draft-ribbon-layout-module-level-2/</link>
+      <guid>https://www.marrowgate.example/news/2026/first-public-draft-ribbon-layout-module-level-2/</guid>
+      <category><![CDATA[news]]></category>
+      <content:encoded><![CDATA[                            <p>The <a href="https://www.marrowgate.example/groups/layout">Layout Working Group</a> has published a First Public Draft of <a href="https://www.marrowgate.example/drafts/2026/WD-ribbon-layout-2-20261124/">Ribbon Layout Module Level 2</a>. Ribbon layouts are a way of arranging an element’s children along a curved track before they are painted in the page. Typically, a row of boxes can conceptually be described as if the boxes, including their gaps, are laid onto a strip of paper and then that strip is bent to fit the parent element’s frame. Ribbons apply the bend before the painting stage. Examples of such bends are arcs, waves and spirals. This is Level 2 of the Ribbon Layout Module.</p>
+                ]]></content:encoded>
+      <slash:comments>0</slash:comments>
+    </item>
+    <item>
+      <title>First Public Draft: Lantern Transitions Module Level 1</title>
+      <description><![CDATA[This module defines properties and an API for creating transitions that are tied to the lantern marker position over a specified range.]]></description>
+      <pubDate>Tue, 24 Nov 2026 06:52:00 +0000</pubDate>
+      <link>https://www.marrowgate.example/news/2026/first-public-draft-lantern-transitions-module-level-1/</link>
+      <guid>https://www.marrowgate.example/news/2026/first-public-draft-lantern-transitions-module-level-1/</guid>
+      <category><![CDATA[news]]></category>
+      <content:encoded><![CDATA[                            <p>The <a href="https://www.marrowgate.example/groups/layout">Layout Working Group</a> has published a First Public Draft of <a href="https://www.marrowgate.example/drafts/2026/WD-lantern-transitions-1-20261124/">Lantern Transitions Module Level 1</a>, which defines properties and an API for creating transitions that are tied to the lantern marker position over a specified range. That range can be relative to the page or an element’s frame.</p>
+                ]]></content:encoded>
+      <slash:comments>0</slash:comments>
+    </item>
+    <item>
+      <title>Marrowgate opens Review Board election</title>
+      <description><![CDATA[The Marrowgate Member Council, having nominated nine individuals, is invited today to vote until 15 December 2026 to fill five seats in the Review Board election.]]></description>
+      <pubDate>Tue, 17 Nov 2026 12:20:00 +0000</pubDate>
+      <link>https://www.marrowgate.example/news/2026/marrowgate-opens-review-board-election/</link>
+      <guid>https://www.marrowgate.example/news/2026/marrowgate-opens-review-board-election/</guid>
+      <category><![CDATA[news]]></category>
+      <content:encoded><![CDATA[                            <p>The Marrowgate Member Council, having <a href="https://www.marrowgate.example/2026/10/board-nominations">nominated</a> nine individuals, is invited today to vote until 15 December 2026 to fill <strong>five seats</strong> in the <a href="https://www.marrowgate.example/boards/review/">Marrowgate Review Board</a> election. Please, read the <a href="https://www.marrowgate.example/2026/10/board-nominations">statements of the nominees</a>.</p><p>The Review Board is a standing group within Marrowgate, chartered under the <a href="https://www.marrowgate.example/policies/process/#review-board">Marrowgate Process Handbook</a>, with stewardship of the shared layout and styling rules. Some aspects of its mission include:</p><ul><li>to document and build consensus around principles of layout design and to interpret and clarify these principles when necessary;</li><li>to resolve issues involving general design questions brought to the Board;</li><li>to help coordinate cross-module developments inside and outside Marrowgate.</li></ul><p>The Members of the Board participate as individual contributors and not representatives of their organizations. Board participants use their best judgment to find the best solutions for the whole community, not just for any particular network, technology, vendor, or user.</p>
+                ]]></content:encoded>
+      <slash:comments>0</slash:comments>
+    </item>
+  </channel>
+</rss>
